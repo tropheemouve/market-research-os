@@ -1,0 +1,35 @@
+{
+  "calc_id": "K0003",
+  "name": "triangulate",
+  "inputs": {
+    "values": [
+      {
+        "name": "top_down",
+        "value": 108000000.0
+      },
+      {
+        "name": "bottom_up",
+        "value": 93852000.0
+      }
+    ]
+  },
+  "input_claims": [],
+  "formula": "ratio = max / min; flags per the 2–3× rule (M-B5 task 4)",
+  "result": {
+    "min": 93852000.0,
+    "max": 108000000.0,
+    "ratio": 1.150748,
+    "flag": "CONSISTENT",
+    "estimates": [
+      {
+        "name": "top_down",
+        "value": 108000000.0
+      },
+      {
+        "name": "bottom_up",
+        "value": 93852000.0
+      }
+    ]
+  },
+  "warnings": []
+}

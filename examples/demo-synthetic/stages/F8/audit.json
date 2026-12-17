@@ -1,0 +1,22 @@
+{
+  "phase": "F8",
+  "auditor": "synthetic-auditor",
+  "mode": "standard",
+  "audited_at": "2026-11-01T00:00:00",
+  "synthetic": true,
+  "claims": [
+    {
+      "claim_id": "C0070",
+      "verdict": "supported",
+      "reason": "SYNTHETIC: цитата на месте в снимке",
+      "checked": "snapshot"
+    }
+  ],
+  "summary": {
+    "audited": 1,
+    "critical_total": 1,
+    "critical_audited": 1,
+    "unsupported_critical": 0,
+    "weak": 0
+  }
+}

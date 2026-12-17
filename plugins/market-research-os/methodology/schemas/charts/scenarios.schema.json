@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/charts/scenarios.schema.json",
+  "title": "Chart data: scenarios",
+  "type": "object",
+  "required": [
+    "type",
+    "title",
+    "subtitle",
+    "data"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "source_ids"
+      ]
+    },
+    {
+      "required": [
+        "calc_id"
+      ]
+    },
+    {
+      "required": [
+        "source_note"
+      ]
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "scenarios"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "^\\s*\\S+(\\s+\\S+){2,}",
+      "description": "the conclusion in words (≥3 words), not the chart name"
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "units · period · legend"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "unit_line": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[SC][0-9]{4,}$"
+      }
+    },
+    "calc_id": {
+      "type": "string",
+      "pattern": "^K[0-9]{4,}$"
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 3
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "x_labels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2
+        },
+        "scenarios": {
+          "type": "object",
+          "properties": {
+            "pessimistic": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2
+            },
+            "base": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2
+            },
+            "optimistic": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "pessimistic",
+            "base",
+            "optimistic"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "x_labels",
+        "scenarios"
+      ],
+      "additionalProperties": false
+    },
+    "headline": {
+      "type": "boolean",
+      "description": "show this chart in the stage header of index.html"
+    }
+  },
+  "additionalProperties": false
+}

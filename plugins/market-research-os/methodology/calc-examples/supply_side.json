@@ -1,0 +1,13 @@
+{
+  "players": [
+    {
+      "name": "A",
+      "revenue": 100
+    },
+    {
+      "name": "B",
+      "revenue": 50
+    }
+  ],
+  "tail_share": 0.25
+}

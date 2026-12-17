@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "name": "top_down",
+      "value": 100
+    },
+    {
+      "name": "bottom_up",
+      "value": 150
+    },
+    {
+      "name": "supply_side",
+      "value": 400
+    }
+  ]
+}

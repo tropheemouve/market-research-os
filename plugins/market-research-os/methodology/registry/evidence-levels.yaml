@@ -1,0 +1,32 @@
+# Evidence hierarchy (source: end-to-end-research.md, «Иерархия доказательств»).
+version: 1
+rule_ru: "Сила доказательства определяется тем, чем человек рискует. На воротах учитывается самый высокий достигнутый уровень, а не количество слабых сигналов: сто лайков не равны одной предоплате."
+rule_en: "The highest level reached counts at a gate, not the number of weak signals."
+basis_ru: "«Валюты обязательства» Фицпатрика (The Mom Test) и шкала силы доказательств Бланда и Остервальдера (Testing Business Ideas)."
+levels:
+  - level: 5
+    name_ru: Деньги
+    what_ru: Человек платит
+    examples_ru: "Предоплата, платный пилот, LOI с суммой и сроком, покупка"
+    weight_ru: Максимальный
+  - level: 4
+    name_ru: Обязательство
+    what_ru: Человек рискует временем или репутацией
+    examples_ru: "Встреча с ЛПР, бесплатный пилот, интро к коллегам, доступ к своим данным"
+    weight_ru: Высокий
+  - level: 3
+    name_ru: Наблюдаемое поведение
+    what_ru: Человек действует сейчас
+    examples_ru: "Клик, регистрация, заявка, использование прототипа"
+    weight_ru: Средний
+  - level: 2
+    name_ru: Прошлое поведение
+    what_ru: Человек рассказывает, что делал
+    examples_ru: "Последний случай, текущие траты и костыли из интервью"
+    weight_ru: Высокий для проблемы, нулевой для решения
+  - level: 1
+    name_ru: Мнение
+    what_ru: Человек говорит, что думает
+    examples_ru: "«Классная идея», лайки, «купил бы» в опросе"
+    weight_ru: Почти нулевой
+desk_research_note_en: "Desk sources (statistics, filings, articles) support market facts, not customer commitment; desk voice-of-customer proxies (reviews, forums) are capped at level 2 and labelled «прокси»."

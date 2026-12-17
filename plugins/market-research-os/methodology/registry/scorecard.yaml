@@ -1,0 +1,64 @@
+# Decision scorecard (source: end-to-end-research.md, «Scorecard решения»).
+version: 1
+formula: "total = Σ(weight × score) / 5, range 20–100; each score 1–5 is given only on evidence from the listed phases"
+note_ru: "Один и тот же scorecard для всех направлений позволяет сравнивать их между собой, а не каждое само с собой."
+criteria:
+  - id: demand_evidence
+    name_ru: Доказательства спроса
+    weight: 20
+    anchors: {"1": "Только слова и лайки", "3": "Заявки, листы ожидания, активное использование прототипа", "5": "Предоплаты, LOI с суммой, платные пилоты"}
+    phases: [F5]
+  - id: problem_acuity
+    name_ru: Острота проблемы
+    weight: 15
+    anchors: {"1": "Упоминают вскользь, не тратят", "3": "В топ-5 проблем, есть костыли", "5": "В топ-3, тратят деньги или время, ищут решение"}
+    phases: [F2, F3]
+  - id: beachhead_size
+    name_ru: Размер плацдарма (SAM)
+    weight: 10
+    anchors: {"1": "Ниже порога", "3": "Около порога", "5": "В 3+ раза выше порога"}
+    phases: [F1, F3]
+  - id: competitive_intensity
+    name_ru: Конкурентная интенсивность
+    weight: 10
+    anchors: {"1": "Доминант с лояльными клиентами", "3": "Много игроков, есть свободные ниши", "5": "Рынок фрагментирован, клиенты недовольны"}
+    phases: [F1, F3]
+  - id: channel_cac
+    name_ru: Канал и CAC
+    weight: 10
+    anchors: {"1": "Нет понятного канала", "3": "Канал есть, CAC на грани", "5": "CAC заметно ниже допустимого"}
+    phases: [F5, F6]
+  - id: unit_economics
+    name_ru: Юнит-экономика
+    weight: 10
+    anchors: {"1": "Не сходится", "3": "Сходится в базовом сценарии", "5": "Сходится в пессимистичном"}
+    phases: [F7]
+  - id: team_fit
+    name_ru: Соответствие команде и активам
+    weight: 10
+    anchors: {"1": "Нужны компетенции и связи, которых нет", "3": "Частичное", "5": "Прямое попадание в компетенции, связи и текущие продукты"}
+    phases: [F0, F1]
+  - id: problem_frequency
+    name_ru: Частота проблемы
+    weight: 5
+    anchors: {"1": "Раз в год и реже", "3": "Ежемесячно", "5": "Ежедневно или еженедельно"}
+    phases: [F2, F3]
+  - id: market_growth
+    name_ru: Рост рынка
+    weight: 5
+    anchors: {"1": "Стагнация или спад", "3": "Умеренный", "5": "Быстрый, с понятными драйверами"}
+    phases: [F1]
+  - id: regulatory_risk
+    name_ru: Регуляторные и внешние риски
+    weight: 5
+    anchors: {"1": "Блокирующие", "3": "Управляемые", "5": "Минимальные"}
+    phases: [F1]
+thresholds:
+  go: {min: 70}
+  conditional_or_pivot: {min: 50, max: 69}
+  kill: {max: 49}
+  note_ru: "Пороги ориентировочные, их стоит откалибровать на первых 2–3 направлениях."
+stop_rules:
+  - {id: no_demand_after_f5, criterion: demand_evidence, score: 1, condition: "after F5 is complete", text_ru: "«Доказательства спроса» = 1 после завершённой Ф5"}
+  - {id: blocking_regulation, criterion: regulatory_risk, score: 1, condition: "always", text_ru: "«Регуляторные риски» = 1"}
+  - {id: economics_unfixable, criterion: unit_economics, score: 1, condition: "no clear path to fix", text_ru: "«Юнит-экономика» = 1 без понятного пути к исправлению"}

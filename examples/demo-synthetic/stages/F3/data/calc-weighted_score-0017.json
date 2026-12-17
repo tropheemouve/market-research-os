@@ -1,0 +1,56 @@
+{
+  "calc_id": "K0017",
+  "name": "weighted_score",
+  "inputs": {
+    "criteria": [
+      {
+        "name": "размер",
+        "weight": 3
+      },
+      {
+        "name": "острота",
+        "weight": 3
+      },
+      {
+        "name": "доступ",
+        "weight": 2
+      }
+    ],
+    "options": [
+      {
+        "name": "клиники 3–5 кресел",
+        "scores": {
+          "размер": 3,
+          "острота": 5,
+          "доступ": 4
+        }
+      },
+      {
+        "name": "сети",
+        "scores": {
+          "размер": 4,
+          "острота": 3,
+          "доступ": 2
+        }
+      }
+    ]
+  },
+  "input_claims": [],
+  "formula": "score = Σ(weight × score) / Σ weight",
+  "result": {
+    "options": [
+      {
+        "name": "клиники 3–5 кресел",
+        "score": 4.0,
+        "rank": 1
+      },
+      {
+        "name": "сети",
+        "score": 3.125,
+        "rank": 2
+      }
+    ],
+    "weights_total": 8.0
+  },
+  "warnings": []
+}

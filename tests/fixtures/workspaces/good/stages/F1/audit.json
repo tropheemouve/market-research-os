@@ -1,0 +1,40 @@
+{
+  "phase": "F1",
+  "auditor": "fixture-auditor",
+  "mode": "standard",
+  "audited_at": "2026-11-01T00:00:00",
+  "synthetic": true,
+  "claims": [
+    {
+      "claim_id": "C0001",
+      "verdict": "supported",
+      "reason": "оба снимка содержат цифру",
+      "checked": "snapshot"
+    },
+    {
+      "claim_id": "C0002",
+      "verdict": "weak",
+      "reason": "одна оценка без методологии",
+      "checked": "snapshot"
+    },
+    {
+      "claim_id": "C0011",
+      "verdict": "supported",
+      "reason": "расчёт K0001 воспроизводится",
+      "checked": "snapshot"
+    },
+    {
+      "claim_id": "C0008",
+      "verdict": "supported",
+      "reason": "цитата на месте, это прокси",
+      "checked": "snapshot"
+    }
+  ],
+  "summary": {
+    "audited": 4,
+    "critical_total": 3,
+    "critical_audited": 3,
+    "unsupported_critical": 0,
+    "weak": 1
+  }
+}

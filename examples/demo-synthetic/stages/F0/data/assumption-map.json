@@ -1,0 +1,92 @@
+{
+  "synthetic": true,
+  "type": "perceptual_map",
+  "title": "Первыми проверяем важные гипотезы без доказательств",
+  "subtitle": "карта допущений: доказанность × важность, 1–5",
+  "calc_id": "K0001",
+  "headline": true,
+  "data": {
+    "x_axis": {
+      "low": "нет доказательств",
+      "high": "доказано"
+    },
+    "y_axis": {
+      "low": "неважно",
+      "high": "критично"
+    },
+    "points": [
+      {
+        "label": "H01",
+        "x": 1,
+        "y": 5,
+        "highlight": true
+      },
+      {
+        "label": "H03",
+        "x": 1,
+        "y": 5,
+        "highlight": true
+      },
+      {
+        "label": "H05",
+        "x": 1,
+        "y": 4,
+        "highlight": true
+      },
+      {
+        "label": "H10",
+        "x": 1,
+        "y": 4,
+        "highlight": true
+      },
+      {
+        "label": "H11",
+        "x": 1,
+        "y": 4,
+        "highlight": true
+      },
+      {
+        "label": "H02",
+        "x": 2,
+        "y": 4,
+        "highlight": true
+      },
+      {
+        "label": "H08",
+        "x": 2,
+        "y": 4,
+        "highlight": true
+      },
+      {
+        "label": "H04",
+        "x": 1,
+        "y": 3,
+        "highlight": true
+      },
+      {
+        "label": "H09",
+        "x": 3,
+        "y": 5,
+        "highlight": false
+      },
+      {
+        "label": "H06",
+        "x": 3,
+        "y": 3,
+        "highlight": false
+      },
+      {
+        "label": "H12",
+        "x": 1,
+        "y": 2,
+        "highlight": false
+      },
+      {
+        "label": "H07",
+        "x": 2,
+        "y": 2,
+        "highlight": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "hypothesis_id": "H03-smoke",
+  "stage": "D7",
+  "method": "synthetic experiment",
+  "date": "2026-11-01",
+  "believed": "клиники оставят заявку на тариф",
+  "observed": "лендинг с ценой, 2 канала (SYNTHETIC)",
+  "metrics": {
+    "Посетители": 2000,
+    "Заявки": 64,
+    "CPL": 1500
+  },
+  "units": {
+    "CPL": "RUB"
+  },
+  "evidence_level": 3,
+  "what_we_learned_ru": "гипотеза подтверждена",
+  "decision_ru": "продолжаем: порог выполнен",
+  "next_action_ru": "переходим к следующей рискованной гипотезе",
+  "critical": false,
+  "synthetic": true
+}

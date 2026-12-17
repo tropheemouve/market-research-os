@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "type": "funnel",
+  "title": "До предоплаты доходит каждая десятая заявка",
+  "subtitle": "smoke test и предоплаты",
+  "source_ids": [
+    "C0055",
+    "C0058"
+  ],
+  "data": {
+    "steps": [
+      {
+        "label": "Посетители",
+        "value": 2000
+      },
+      {
+        "label": "Заявки",
+        "value": 64
+      },
+      {
+        "label": "Предоплаты",
+        "value": 6
+      }
+    ]
+  }
+}

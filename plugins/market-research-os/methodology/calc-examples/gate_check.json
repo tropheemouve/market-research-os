@@ -1,0 +1,26 @@
+{
+  "gate": "G2",
+  "thresholds": [
+    {
+      "metric": "share_interviews_problem_top3",
+      "op": ">=",
+      "value": 0.6
+    },
+    {
+      "metric": "interviews_per_segment",
+      "op": ">=",
+      "value": 12
+    }
+  ],
+  "measured": {
+    "share_interviews_problem_top3": {
+      "value": 0.75,
+      "evidence_level": 2,
+      "ref": "C0010"
+    },
+    "interviews_per_segment": {
+      "value": 12,
+      "ref": "C0011"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "calc_id": "K0002",
+  "name": "gate_check",
+  "inputs": {
+    "gate": "G0",
+    "thresholds": [],
+    "measured": {}
+  },
+  "input_claims": [],
+  "formula": "per threshold: pass if met and outside ±10% band; borderline inside band or weak evidence; else fail; any tripped kill criterion (metric op value is true) forces fail",
+  "result": {
+    "gate": "G0",
+    "criteria": [],
+    "outcome": "pass"
+  },
+  "warnings": [
+    "NO_THRESHOLDS: gate has no numeric thresholds — decision rests on the qualitative criterion"
+  ]
+}

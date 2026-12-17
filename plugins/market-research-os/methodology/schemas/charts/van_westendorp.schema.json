@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/charts/van_westendorp.schema.json",
+  "title": "Chart data: van_westendorp",
+  "type": "object",
+  "required": [
+    "type",
+    "title",
+    "subtitle",
+    "data"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "source_ids"
+      ]
+    },
+    {
+      "required": [
+        "calc_id"
+      ]
+    },
+    {
+      "required": [
+        "source_note"
+      ]
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "van_westendorp"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "^\\s*\\S+(\\s+\\S+){2,}",
+      "description": "the conclusion in words (≥3 words), not the chart name"
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "units · period · legend"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "unit_line": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[SC][0-9]{4,}$"
+      }
+    },
+    "calc_id": {
+      "type": "string",
+      "pattern": "^K[0-9]{4,}$"
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 3
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "curves": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "price": {
+                "type": "number"
+              },
+              "too_cheap": {
+                "type": "number"
+              },
+              "cheap": {
+                "type": "number"
+              },
+              "expensive": {
+                "type": "number"
+              },
+              "too_expensive": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "price",
+              "too_cheap",
+              "cheap",
+              "expensive",
+              "too_expensive"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        },
+        "points": {
+          "type": "object",
+          "properties": {
+            "OPP": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "IPP": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "PMC": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "PME": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "curves"
+      ],
+      "additionalProperties": false
+    },
+    "headline": {
+      "type": "boolean",
+      "description": "show this chart in the stage header of index.html"
+    }
+  },
+  "additionalProperties": false
+}

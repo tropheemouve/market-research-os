@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "type": "bar",
+  "title": "Напоминания клиники ждут как прямую ценность",
+  "subtitle": "ответы Kano-опроса по функциям",
+  "unit": "ответов",
+  "calc_id": "K0019",
+  "headline": true,
+  "data": {
+    "items": [
+      {
+        "label": "интеграция с МИС",
+        "value": 10
+      },
+      {
+        "label": "напоминания",
+        "value": 30
+      }
+    ],
+    "highlight": "напоминания",
+    "sort": true
+  }
+}

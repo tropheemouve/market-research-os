@@ -1,0 +1,174 @@
+{
+  "calc_id": "K0012",
+  "name": "crosstab",
+  "inputs": {
+    "rows": [
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0026"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0027"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0028"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0029"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0030"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0031"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0032"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0033"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0034"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0035"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "yes",
+          "claim": "C0036"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "no",
+          "claim": "C0037"
+        },
+        "workaround": "yes"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "no",
+          "claim": "C0038"
+        },
+        "workaround": "no"
+      },
+      {
+        "segment": "клиники 3–5 кресел",
+        "top3": {
+          "value": "no",
+          "claim": "C0039"
+        },
+        "workaround": "no"
+      }
+    ],
+    "row": "workaround",
+    "col": "segment"
+  },
+  "input_claims": [
+    "C0026",
+    "C0027",
+    "C0028",
+    "C0029",
+    "C0030",
+    "C0031",
+    "C0032",
+    "C0033",
+    "C0034",
+    "C0035",
+    "C0036",
+    "C0037",
+    "C0038",
+    "C0039"
+  ],
+  "formula": "share = n(row, col) / n(col); CI = Wilson",
+  "result": {
+    "row_var": "workaround",
+    "col_var": "segment",
+    "columns": {
+      "клиники 3–5 кресел": 14
+    },
+    "table": [
+      {
+        "row": "no",
+        "cells": {
+          "клиники 3–5 кресел": {
+            "n": 2,
+            "share": 0.142857,
+            "ci_low": 0.040093,
+            "ci_high": 0.399419
+          }
+        }
+      },
+      {
+        "row": "yes",
+        "cells": {
+          "клиники 3–5 кресел": {
+            "n": 12,
+            "share": 0.857143,
+            "ci_low": 0.600581,
+            "ci_high": 0.959907
+          }
+        }
+      }
+    ],
+    "total": 14
+  },
+  "warnings": [
+    "VERY_SMALL_GROUP клиники 3–5 кресел: n=14 (<30, margin ≈ ±18–22 pp)"
+  ]
+}

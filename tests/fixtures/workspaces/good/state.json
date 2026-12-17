@@ -1,0 +1,111 @@
+{
+ "slug": "good",
+ "title": "Тестовая фикстура: велосервис (вымышленные данные)",
+ "track": "e2e",
+ "units": [
+  {
+   "id": "F0",
+   "status": "SKIPPED",
+   "started": null,
+   "completed": "2026-11-01T00:00:00",
+   "note": "фикстура: рамка задана в charter.md",
+   "history": [
+    "2026-11-01 PENDING→SKIPPED: фикстура: рамка задана в charter.md"
+   ]
+  },
+  {
+   "id": "F1",
+   "status": "GATE_PENDING",
+   "started": "2026-11-01T00:00:00",
+   "completed": null,
+   "note": "решение за человеком",
+   "history": [
+    "2026-11-01 PENDING→IN_PROGRESS",
+    "2026-11-01 IN_PROGRESS→GATE_PENDING: решение за человеком"
+   ]
+  },
+  {
+   "id": "F2",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  },
+  {
+   "id": "F3",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  },
+  {
+   "id": "F4",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  },
+  {
+   "id": "F5",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  },
+  {
+   "id": "F6",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  },
+  {
+   "id": "F7",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  },
+  {
+   "id": "F8",
+   "status": "PENDING",
+   "started": null,
+   "completed": null,
+   "note": null,
+   "history": []
+  }
+ ],
+ "current": "F1",
+ "lock": null,
+ "last_check": null,
+ "events": [
+  {
+   "at": "2026-11-01T00:00:00",
+   "text": "workspace created (e2e, 9 units)"
+  },
+  {
+   "at": "2026-11-01T00:00:00",
+   "text": "F0 → SKIPPED (фикстура: рамка задана в charter.md)"
+  },
+  {
+   "at": "2026-11-01T00:00:00",
+   "text": "F1 → IN_PROGRESS"
+  },
+  {
+   "at": "2026-11-01T00:00:00",
+   "text": "F1 → GATE_PENDING (решение за человеком)"
+  }
+ ],
+ "events_folded": {
+  "count": 0,
+  "first_at": null,
+  "last_at": null
+ },
+ "last_update": "2026-11-01T00:00:00"
+}

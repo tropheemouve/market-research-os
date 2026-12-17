@@ -1,0 +1,25 @@
+# AI-writing tells that make reports read as filler. Matched case-insensitively as regular expressions.
+# Severity: warning by default, error with `mros check --strict`.
+version: 1
+ru:
+  - "в современном мире"
+  - "в современных реалиях"
+  - "играет ключевую роль"
+  - "играет важную роль"
+  - "важно отметить"
+  - "стоит отметить, что"
+  - "не просто [^.,]{1,40}, а "
+  - "является неотъемлемой частью"
+  - "уникальн\\w+ решени\\w+"
+  - "в заключение хочется"
+  - "давайте рассмотрим"
+  - "открывает новые горизонты"
+  - "на сегодняшний день"
+en:
+  - "\\bdelve\\b"
+  - "it'?s not [^.,]{1,40}, it'?s "
+  - "in today'?s fast-paced"
+  - "\\bcomprehensive\\b"
+  - "game[- ]changer"
+  - "\\bleverag(e|ing) synerg"
+  - "\\bunlock the (full )?potential\\b"

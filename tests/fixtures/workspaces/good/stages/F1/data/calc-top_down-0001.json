@@ -1,0 +1,41 @@
+{
+  "calc_id": "K0001",
+  "name": "top_down",
+  "inputs": {
+    "base": {
+      "value": 540000000.0,
+      "claim": "C0002"
+    },
+    "filters": [
+      {
+        "name": "комплексное ТО",
+        "share": {
+          "value": 0.2,
+          "claim": "C0005"
+        }
+      }
+    ],
+    "unit": "RUB"
+  },
+  "input_claims": [
+    "C0002",
+    "C0005"
+  ],
+  "formula": "value = base × Π(filter shares)",
+  "result": {
+    "value": 108000000.0,
+    "unit": "RUB",
+    "steps": [
+      {
+        "name": "base",
+        "value": 540000000.0
+      },
+      {
+        "name": "комплексное ТО",
+        "share": 0.2,
+        "value": 108000000.0
+      }
+    ]
+  },
+  "warnings": []
+}

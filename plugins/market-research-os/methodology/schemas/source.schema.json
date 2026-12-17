@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/source.schema.json",
+  "title": "Evidence source (one record in evidence/sources.jsonl)",
+  "type": "object",
+  "required": ["id", "url", "canonical_url", "domain", "publisher", "title", "published_date", "retrieved_at",
+               "source_type", "tier", "snapshot", "snapshot_sha256", "injection_flags", "phases", "retrieved_via"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^S[0-9]{4,}$"},
+    "url": {"type": "string", "minLength": 1},
+    "canonical_url": {"type": "string", "minLength": 1},
+    "domain": {"type": "string", "minLength": 1},
+    "publisher": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "published_date": {"type": ["string", "null"], "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"},
+    "retrieved_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+    "source_type": {"type": "string", "minLength": 1},
+    "tier": {"enum": ["primary", "secondary"]},
+    "method": {"type": ["string", "null"]},
+    "market_definition_note": {"type": ["string", "null"]},
+    "snapshot": {"type": "string", "pattern": "^(evidence|ledger)/snapshots/S[0-9]{4,}\\.md$"},
+    "snapshot_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "snapshot_truncated": {"type": "boolean"},
+    "injection_flags": {"type": "array", "items": {"type": "string"}},
+    "reviewed": {"type": "boolean"},
+    "phases": {"type": "array", "items": {"type": "string"}},
+    "retrieved_via": {"enum": ["websearch", "webfetch", "curl", "human", "kb", "synthetic"]}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "feature": "3D-визуализация",
+      "functional": "like",
+      "dysfunctional": "neutral"
+    },
+    {
+      "feature": "3D-визуализация",
+      "functional": "like",
+      "dysfunctional": "live_with"
+    },
+    {
+      "feature": "гарантия 15 лет",
+      "functional": "expect",
+      "dysfunctional": "dislike"
+    },
+    {
+      "feature": "гарантия 15 лет",
+      "functional": "neutral",
+      "dysfunctional": "dislike"
+    }
+  ]
+}

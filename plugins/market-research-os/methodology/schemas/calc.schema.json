@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/calc.schema.json",
+  "title": "Calculator output (stages/<p>/data/calc-<name>-<NNNN>.json)",
+  "type": "object",
+  "required": ["calc_id", "name", "inputs", "input_claims", "formula", "result", "warnings"],
+  "properties": {
+    "calc_id": {"type": "string", "pattern": "^(K[0-9]{4,}|X[0-9a-f]{8})$"},
+    "name": {"type": "string", "minLength": 1},
+    "inputs": {"type": "object"},
+    "input_claims": {"type": "array", "items": {"type": "string", "pattern": "^C[0-9]{4,}$"}},
+    "formula": {"type": "string", "minLength": 1},
+    "result": {},
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

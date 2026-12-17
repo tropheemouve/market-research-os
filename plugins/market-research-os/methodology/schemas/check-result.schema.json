@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/check-result.schema.json",
+  "title": "mros check --json output",
+  "type": "object",
+  "required": ["workspace", "phase", "strict", "errors", "warnings", "findings"],
+  "properties": {
+    "workspace": {"type": "string"},
+    "phase": {"type": ["string", "null"]},
+    "strict": {"type": "boolean"},
+    "errors": {"type": "integer", "minimum": 0},
+    "warnings": {"type": "integer", "minimum": 0},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check", "severity", "code", "location", "message"],
+        "properties": {
+          "check": {"type": "string"},
+          "severity": {"enum": ["error", "warning"]},
+          "code": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]+$"},
+          "location": {"type": "string"},
+          "message": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

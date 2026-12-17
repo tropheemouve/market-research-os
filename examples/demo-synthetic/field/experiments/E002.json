@@ -1,0 +1,19 @@
+{
+  "hypothesis_id": "H03-preorder",
+  "stage": "D7",
+  "method": "synthetic experiment",
+  "date": "2026-11-01",
+  "believed": "клиники внесут предоплату",
+  "observed": "предоплата за первый месяц (SYNTHETIC)",
+  "metrics": {
+    "Предоплаты": 6,
+    "Уровень": 5
+  },
+  "units": {},
+  "evidence_level": 5,
+  "what_we_learned_ru": "гипотеза подтверждена",
+  "decision_ru": "продолжаем: порог выполнен",
+  "next_action_ru": "переходим к следующей рискованной гипотезе",
+  "critical": true,
+  "synthetic": true
+}

@@ -1,0 +1,40 @@
+{
+  "calc_id": "K0003",
+  "name": "top_down",
+  "inputs": {
+    "base": {
+      "value": 2400000000.0,
+      "claim": "C0003"
+    },
+    "filters": [
+      {
+        "name": "запись",
+        "share": {
+          "value": 0.03,
+          "claim": "C0010"
+        }
+      }
+    ]
+  },
+  "input_claims": [
+    "C0003",
+    "C0010"
+  ],
+  "formula": "value = base × Π(filter shares)",
+  "result": {
+    "value": 72000000.0,
+    "unit": null,
+    "steps": [
+      {
+        "name": "base",
+        "value": 2400000000.0
+      },
+      {
+        "name": "запись",
+        "share": 0.03,
+        "value": 72000000.0
+      }
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Market Research OS: стоит ли заходить на рынок?</title>
+  <desc id="desc">Плагин для Claude Code. Справа показано, как число 4 200 из отчёта ведёт к дословной цитате и к сохранённой странице. Данные вымышлены.</desc>
+  <defs>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0" stop-color="#0A0D12"/><stop offset=".42" stop-color="#0A0D12"/><stop offset=".62" stop-color="#004A6B"/>
+      <stop offset=".78" stop-color="#00638E"/><stop offset=".92" stop-color="#8CB9CC"/><stop offset="1" stop-color="#DDE3E8"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.16"/></filter>
+    <clipPath id="frame"><rect width="1200" height="620" rx="44"/></clipPath>
+    <mask id="strips"><rect width="1200" height="620" fill="#000"/><rect x="0" y="372.0" width="1200" height="6.1" fill="#fff"/><rect x="0" y="381.4" width="1200" height="6.1" fill="#fff"/><rect x="0" y="390.8" width="1200" height="6.1" fill="#fff"/><rect x="0" y="400.2" width="1200" height="6.1" fill="#fff"/><rect x="0" y="409.6" width="1200" height="6.1" fill="#fff"/><rect x="0" y="419.0" width="1200" height="6.1" fill="#fff"/><rect x="0" y="428.4" width="1200" height="6.1" fill="#fff"/><rect x="0" y="437.8" width="1200" height="6.1" fill="#fff"/><rect x="0" y="447.2" width="1200" height="6.1" fill="#fff"/><rect x="0" y="456.6" width="1200" height="6.1" fill="#fff"/><rect x="0" y="466.0" width="1200" height="6.1" fill="#fff"/></mask>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="620" fill="url(#light)"/>
+    <rect width="1200" height="620" filter="url(#grain)" opacity=".16"/>
+    <g id="title-block">
+      <text x="56" y="78" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#F3F5F7" letter-spacing="-0.2">Market Research OS</text>
+      <text x="52" y="236" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="100" font-weight="400" fill="#F3F5F7" letter-spacing="-5">Стоит ли</text>
+      <text x="52" y="336" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="100" font-weight="400" fill="#F3F5F7" letter-spacing="-5">заходить</text>
+      <text x="52" y="436" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="100" font-weight="400" fill="#F3F5F7" letter-spacing="-5">на рынок?</text>
+      <text x="56" y="520" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="400" fill="#9AA6AF">Плагин для Claude Code ведёт исследование</text>
+      <text x="56" y="554" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="400" fill="#9AA6AF">до решения. Под каждым фактом есть цитата.</text>
+    </g>
+    <g id="page" transform="translate(800 44)">
+      <rect width="344" height="300" rx="28" fill="#2A2F35"/>
+      <text x="28" y="46" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#9AA6AF">страница S0002</text>
+      <g fill="#4A525A"><rect x="28" y="72" width="270" height="10" rx="5"/><rect x="28" y="96" width="232" height="10" rx="5"/><rect x="28" y="120" width="286" height="10" rx="5"/></g>
+    </g>
+    <g id="quote" transform="translate(724 168)">
+      <rect width="420" height="220" rx="28" fill="#F3F5F7"/>
+      <text x="28" y="44" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#55616A">цитата, дословно</text>
+      <circle cx="388" cy="38" r="8" fill="#E72B2C"/>
+      <text x="28" y="92" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#0A0D12" letter-spacing="-0.4">«В Нордландии зарегистри-</text>
+      <text x="28" y="126" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#0A0D12" letter-spacing="-0.4">ровано 4 200 частных</text>
+      <text x="28" y="160" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#0A0D12" letter-spacing="-0.4">клиник»</text>
+    </g>
+    <g id="number" transform="translate(0 18)">
+      <rect x="664" y="346" width="400" height="218" rx="28" fill="#DDE3E8"/>
+      <g mask="url(#strips)"><text x="686" y="466" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="132" font-weight="400" fill="#0A0D12" letter-spacing="-6">4 200</text></g>
+      <text x="692" y="514" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#0A0D12">частных клиник</text>
+      <text x="692" y="542" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#55616A">факт C0002, уровень 2</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "synthetic": true,
+  "type": "five_forces",
+  "title": "Сильнее всего давят субституты",
+  "subtitle": "оценка силы",
+  "source_ids": [
+    "C0004",
+    "C0006"
+  ],
+  "data": {
+    "forces": [
+      {
+        "name": "Соперничество",
+        "level": "medium",
+        "facts": 1
+      },
+      {
+        "name": "Новые игроки",
+        "level": "low",
+        "facts": 0
+      },
+      {
+        "name": "Покупатели",
+        "level": "medium",
+        "facts": 1
+      },
+      {
+        "name": "Поставщики",
+        "level": "low",
+        "facts": 0
+      },
+      {
+        "name": "Субституты (телефон, мессенджеры)",
+        "level": "high",
+        "facts": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# Plain-language names of checkpoint metrics, shown in index.html instead of the code names.
+# A threshold in config.yaml may override its own name with `label_ru`.
+version: 1
+labels:
+  blocking_factors: Норм и запретов, которые закрывают рынок
+  candidate_segments_with_access: Сегментов, до которых можно дотянуться
+  sam_v1_rub: Доступный рынок (SAM), первая оценка
+  sam_v2_rub: Доступный рынок (SAM), уточнённый опросом
+  interviews_per_segment: Интервью в каждом сегменте
+  share_interviews_problem_top3: Доля интервью, где проблема в тройке главных
+  share_with_workaround_or_spend: Доля людей, которые уже тратят время или деньги на обход
+  min_responses_per_segment: Ответов опроса в каждом сегменте
+  problem_share_margin_pp: Погрешность доли с проблемой, п. п.
+  customers_with_commitment_or_money: Клиентов, оставивших обязательство или деньги
+  max_evidence_level: Самый сильный уровень доказательств
+  channels_with_known_cac: Каналов с измеренной стоимостью привлечения
+  ltv_to_cac: Выручка с клиента к стоимости привлечения (LTV/CAC)
+  cac_payback_months: Окупаемость привлечения, месяцев

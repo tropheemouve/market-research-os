@@ -1,0 +1,68 @@
+{
+  "scores": {
+    "demand_evidence": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "problem_acuity": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "beachhead_size": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "competitive_intensity": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "channel_cac": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "unit_economics": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "team_fit": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "problem_frequency": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "market_growth": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    },
+    "regulatory_risk": {
+      "score": 3,
+      "evidence": [
+        "C0001"
+      ]
+    }
+  },
+  "phases_completed": [
+    "F0",
+    "F1"
+  ]
+}

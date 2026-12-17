@@ -1,0 +1,239 @@
+{
+  "calc_id": "K0019",
+  "name": "kano",
+  "inputs": {
+    "rows": [
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "напоминания",
+        "functional": "like",
+        "dysfunctional": "dislike"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      },
+      {
+        "feature": "интеграция с МИС",
+        "functional": "neutral",
+        "dysfunctional": "neutral"
+      }
+    ],
+    "source": {
+      "value": "kano",
+      "claim": "C0050"
+    }
+  },
+  "input_claims": [
+    "C0050"
+  ],
+  "formula": "Kano evaluation table (functional × dysfunctional), majority rule",
+  "result": {
+    "features": [
+      {
+        "feature": "интеграция с МИС",
+        "counts": {
+          "I": 10
+        },
+        "category": "I",
+        "category_name": "indifferent",
+        "n": 10
+      },
+      {
+        "feature": "напоминания",
+        "counts": {
+          "O": 30
+        },
+        "category": "O",
+        "category_name": "one-dimensional",
+        "n": 30
+      }
+    ]
+  },
+  "warnings": []
+}

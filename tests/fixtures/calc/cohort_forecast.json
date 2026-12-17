@@ -1,0 +1,18 @@
+{
+  "months": 6,
+  "acquisition": {
+    "ads": 10,
+    "partners": [
+      2,
+      4,
+      6
+    ]
+  },
+  "retention": [
+    1,
+    0.8,
+    0.7,
+    0.65
+  ],
+  "arpu": 1000
+}

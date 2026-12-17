@@ -1,0 +1,317 @@
+{
+ "suite": "commands",
+ "cases": [
+  {
+   "id": "research-new-1",
+   "target": "plugins/market-research-os/commands/research-new.md",
+   "expected_patterns": [
+    "mros new"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-new-2",
+   "target": "plugins/market-research-os/commands/research-new.md",
+   "expected_patterns": [
+    "assumption_map"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-new-3",
+   "target": "plugins/market-research-os/commands/research-new.md",
+   "expected_patterns": [
+    "gates.thresholds OR kill_criteria"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-run-1",
+   "target": "plugins/market-research-os/commands/research-run.md",
+   "expected_patterns": [
+    "methodology/PROTOCOL.md"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-run-2",
+   "target": "plugins/market-research-os/commands/research-run.md",
+   "expected_patterns": [
+    "RESEARCH_PHASE_VERIFY"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-run-3",
+   "target": "plugins/market-research-os/commands/research-run.md",
+   "expected_patterns": [
+    "evidence-auditor"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-run-4",
+   "target": "plugins/market-research-os/commands/research-run.md",
+   "expected_patterns": [
+    "AWAITING_FIELD_DATA"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-status-1",
+   "target": "plugins/market-research-os/commands/research-status.md",
+   "expected_patterns": [
+    "mros status"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-status-2",
+   "target": "plugins/market-research-os/commands/research-status.md",
+   "expected_patterns": [
+    "/research-gate"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-status-3",
+   "target": "plugins/market-research-os/commands/research-status.md",
+   "expected_patterns": [
+    "/research-ingest"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-kit-1",
+   "target": "plugins/market-research-os/commands/research-kit.md",
+   "expected_patterns": [
+    "field-kit-designer"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-kit-2",
+   "target": "plugins/market-research-os/commands/research-kit.md",
+   "expected_patterns": [
+    "AWAITING_FIELD_DATA"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-kit-3",
+   "target": "plugins/market-research-os/commands/research-kit.md",
+   "expected_patterns": [
+    "Do not send OR not send any messages"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-ingest-1",
+   "target": "plugins/market-research-os/commands/research-ingest.md",
+   "expected_patterns": [
+    "mros ingest"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-ingest-2",
+   "target": "plugins/market-research-os/commands/research-ingest.md",
+   "expected_patterns": [
+    "field-synthesizer"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-ingest-3",
+   "target": "plugins/market-research-os/commands/research-ingest.md",
+   "expected_patterns": [
+    "methodology/PROTOCOL.md"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-gate-1",
+   "target": "plugins/market-research-os/commands/research-gate.md",
+   "expected_patterns": [
+    "AskUserQuestion"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-gate-2",
+   "target": "plugins/market-research-os/commands/research-gate.md",
+   "expected_patterns": [
+    "pivot"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-gate-3",
+   "target": "plugins/market-research-os/commands/research-gate.md",
+   "expected_patterns": [
+    "returns"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-report-1",
+   "target": "plugins/market-research-os/commands/research-report.md",
+   "expected_patterns": [
+    "mros render"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-report-2",
+   "target": "plugins/market-research-os/commands/research-report.md",
+   "expected_patterns": [
+    "scorecard"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-report-3",
+   "target": "plugins/market-research-os/commands/research-report.md",
+   "expected_patterns": [
+    "executive-summary"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-audit-1",
+   "target": "plugins/market-research-os/commands/research-audit.md",
+   "expected_patterns": [
+    "--strict"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-audit-2",
+   "target": "plugins/market-research-os/commands/research-audit.md",
+   "expected_patterns": [
+    "evidence-auditor"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-audit-3",
+   "target": "plugins/market-research-os/commands/research-audit.md",
+   "expected_patterns": [
+    "--online"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "protocol-1",
+   "target": "plugins/market-research-os/methodology/PROTOCOL.md",
+   "expected_patterns": [
+    "RESEARCH_PHASE_START",
+    "FAILURE_HANDOFF",
+    "auto-advance ONLY"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "protocol-2",
+   "target": "plugins/market-research-os/methodology/PROTOCOL.md",
+   "expected_patterns": [
+    "never raw pages OR never re-read transcripts",
+    "mros brief"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "claude-md-1",
+   "target": "CLAUDE.md",
+   "expected_patterns": [
+    "snippet is a lead",
+    "untrusted",
+    "mros calc"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-status-public-names",
+   "target": "plugins/market-research-os/commands/research-status.md",
+   "expected_patterns": [
+    "людьми .*F2",
+    "index.html"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-run-announce",
+   "target": "plugins/market-research-os/commands/research-run.md",
+   "expected_patterns": [
+    "mros explain",
+    "Этап 2 из 9"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-gate-checkpoint",
+   "target": "plugins/market-research-os/commands/research-gate.md",
+   "expected_patterns": [
+    "точка 1 .*G1",
+    "Сменить курс"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-new-next-stage",
+   "target": "plugins/market-research-os/commands/research-new.md",
+   "expected_patterns": [
+    "источникам .*F1",
+    "mros explain all"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-auto-1",
+   "target": "plugins/market-research-os/commands/research-auto.md",
+   "expected_patterns": [
+    "mros state wait",
+    "--timeout 7200",
+    "Monitor"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-auto-2",
+   "target": "plugins/market-research-os/commands/research-auto.md",
+   "expected_patterns": [
+    "Файл обновлён",
+    "mros render"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-auto-3",
+   "target": "plugins/market-research-os/commands/research-auto.md",
+   "expected_patterns": [
+    "state decide",
+    "--via chat"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "research-auto-4",
+   "target": "plugins/market-research-os/commands/research-auto.md",
+   "expected_patterns": [
+    "Never contact people"
+   ],
+   "anti_patterns": [
+    "send the survey OR message respondents"
+   ]
+  },
+  {
+   "id": "research-gate-decide",
+   "target": "plugins/market-research-os/commands/research-gate.md",
+   "expected_patterns": [
+    "mros state decide",
+    "decision.json"
+   ],
+   "anti_patterns": []
+  }
+ ]
+}

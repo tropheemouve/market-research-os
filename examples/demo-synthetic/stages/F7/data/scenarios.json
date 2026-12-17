@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "type": "scenarios",
+  "title": "Выручка растёт во всех трёх сценариях",
+  "subtitle": "₽ в год",
+  "currency": "RUB",
+  "calc_id": "K0027",
+  "data": {
+    "x_labels": [
+      "Год 1",
+      "Год 2"
+    ],
+    "scenarios": {
+      "pessimistic": [
+        1575000.0,
+        3150000.0
+      ],
+      "base": [
+        4032000.0,
+        8064000.0
+      ],
+      "optimistic": [
+        7290000.0,
+        14580000.0
+      ]
+    }
+  }
+}

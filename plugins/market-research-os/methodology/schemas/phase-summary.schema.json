@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/phase-summary.schema.json",
+  "title": "Stage summary for the research artifact (stages/<unit>/summary.json), written by the phase-writer",
+  "type": "object",
+  "required": ["unit", "verdict_ru", "headline_numbers", "next_ru", "attention"],
+  "properties": {
+    "unit": {"type": "string", "minLength": 1},
+    "verdict_ru": {"type": "string", "minLength": 10, "maxLength": 320},
+    "headline_numbers": {
+      "type": "array", "maxItems": 3,
+      "items": {"type": "object", "required": ["value", "label_ru", "ref"],
+                "properties": {"value": {"type": "string", "minLength": 1, "maxLength": 24},
+                               "label_ru": {"type": "string", "minLength": 3, "maxLength": 140},
+                               "ref": {"type": "string", "pattern": "^[CK][0-9]{4,}$"}},
+                "additionalProperties": false}
+    },
+    "next_ru": {"type": "string", "minLength": 3, "maxLength": 200},
+    "attention": {"enum": ["none", "decision", "field"]},
+    "written_at": {"type": "string"}
+  },
+  "additionalProperties": false
+}

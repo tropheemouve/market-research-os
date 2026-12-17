@@ -1,0 +1,23 @@
+{
+  "currency": "RUB",
+  "rows": [
+    {
+      "too_cheap": 300,
+      "cheap": 500,
+      "expensive": 900,
+      "too_expensive": 1300
+    },
+    {
+      "too_cheap": 250,
+      "cheap": 450,
+      "expensive": 700,
+      "too_expensive": 1000
+    },
+    {
+      "too_cheap": 600,
+      "cheap": 800,
+      "expensive": 1200,
+      "too_expensive": 1500
+    }
+  ]
+}

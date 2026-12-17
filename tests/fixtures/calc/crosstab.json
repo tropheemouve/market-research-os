@@ -1,0 +1,38 @@
+{
+  "row": "problem_top3",
+  "col": "segment",
+  "rows": [
+    {
+      "segment": "A",
+      "problem_top3": "yes"
+    },
+    {
+      "segment": "A",
+      "problem_top3": "yes"
+    },
+    {
+      "segment": "A",
+      "problem_top3": "no"
+    },
+    {
+      "segment": "B",
+      "problem_top3": "no"
+    },
+    {
+      "segment": "B",
+      "problem_top3": "yes"
+    },
+    {
+      "segment": "B",
+      "problem_top3": "no"
+    },
+    {
+      "segment": "A",
+      "problem_top3": "yes"
+    },
+    {
+      "segment": "B",
+      "problem_top3": "no"
+    }
+  ]
+}

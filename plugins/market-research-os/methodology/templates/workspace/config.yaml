@@ -1,0 +1,14 @@
+# Defaults for a new research workspace (mros new fills slug, title, track, geo, currency, year, created, thresholds).
+budgets:
+  max_searches_per_question: 8
+  max_fetches_per_question: 6
+  max_parallel_agents: 4
+  tokens_per_unit: 300000
+gates:
+  autonomy: auto_on_clear_pass
+kill_criteria: []
+# Field stages (interviews, survey, demand and price tests): ask — wait for your data or decision;
+# assume — the agent models the stage on labelled assumptions; skip — the stage is skipped.
+field_mode: ask
+# Look of index.html: mindhalla (paper, graphite, terracotta), forest (white, graphite, green) or steel (cold paper, black, blue).
+theme: mindhalla

@@ -1,0 +1,69 @@
+{
+  "calc_id": "K0027",
+  "name": "scenarios",
+  "inputs": {
+    "target": "bottom_up",
+    "base": {
+      "N": 1680,
+      "p": 0.1,
+      "f": 12,
+      "price": 4000
+    },
+    "scenarios": {
+      "pessimistic": {
+        "N": 1500,
+        "p": 0.05,
+        "price": 3500
+      },
+      "base": {},
+      "optimistic": {
+        "N": 1800,
+        "p": 0.15,
+        "price": 4500
+      }
+    }
+  },
+  "input_claims": [],
+  "formula": "bottom_up(base ⊕ scenario overrides) for each scenario",
+  "result": {
+    "target": "bottom_up",
+    "scenarios": {
+      "pessimistic": {
+        "overrides": {
+          "N": 1500,
+          "p": 0.05,
+          "price": 3500
+        },
+        "result": {
+          "customers": 75.0,
+          "purchases": 900.0,
+          "value": 3150000.0,
+          "unit": null
+        }
+      },
+      "base": {
+        "overrides": {},
+        "result": {
+          "customers": 168.0,
+          "purchases": 2016.0,
+          "value": 8064000.0,
+          "unit": null
+        }
+      },
+      "optimistic": {
+        "overrides": {
+          "N": 1800,
+          "p": 0.15,
+          "price": 4500
+        },
+        "result": {
+          "customers": 270.0,
+          "purchases": 3240.0,
+          "value": 14580000.0,
+          "unit": null
+        }
+      }
+    }
+  },
+  "warnings": []
+}

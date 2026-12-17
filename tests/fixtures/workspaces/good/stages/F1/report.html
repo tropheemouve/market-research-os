@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ф1. Outside-in: кабинетная оценка — тестовая фикстура — Тестовая фикстура: велосервис (вымышленные данные)</title>
+<meta name="author" content="Mindhalla"><meta name="generator" content="market-research-os by Mindhalla">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --ink-1: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #6f6e69;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.10);
+  --neutral: #f0efec;
+  --muted-mark: #b9b8b0;
+  --accent: #2a78d6;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #006300;
+  --seq-1: #86b6ef;
+  --seq-2: #3987e5;
+  --seq-3: #1c5cab;
+  --seq-4: #0d366b;
+  --seq-track: #cde2fb;
+  --neg-1: #f3a9a8;
+  --neg-2: #e34948;
+  --neg-3: #9e2d2c;
+  --on-seq-1: #0b0b0b;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #ffffff;
+  --on-seq-4: #ffffff;
+  --on-neg-1: #0b0b0b;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #ffffff;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #eda100;
+  --s5: #e87ba4;
+  --s6: #008300;
+  --s7: #6250d6;
+  --s8: #e34948;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --ink-1: #f0efec;
+  --ink-2: #c3c2b7;
+  --ink-3: #a3a29b;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255,255,255,0.10);
+  --neutral: #383835;
+  --muted-mark: #5d5c57;
+  --accent: #3987e5;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #0ca30c;
+  --seq-1: #184f95;
+  --seq-2: #2a78d6;
+  --seq-3: #6da7ec;
+  --seq-4: #b7d3f6;
+  --seq-track: #1f2a3a;
+  --neg-1: #9e2d2c;
+  --neg-2: #e34948;
+  --neg-3: #f3a9a8;
+  --on-seq-1: #ffffff;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #0b0b0b;
+  --on-seq-4: #0b0b0b;
+  --on-neg-1: #ffffff;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #0b0b0b;
+  --s1: #3987e5;
+  --s2: #d95926;
+  --s3: #199e70;
+  --s4: #c98500;
+  --s5: #d55181;
+  --s6: #008300;
+  --s7: #9085e9;
+  --s8: #e66767;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --ink-1: #f0efec;
+  --ink-2: #c3c2b7;
+  --ink-3: #a3a29b;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255,255,255,0.10);
+  --neutral: #383835;
+  --muted-mark: #5d5c57;
+  --accent: #3987e5;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #0ca30c;
+  --seq-1: #184f95;
+  --seq-2: #2a78d6;
+  --seq-3: #6da7ec;
+  --seq-4: #b7d3f6;
+  --seq-track: #1f2a3a;
+  --neg-1: #9e2d2c;
+  --neg-2: #e34948;
+  --neg-3: #f3a9a8;
+  --on-seq-1: #ffffff;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #0b0b0b;
+  --on-seq-4: #0b0b0b;
+  --on-neg-1: #ffffff;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #0b0b0b;
+  --s1: #3987e5;
+  --s2: #d95926;
+  --s3: #199e70;
+  --s4: #c98500;
+  --s5: #d55181;
+  --s6: #008300;
+  --s7: #9085e9;
+  --s8: #e66767;
+}
+@media print {
+  :root, :root[data-theme="dark"] {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --ink-1: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #6f6e69;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.10);
+  --neutral: #f0efec;
+  --muted-mark: #b9b8b0;
+  --accent: #2a78d6;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #006300;
+  --seq-1: #86b6ef;
+  --seq-2: #3987e5;
+  --seq-3: #1c5cab;
+  --seq-4: #0d366b;
+  --seq-track: #cde2fb;
+  --neg-1: #f3a9a8;
+  --neg-2: #e34948;
+  --neg-3: #9e2d2c;
+  --on-seq-1: #0b0b0b;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #ffffff;
+  --on-seq-4: #ffffff;
+  --on-neg-1: #0b0b0b;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #ffffff;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #eda100;
+  --s5: #e87ba4;
+  --s6: #008300;
+  --s7: #6250d6;
+  --s8: #e34948;
+  }
+}
+/* market-research-os report styles. Colour tokens are injected from mros.render.theme (light/dark/print). */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--page); color: var(--ink-1);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; hyphens: auto; overflow-wrap: break-word;
+}
+.report { max-width: 1180px; margin: 0 auto; padding: 48px 24px 64px; }
+.report-head { max-width: 760px; margin-bottom: 32px; }
+.kicker { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; }
+.meta { margin: 0; font-size: 14px; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--border);
+  font-size: 12px; letter-spacing: 0.02em; color: var(--ink-1); background: var(--surface); }
+.layout { display: grid; grid-template-columns: minmax(0, 760px) minmax(0, 300px); gap: 48px; align-items: start; }
+.body { min-width: 0; }
+.body h2 { margin: 48px 0 12px; font-size: 23px; line-height: 1.2; letter-spacing: -0.01em; }
+.body h3 { margin: 32px 0 8px; font-size: 18px; line-height: 1.3; }
+.body p, .body li { max-width: 72ch; }
+.body p { margin: 0 0 16px; }
+.body ul, .body ol { padding-left: 24px; margin: 0 0 16px; }
+.body li { margin: 0 0 6px; }
+.body blockquote { margin: 0 0 16px; padding: 8px 16px; border-left: 2px solid var(--axis); color: var(--ink-2); }
+.body code { font-size: 0.9em; padding: 1px 4px; border-radius: 4px; background: var(--neutral); }
+.body h2:first-of-type { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; margin: 0 0 16px; font-size: 14px; line-height: 1.4; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--grid); }
+th { font-weight: 600; color: var(--ink-2); font-size: 13px; }
+td { font-variant-numeric: tabular-nums lining-nums; }
+.table-wrap { overflow-x: auto; margin: 0 0 16px; }
+.table-wrap table { margin: 0; }
+sup.ref { font-size: 0.68em; line-height: 0; margin-left: 1px; }
+sup.ref a { color: var(--ink-3); text-decoration: none; font-variant-numeric: tabular-nums; }
+sup.ref a:hover { color: var(--accent); text-decoration: underline; }
+a { color: var(--accent); }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 0 0 32px; max-width: 760px; }
+.kpi { padding: 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.kpi .label { margin: 0 0 6px; font-size: 13px; color: var(--ink-2); }
+.kpi .value { margin: 0; font-size: 26px; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+.kpi .conf { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
+.chart-card { margin: 24px 0 32px; padding: 20px 20px 12px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--surface); break-inside: avoid; }
+.chart-title { margin: 0 0 4px; font-size: 17px; font-weight: 650; line-height: 1.3; }
+.chart-sub { margin: 0 0 12px; font-size: 13px; color: var(--ink-2); }
+.chart-scroll { overflow-x: auto; margin: 0 -4px; padding: 0 4px; }
+.chart { display: block; width: 100%; min-width: 560px; height: auto; }
+.scroll-hint { display: none; margin: 6px 0 0; font-size: 12px; color: var(--ink-3); }
+.unit-line, .chart-source { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
+.chart-source { letter-spacing: 0.02em; }
+.chart-table { margin-top: 8px; font-size: 13px; }
+.chart-table summary { cursor: pointer; color: var(--ink-2); }
+.fallback-note { margin: 0 0 8px; font-size: 13px; color: var(--ink-2); }
+.chart-error { color: var(--critical); }
+.gate-box { margin: 40px 0; padding: 20px 24px; border: 1px solid var(--axis); border-radius: 12px; background: var(--surface); }
+.gate-box h2 { margin-top: 0; }
+.rail { position: sticky; top: 24px; font-size: 14px; color: var(--ink-2); }
+.rail section { padding: 16px 0; border-top: 1px solid var(--grid); }
+.rail h3 { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.rail p { margin: 0 0 6px; }
+.rail .num { font-variant-numeric: tabular-nums; color: var(--ink-1); font-weight: 600; }
+.appendix { margin-top: 56px; font-size: 14px; }
+.appendix ol { padding-left: 0; list-style: none; }
+.appendix li { margin: 0 0 12px; padding-top: 12px; border-top: 1px solid var(--grid); max-width: none; }
+.appendix .id { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink-1); }
+.appendix .muted { color: var(--ink-3); }
+.appendix a { word-break: break-all; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 0 24px; }
+footer { margin-top: 48px; font-size: 12px; color: var(--ink-3); }
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .rail { position: static; }
+}
+@media (max-width: 600px) {
+  .report { padding: 32px 16px 48px; }
+  h1 { font-size: 27px; }
+  .body h2 { font-size: 20px; }
+  .chart-card { padding: 16px 12px 8px; }
+  .scroll-hint { display: block; }
+}
+@media print {
+  @page { size: A4; margin: 16mm; }
+  body { background: #fff; font-size: 11pt; }
+  .report { padding: 0; max-width: none; }
+  .layout { grid-template-columns: 1fr; }
+  .rail { position: static; }
+  .chart-card, .kpi, .gate-box { break-inside: avoid; }
+  .chart { min-width: 0; }
+  .chart-scroll { overflow: visible; }
+  .scroll-hint { display: none; }
+  a { color: inherit; }
+}
+
+footer.brand{max-width:72rem;margin:3rem auto 2rem;padding:1rem 1.25rem 0;border-top:1px solid var(--line, #ddd);font-size:.8rem;color:var(--muted, #666)}
+</style>
+</head>
+<body>
+<main class="report"><header class="report-head"><p class="kicker">Исследование рынка · F1 · Outside-in: кабинетная оценка</p><h1>Ф1. Outside-in: кабинетная оценка — тестовая фикстура</h1><p class="meta"><span>Тестовая фикстура: велосервис (вымышленные данные)</span><span>1 ноября 2026</span><span class="badge">на воротах</span></p></header><div class="layout"><article class="body"><blockquote>
+<p>Тестовая фикстура для проверок <code>mros check</code>: все данные вымышленные.</p>
+</blockquote>
+<h2>Вывод</h2>
+<p>Рынок структурно не закрыт: блокирующих факторов не найдено <sup class="ref"><a href="#c0009">C0009</a></sup>, а SAM v1 по двум методам — 94–108 млн ₽ <sup class="ref"><a href="#k0001">K0001</a>, <a href="#k0002">K0002</a></sup>.</p>
+<h2>Ответы на вопросы фазы</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Задание</th>
+<th>Статус</th>
+<th>Ссылки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Границы рынка и цепочка ценности</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0001">C0001</a></sup></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Макросреда, регуляторика, why now</td>
+<td>partial</td>
+<td><sup class="ref"><a href="#c0009">C0009</a></sup></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Пять сил и экономика игроков</td>
+<td>GAP</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Sizing v1 сверху вниз и снизу вверх</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#k0001">K0001</a>, <a href="#k0002">K0002</a>, <a href="#k0003">K0003</a></sup></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Конкуренты в четырёх слоях и отзывы</td>
+<td>partial</td>
+<td><sup class="ref"><a href="#c0004">C0004</a>, <a href="#c0008">C0008</a></sup></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Сегменты-кандидаты</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0010">C0010</a></sup></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Старт рекрутинга для Ф2</td>
+<td>GAP</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Ключевые числа</h2>
+<ul>
+<li>Парк велосипедов в 2025 году — 312 тыс. шт. <sup class="ref"><a href="#c0001">C0001</a></sup>.</li>
+<li>Рынок ремонта и обслуживания велосипедов — около 540 млн ₽, одна оценка с низкой уверенностью <sup class="ref"><a href="#c0002">C0002</a></sup>.</li>
+<li>SAM v1 сверху вниз — 108 млн ₽ <sup class="ref"><a href="#c0011">C0011</a></sup>; снизу вверх — 93,9 млн ₽ <sup class="ref"><a href="#c0012">C0012</a></sup>; расхождение ×1,15 <sup class="ref"><a href="#k0003">K0003</a></sup>.</li>
+</ul>
+<figure class="chart-card"><figcaption><p class="chart-title">Комплексное обслуживание — около 20 % рынка</p><p class="chart-sub">₽ в год · оценка 2025</p></figcaption><div class="chart-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" class="chart" role="img" aria-label="Комплексное обслуживание — около 20 % рынка" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"><rect x="24" y="38" width="230" height="230" rx="3" style="fill:var(--seq-1);stroke:var(--surface);stroke-width:2"><title>TAM: 540 млн ₽</title></rect><rect x="24" y="165.1" width="102.9" height="102.9" rx="3" style="fill:var(--seq-2);stroke:var(--surface);stroke-width:2"><title>SAM: 108 млн ₽</title></rect><line x1="254" y1="38" x2="296" y2="42" style="stroke:var(--axis);stroke-width:1"/><text x="304" y="46" font-size="14" text-anchor="start" font-weight="600" style="fill:var(--ink-1)">TAM — 540 млн ₽</text><text x="304" y="64" font-size="11" text-anchor="start" style="fill:var(--ink-3)">100 %</text><text x="304" y="77.8" font-size="11" text-anchor="start" style="fill:var(--ink-3)">ремонт и обслуживание велосипедов</text><line x1="126.9" y1="165.1" x2="296" y2="120" style="stroke:var(--axis);stroke-width:1"/><text x="304" y="124" font-size="14" text-anchor="start" font-weight="600" style="fill:var(--ink-1)">SAM — 108 млн ₽</text><text x="304" y="142" font-size="11" text-anchor="start" style="fill:var(--ink-3)">20 % от TAM</text><text x="304" y="155.8" font-size="11" text-anchor="start" style="fill:var(--ink-3)">комплексное обслуживание, допущение 20 %</text><text x="24" y="292" font-size="11" text-anchor="start" style="fill:var(--ink-3)">площадь квадрата пропорциональна значению</text></svg></div><p class="scroll-hint">график шире экрана — листайте вбок →</p><details class="chart-table"><summary>Таблица данных</summary><div class="table-wrap"><table class="data-table"><thead><tr><th>Уровень</th><th>Значение</th><th>Доля</th><th>Комментарий</th></tr></thead><tbody><tr><td>TAM</td><td>540 млн ₽</td><td>100 %</td><td>ремонт и обслуживание велосипедов</td></tr><tr><td>SAM</td><td>108 млн ₽</td><td>20 % от TAM</td><td>комплексное обслуживание, допущение 20 %</td></tr></tbody></table></div></details><p class="chart-source">Источник: <a href="#c0002">C0002</a>, <a href="#c0011">C0011</a> · расчёт <a href="#k0001">K0001</a></p></figure><figure class="chart-card"><figcaption><p class="chart-title">Две оценки SAM близки друг к другу</p><p class="chart-sub">₽ в год · сверху вниз и снизу вверх</p></figcaption><div class="chart-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 80" class="chart" role="img" aria-label="Две оценки SAM близки друг к другу" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"><line x1="230" y1="6" x2="230" y2="74" style="stroke:var(--axis);stroke-width:1"/><text x="8" y="25" font-size="12" text-anchor="start" style="fill:var(--ink-1)">Сверху вниз</text><path d="M230 12H596Q600 12 600 16V26Q600 30 596 30H230Z" style="fill:var(--accent)"><title>Сверху вниз: 108 млн ₽</title></path><text x="608" y="25" font-size="11" text-anchor="start" style="fill:var(--ink-2)">108 млн ₽</text><text x="8" y="55" font-size="12" text-anchor="start" style="fill:var(--ink-1)">Снизу вверх</text><path d="M230 42H547.5Q551.5 42 551.5 46V56Q551.5 60 547.5 60H230Z" style="fill:var(--accent)"><title>Снизу вверх: 93,9 млн ₽</title></path><text x="559.5" y="55" font-size="11" text-anchor="start" style="fill:var(--ink-2)">93,9 млн ₽</text></svg></div><p class="scroll-hint">график шире экрана — листайте вбок →</p><details class="chart-table"><summary>Таблица данных</summary><div class="table-wrap"><table class="data-table"><thead><tr><th>Элемент</th><th>Значение</th></tr></thead><tbody><tr><td>Сверху вниз</td><td>108 млн ₽</td></tr><tr><td>Снизу вверх</td><td>93,9 млн ₽</td></tr></tbody></table></div></details><p class="chart-source">Источник: <a href="#c0011">C0011</a>, <a href="#c0012">C0012</a> · расчёт <a href="#k0003">K0003</a></p></figure><h2>Доказательства</h2>
+<p>Цена комплексного обслуживания велосипеда — от 1 800 ₽ за визит <sup class="ref"><a href="#c0004">C0004</a></sup>. Владелец велосипеда потратил 9 тыс. ₽ на замену трансмиссии в мастерской <sup class="ref"><a href="#c0008">C0008</a></sup>; это прокси-сигнал боли, уровень доказательства 2.</p>
+<h2>Сегменты-кандидаты</h2>
+<p>Три сегмента-кандидата с доступом к людям для интервью <sup class="ref"><a href="#c0010">C0010</a></sup>: городские пользователи, курьеры на велосипедах и владельцы электровелосипедов.</p>
+<h2>Пробелы и допущения</h2>
+<ul>
+<li>Доля комплексного обслуживания в выручке рынка 20 % — допущение <sup class="ref"><a href="#c0005">C0005</a></sup>, проверяется в поле.</li>
+<li>Число активных велосипедистов 79 000 — допущение <sup class="ref"><a href="#c0006">C0006</a></sup>.</li>
+<li>Средний годовой чек обслуживания 5 400 ₽ — допущение <sup class="ref"><a href="#c0007">C0007</a></sup>.</li>
+</ul>
+<h2>Ворота</h2>
+<p>Исход G1 по расчёту — pass <sup class="ref"><a href="#k0004">K0004</a></sup>; решение за человеком, подробности в gate.md.</p>
+<section class="gate-box"><h2>Ревью ворот</h2><p>Ворота: Ф1 (G1)
+Что проверяли: нет ли блокирующих факторов и есть ли сегменты-кандидаты с доступом к людям.</p>
+<h2>Порог из Ф0 → факт</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Метрика</th>
+<th>Порог</th>
+<th>Факт</th>
+<th>Исход</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Блокирующие факторы</td>
+<td>= 0</td>
+<td>0 <sup class="ref"><a href="#c0009">C0009</a></sup></td>
+<td>pass</td>
+</tr>
+<tr>
+<td>Сегменты-кандидаты с доступом</td>
+<td>≥ 2</td>
+<td>3 <sup class="ref"><a href="#c0010">C0010</a></sup></td>
+<td>pass</td>
+</tr>
+</tbody>
+</table></div>
+<p>Максимальный уровень доказательств: 2
+Что опровергнуто: ничего
+Исход: pass
+Рекомендация: переходить к Ф2 после решения человека, потому что следующая фаза полевая.
+Решение: pending-human
+Следующие гипотезы в работу: острота боли у городских велосипедистов.</p>
+</section><section class="appendix"><h2>Источники и утверждения</h2><h3>Утверждения</h3><ol><li id="c0009"><span class="id">C0009</span> · допущение · уровень 1 · уверенность средняя<br>Блокирующих регуляторных факторов в просмотренных нормах не найдено<br><span class="muted">Без внешнего источника</span></li><li id="c0001"><span class="id">C0001</span> · факт · уровень 2 · уверенность высокая · ключевое<br>В 2025 году в регионе зарегистрировано 312 тыс. велосипедов<br><span class="muted">Источники: <a href="#s0001">S0001</a>, <a href="#s0002">S0002</a></span></li><li id="c0004"><span class="id">C0004</span> · факт · уровень 2 · уверенность средняя<br>Комплексное обслуживание велосипеда стоит от 1 800 ₽ за визит<br><span class="muted">Источники: <a href="#s0004">S0004</a></span></li><li id="c0008"><span class="id">C0008</span> · факт · уровень 2 · уверенность средняя<br>Владелец велосипеда потратил 9 тыс. ₽ на замену трансмиссии в мастерской <span class="muted">(прокси: отзыв с форума)</span><br><span class="muted">Источники: <a href="#s0003">S0003</a></span></li><li id="c0010"><span class="id">C0010</span> · допущение · уровень 1 · уверенность средняя<br>Сегментов-кандидатов с доступом к людям для интервью — 3<br><span class="muted">Без внешнего источника</span></li><li id="c0002"><span class="id">C0002</span> · оценка · уровень 2 · уверенность низкая · ключевое<br>Рынок ремонта и обслуживания велосипедов оценивается в 540 млн ₽ <span class="muted">(single-source: только оценка аналитиков, нужна вторая)</span><br><span class="muted">Источники: <a href="#s0002">S0002</a></span></li><li id="c0011"><span class="id">C0011</span> · расчёт · уровень 1 · уверенность средняя · ключевое<br>SAM v1 сверху вниз ≈ 108 млн ₽<br><span class="muted">Без внешнего источника · расчёт <a href="#k0001">K0001</a></span></li><li id="c0012"><span class="id">C0012</span> · расчёт · уровень 1 · уверенность средняя<br>SAM v1 снизу вверх ≈ 93,9 млн ₽<br><span class="muted">Без внешнего источника · расчёт <a href="#k0002">K0002</a></span></li><li id="c0005"><span class="id">C0005</span> · допущение · уровень 1 · уверенность низкая<br>Доля комплексного обслуживания в выручке рынка — 20%<br><span class="muted">Без внешнего источника</span></li><li id="c0006"><span class="id">C0006</span> · допущение · уровень 1 · уверенность низкая<br>Активных городских велосипедистов в регионе около 79 000<br><span class="muted">Без внешнего источника</span></li><li id="c0007"><span class="id">C0007</span> · допущение · уровень 1 · уверенность низкая<br>Средний годовой чек обслуживания велосипеда — 5 400 ₽<br><span class="muted">Без внешнего источника</span></li></ol><h3>Расчёты</h3><ol><li id="k0001"><span class="id">K0001</span> · top_down · входы: C0002, C0005<br><span class="muted">stages/F1/data/calc-top_down-0001.json</span></li><li id="k0002"><span class="id">K0002</span> · bottom_up · входы: C0006, C0003, C0007<br><span class="muted">stages/F1/data/calc-bottom_up-0002.json</span></li><li id="k0003"><span class="id">K0003</span> · triangulate · входы: без ссылок на утверждения<br><span class="muted">stages/F1/data/calc-triangulate-0003.json</span></li><li id="k0004"><span class="id">K0004</span> · gate_check · входы: без ссылок на утверждения<br><span class="muted">stages/F1/data/calc-gate_check-0004.json</span></li></ol><h3>Источники</h3><ol><li id="s0001"><span class="id">S0001</span> · Статслужба (фикстура), «Парк велосипедов, 2025», 2026 · первичный · получен 2026-11-01<br><a href="https://stat.example.gov.ru/bikes-2025">https://stat.example.gov.ru/bikes-2025</a></li><li id="s0002"><span class="id">S0002</span> · Аналитика (фикстура), «Обзор рынка велосервиса», 2026 · вторичный · получен 2026-11-01<br><a href="https://analytics.example.org/bike-review">https://analytics.example.org/bike-review</a></li><li id="s0004"><span class="id">S0004</span> · Мастерская (фикстура), «Цены на обслуживание», 2026 · первичный · получен 2026-11-01<br><a href="https://shop.example.com/prices">https://shop.example.com/prices</a></li><li id="s0003"><span class="id">S0003</span> · Форум (фикстура), «Ветка про ремонт велосипеда», 2026 · вторичный · получен 2026-11-01<br><a href="https://forum.example.net/thread/bike">https://forum.example.net/thread/bike</a></li></ol></section></article><aside class="rail"><section><h3>Доказательства</h3><p>Источников фазы: <span class="num">4</span>, первичных <span class="num">2</span></p><p>Утверждений в отчёте: <span class="num">11</span></p><p>допущение: <span class="num">5</span></p><p>расчёт: <span class="num">2</span></p><p>оценка: <span class="num">1</span></p><p>факт: <span class="num">3</span></p></section><section><h3>Уровни доказательств</h3><p>Уровень 5: <span class="num">0</span></p><p>Уровень 4: <span class="num">0</span></p><p>Уровень 3: <span class="num">0</span></p><p>Уровень 2: <span class="num">4</span></p><p>Уровень 1: <span class="num">7</span></p></section><section><h3>Пробелы</h3><p>Заданий без ответа (GAP): <span class="num">2</span></p></section><section><h3>Аудит</h3><p>Проверено утверждений: <span class="num">4</span></p><p>Ключевых без подтверждения: <span class="num">0</span></p><p>Слабых: <span class="num">1</span></p></section><section><h3>Как читать</h3><p>Ссылки C… ведут к утверждениям, S… — к источникам, K… — к расчётам. Уровень доказательства: 5 — деньги, 4 — обязательство, 3 — наблюдаемое поведение, 2 — прошлое поведение, 1 — мнение.</p></section></aside></div><footer>Собрано market-research-os из ledger и расчётов рабочей папки good. Каждое число ссылается на утверждение или расчёт.</footer></main>
+<footer class="brand">market-research-os · by Mindhalla</footer>
+</body>
+</html>

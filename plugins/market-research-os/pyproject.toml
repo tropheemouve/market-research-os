@@ -1,0 +1,10 @@
+[project]
+name = "market-research-os"
+version = "0.3.0"
+description = "The mros CLI behind the market-research-os plugin. Run it through scripts/mros; it is not published to PyPI."
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6.0",
+    "jsonschema>=4.21",
+    "markdown-it-py>=3.0",
+]

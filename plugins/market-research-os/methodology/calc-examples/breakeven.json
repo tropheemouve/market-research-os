@@ -1,0 +1,15 @@
+{
+  "target": "unit_economics",
+  "base": {
+    "cac": 50000,
+    "arpu": 20000,
+    "gross_margin": 0.4,
+    "monthly_churn": 0.05
+  },
+  "variable": "arpu",
+  "output": "ltv_minus_cac",
+  "bounds": [
+    0,
+    100000
+  ]
+}

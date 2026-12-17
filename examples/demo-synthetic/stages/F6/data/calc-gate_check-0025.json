@@ -1,0 +1,40 @@
+{
+  "calc_id": "K0025",
+  "name": "gate_check",
+  "inputs": {
+    "gate": "G6",
+    "thresholds": [
+      {
+        "metric": "channels_with_known_cac",
+        "op": ">=",
+        "value": 1,
+        "unit": "channels"
+      }
+    ],
+    "measured": {
+      "channels_with_known_cac": {
+        "value": 2,
+        "ref": "C0064"
+      }
+    }
+  },
+  "input_claims": [],
+  "formula": "per threshold: pass if met and outside ±10% band; borderline inside band or weak evidence; else fail; any tripped kill criterion (metric op value is true) forces fail",
+  "result": {
+    "gate": "G6",
+    "criteria": [
+      {
+        "metric": "channels_with_known_cac",
+        "op": ">=",
+        "threshold": 1.0,
+        "value": 2.0,
+        "evidence_level": null,
+        "ref": "C0064",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      }
+    ],
+    "outcome": "pass"
+  },
+  "warnings": []
+}

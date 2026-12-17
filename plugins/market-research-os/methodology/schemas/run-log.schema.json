@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/run-log.schema.json",
+  "title": "Per-unit run log: one record per spawned agent, for token accounting (stages/<unit>/run-log.json)",
+  "type": "object",
+  "required": ["unit", "spawns"],
+  "properties": {
+    "unit": {"type": "string", "minLength": 1},
+    "spawns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["agent", "prompt_chars", "reply_chars"],
+        "properties": {
+          "at": {"type": ["string", "null"]},
+          "agent": {"type": "string", "minLength": 1},
+          "question": {"type": ["string", "null"]},
+          "prompt_chars": {"type": ["integer", "null"], "minimum": 0},
+          "reply_chars": {"type": ["integer", "null"], "minimum": 0},
+          "searches": {"type": ["integer", "null"], "minimum": 0},
+          "fetches": {"type": ["integer", "null"], "minimum": 0},
+          "failed_fetches": {"type": ["integer", "null"], "minimum": 0},
+          "status": {"type": ["string", "null"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "notes": {"type": "object"}
+  },
+  "additionalProperties": false
+}

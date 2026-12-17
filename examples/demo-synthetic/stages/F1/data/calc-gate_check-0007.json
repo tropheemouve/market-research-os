@@ -1,0 +1,81 @@
+{
+  "calc_id": "K0007",
+  "name": "gate_check",
+  "inputs": {
+    "gate": "G1",
+    "thresholds": [
+      {
+        "metric": "blocking_factors",
+        "op": "==",
+        "value": 0,
+        "unit": "count"
+      },
+      {
+        "metric": "candidate_segments_with_access",
+        "op": ">=",
+        "value": 2,
+        "unit": "segments"
+      },
+      {
+        "metric": "sam_v1_rub",
+        "op": ">=",
+        "value": 50000000,
+        "unit": "RUB",
+        "note": "порог SAM v1 из F0: 50 млн ₽"
+      }
+    ],
+    "measured": {
+      "blocking_factors": {
+        "value": 0,
+        "ref": "C0005"
+      },
+      "candidate_segments_with_access": {
+        "value": 3,
+        "ref": "C0009"
+      },
+      "sam_v1_rub": {
+        "value": 60480000.0,
+        "ref": "C0012"
+      }
+    }
+  },
+  "input_claims": [],
+  "formula": "per threshold: pass if met and outside ±10% band; borderline inside band or weak evidence; else fail; any tripped kill criterion (metric op value is true) forces fail",
+  "result": {
+    "gate": "G1",
+    "criteria": [
+      {
+        "metric": "blocking_factors",
+        "op": "==",
+        "threshold": 0.0,
+        "value": 0.0,
+        "evidence_level": null,
+        "ref": "C0005",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      },
+      {
+        "metric": "candidate_segments_with_access",
+        "op": ">=",
+        "threshold": 2.0,
+        "value": 3.0,
+        "evidence_level": null,
+        "ref": "C0009",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      },
+      {
+        "metric": "sam_v1_rub",
+        "op": ">=",
+        "threshold": 50000000.0,
+        "value": 60480000.0,
+        "evidence_level": null,
+        "ref": "C0012",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      }
+    ],
+    "outcome": "pass"
+  },
+  "warnings": []
+}

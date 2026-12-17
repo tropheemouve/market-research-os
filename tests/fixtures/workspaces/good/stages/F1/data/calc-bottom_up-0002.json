@@ -1,0 +1,33 @@
+{
+  "calc_id": "K0002",
+  "name": "bottom_up",
+  "inputs": {
+    "N": {
+      "value": 79000,
+      "claim": "C0006"
+    },
+    "p": {
+      "value": 0.22,
+      "claim": "C0003"
+    },
+    "f": 1,
+    "price": {
+      "value": 5400,
+      "claim": "C0007"
+    },
+    "unit": "RUB"
+  },
+  "input_claims": [
+    "C0006",
+    "C0003",
+    "C0007"
+  ],
+  "formula": "value = N × p × f × P̄; customers = N × p; purchases = N × p × f",
+  "result": {
+    "customers": 17380.0,
+    "purchases": 17380.0,
+    "value": 93852000.0,
+    "unit": "RUB"
+  },
+  "warnings": []
+}

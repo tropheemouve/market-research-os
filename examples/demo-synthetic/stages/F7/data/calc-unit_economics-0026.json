@@ -1,0 +1,36 @@
+{
+  "calc_id": "K0026",
+  "name": "unit_economics",
+  "inputs": {
+    "cac": {
+      "value": 16000,
+      "claim": "C0063"
+    },
+    "arpu": 4000,
+    "gross_margin": {
+      "value": 0.8,
+      "claim": "C0065"
+    },
+    "monthly_churn": {
+      "value": 0.03,
+      "claim": "C0066"
+    }
+  },
+  "input_claims": [
+    "C0063",
+    "C0065",
+    "C0066"
+  ],
+  "formula": "CAC = spend / new customers; LTV = ARPU × GM × lifetime (lifetime = 1/churn); payback = CAC / (ARPU × GM)",
+  "result": {
+    "cac": 16000.0,
+    "ltv": 106666.666667,
+    "ltv_to_cac": 6.666667,
+    "cac_payback_months": 5.0,
+    "ltv_minus_cac": 90666.666667,
+    "lifetime_months": 33.333333
+  },
+  "warnings": [
+    "RETENTION_ASSUMED: churn/lifetime is an assumption until measured — mark it as such"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "calc_id": "K0024",
+  "name": "weighted_score",
+  "inputs": {
+    "criteria": [
+      {
+        "name": "охват",
+        "weight": 2
+      },
+      {
+        "name": "стоимость",
+        "weight": 3
+      }
+    ],
+    "options": [
+      {
+        "name": "реклама",
+        "scores": {
+          "охват": 4,
+          "стоимость": 3
+        }
+      },
+      {
+        "name": "партнёры",
+        "scores": {
+          "охват": 3,
+          "стоимость": 4
+        }
+      }
+    ]
+  },
+  "input_claims": [],
+  "formula": "score = Σ(weight × score) / Σ weight",
+  "result": {
+    "options": [
+      {
+        "name": "партнёры",
+        "score": 3.6,
+        "rank": 1
+      },
+      {
+        "name": "реклама",
+        "score": 3.4,
+        "rank": 2
+      }
+    ],
+    "weights_total": 5.0
+  },
+  "warnings": []
+}

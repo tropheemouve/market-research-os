@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/audit.schema.json",
+  "title": "Evidence audit (stages/<p>/audit.json, written by the evidence-auditor agent)",
+  "type": "object",
+  "required": ["phase", "auditor", "mode", "audited_at", "claims", "summary"],
+  "properties": {
+    "phase": {"type": "string"},
+    "auditor": {"type": "string", "minLength": 1},
+    "mode": {"enum": ["standard", "adversarial"]},
+    "audited_at": {"type": "string"},
+    "synthetic": {"type": "boolean"},
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "verdict", "reason", "checked"],
+        "properties": {
+          "claim_id": {"type": "string", "pattern": "^C[0-9]{4,}$"},
+          "verdict": {"enum": ["supported", "weak", "unsupported", "contradicted"]},
+          "reason": {"type": "string", "minLength": 1},
+          "checked": {"enum": ["snapshot", "refetch", "both"]},
+          "contradicting_source": {"type": ["string", "null"]},
+          "resolution": {"type": ["string", "null"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["audited", "critical_total", "critical_audited", "unsupported_critical", "weak"],
+      "properties": {
+        "audited": {"type": "integer", "minimum": 0},
+        "critical_total": {"type": "integer", "minimum": 0},
+        "critical_audited": {"type": "integer", "minimum": 0},
+        "unsupported_critical": {"type": "integer", "minimum": 0},
+        "weak": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

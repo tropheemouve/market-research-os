@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F5. Валидация спроса экспериментами — SYNTHETIC — Демо: онлайн-запись для частных стоматологий в Нордландии</title>
+<meta name="author" content="Mindhalla"><meta name="generator" content="market-research-os by Mindhalla">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --ink-1: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #6f6e69;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.10);
+  --neutral: #f0efec;
+  --muted-mark: #b9b8b0;
+  --accent: #2a78d6;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #006300;
+  --seq-1: #86b6ef;
+  --seq-2: #3987e5;
+  --seq-3: #1c5cab;
+  --seq-4: #0d366b;
+  --seq-track: #cde2fb;
+  --neg-1: #f3a9a8;
+  --neg-2: #e34948;
+  --neg-3: #9e2d2c;
+  --on-seq-1: #0b0b0b;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #ffffff;
+  --on-seq-4: #ffffff;
+  --on-neg-1: #0b0b0b;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #ffffff;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #eda100;
+  --s5: #e87ba4;
+  --s6: #008300;
+  --s7: #6250d6;
+  --s8: #e34948;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --ink-1: #f0efec;
+  --ink-2: #c3c2b7;
+  --ink-3: #a3a29b;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255,255,255,0.10);
+  --neutral: #383835;
+  --muted-mark: #5d5c57;
+  --accent: #3987e5;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #0ca30c;
+  --seq-1: #184f95;
+  --seq-2: #2a78d6;
+  --seq-3: #6da7ec;
+  --seq-4: #b7d3f6;
+  --seq-track: #1f2a3a;
+  --neg-1: #9e2d2c;
+  --neg-2: #e34948;
+  --neg-3: #f3a9a8;
+  --on-seq-1: #ffffff;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #0b0b0b;
+  --on-seq-4: #0b0b0b;
+  --on-neg-1: #ffffff;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #0b0b0b;
+  --s1: #3987e5;
+  --s2: #d95926;
+  --s3: #199e70;
+  --s4: #c98500;
+  --s5: #d55181;
+  --s6: #008300;
+  --s7: #9085e9;
+  --s8: #e66767;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --ink-1: #f0efec;
+  --ink-2: #c3c2b7;
+  --ink-3: #a3a29b;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255,255,255,0.10);
+  --neutral: #383835;
+  --muted-mark: #5d5c57;
+  --accent: #3987e5;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #0ca30c;
+  --seq-1: #184f95;
+  --seq-2: #2a78d6;
+  --seq-3: #6da7ec;
+  --seq-4: #b7d3f6;
+  --seq-track: #1f2a3a;
+  --neg-1: #9e2d2c;
+  --neg-2: #e34948;
+  --neg-3: #f3a9a8;
+  --on-seq-1: #ffffff;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #0b0b0b;
+  --on-seq-4: #0b0b0b;
+  --on-neg-1: #ffffff;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #0b0b0b;
+  --s1: #3987e5;
+  --s2: #d95926;
+  --s3: #199e70;
+  --s4: #c98500;
+  --s5: #d55181;
+  --s6: #008300;
+  --s7: #9085e9;
+  --s8: #e66767;
+}
+@media print {
+  :root, :root[data-theme="dark"] {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --ink-1: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #6f6e69;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.10);
+  --neutral: #f0efec;
+  --muted-mark: #b9b8b0;
+  --accent: #2a78d6;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --good-text: #006300;
+  --seq-1: #86b6ef;
+  --seq-2: #3987e5;
+  --seq-3: #1c5cab;
+  --seq-4: #0d366b;
+  --seq-track: #cde2fb;
+  --neg-1: #f3a9a8;
+  --neg-2: #e34948;
+  --neg-3: #9e2d2c;
+  --on-seq-1: #0b0b0b;
+  --on-seq-2: #ffffff;
+  --on-seq-3: #ffffff;
+  --on-seq-4: #ffffff;
+  --on-neg-1: #0b0b0b;
+  --on-neg-2: #ffffff;
+  --on-neg-3: #ffffff;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #eda100;
+  --s5: #e87ba4;
+  --s6: #008300;
+  --s7: #6250d6;
+  --s8: #e34948;
+  }
+}
+/* market-research-os report styles. Colour tokens are injected from mros.render.theme (light/dark/print). */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--page); color: var(--ink-1);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; hyphens: auto; overflow-wrap: break-word;
+}
+.report { max-width: 1180px; margin: 0 auto; padding: 48px 24px 64px; }
+.report-head { max-width: 760px; margin-bottom: 32px; }
+.kicker { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; }
+.meta { margin: 0; font-size: 14px; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--border);
+  font-size: 12px; letter-spacing: 0.02em; color: var(--ink-1); background: var(--surface); }
+.layout { display: grid; grid-template-columns: minmax(0, 760px) minmax(0, 300px); gap: 48px; align-items: start; }
+.body { min-width: 0; }
+.body h2 { margin: 48px 0 12px; font-size: 23px; line-height: 1.2; letter-spacing: -0.01em; }
+.body h3 { margin: 32px 0 8px; font-size: 18px; line-height: 1.3; }
+.body p, .body li { max-width: 72ch; }
+.body p { margin: 0 0 16px; }
+.body ul, .body ol { padding-left: 24px; margin: 0 0 16px; }
+.body li { margin: 0 0 6px; }
+.body blockquote { margin: 0 0 16px; padding: 8px 16px; border-left: 2px solid var(--axis); color: var(--ink-2); }
+.body code { font-size: 0.9em; padding: 1px 4px; border-radius: 4px; background: var(--neutral); }
+.body h2:first-of-type { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; margin: 0 0 16px; font-size: 14px; line-height: 1.4; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--grid); }
+th { font-weight: 600; color: var(--ink-2); font-size: 13px; }
+td { font-variant-numeric: tabular-nums lining-nums; }
+.table-wrap { overflow-x: auto; margin: 0 0 16px; }
+.table-wrap table { margin: 0; }
+sup.ref { font-size: 0.68em; line-height: 0; margin-left: 1px; }
+sup.ref a { color: var(--ink-3); text-decoration: none; font-variant-numeric: tabular-nums; }
+sup.ref a:hover { color: var(--accent); text-decoration: underline; }
+a { color: var(--accent); }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 0 0 32px; max-width: 760px; }
+.kpi { padding: 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.kpi .label { margin: 0 0 6px; font-size: 13px; color: var(--ink-2); }
+.kpi .value { margin: 0; font-size: 26px; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+.kpi .conf { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
+.chart-card { margin: 24px 0 32px; padding: 20px 20px 12px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--surface); break-inside: avoid; }
+.chart-title { margin: 0 0 4px; font-size: 17px; font-weight: 650; line-height: 1.3; }
+.chart-sub { margin: 0 0 12px; font-size: 13px; color: var(--ink-2); }
+.chart-scroll { overflow-x: auto; margin: 0 -4px; padding: 0 4px; }
+.chart { display: block; width: 100%; min-width: 560px; height: auto; }
+.scroll-hint { display: none; margin: 6px 0 0; font-size: 12px; color: var(--ink-3); }
+.unit-line, .chart-source { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
+.chart-source { letter-spacing: 0.02em; }
+.chart-table { margin-top: 8px; font-size: 13px; }
+.chart-table summary { cursor: pointer; color: var(--ink-2); }
+.fallback-note { margin: 0 0 8px; font-size: 13px; color: var(--ink-2); }
+.chart-error { color: var(--critical); }
+.gate-box { margin: 40px 0; padding: 20px 24px; border: 1px solid var(--axis); border-radius: 12px; background: var(--surface); }
+.gate-box h2 { margin-top: 0; }
+.rail { position: sticky; top: 24px; font-size: 14px; color: var(--ink-2); }
+.rail section { padding: 16px 0; border-top: 1px solid var(--grid); }
+.rail h3 { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.rail p { margin: 0 0 6px; }
+.rail .num { font-variant-numeric: tabular-nums; color: var(--ink-1); font-weight: 600; }
+.appendix { margin-top: 56px; font-size: 14px; }
+.appendix ol { padding-left: 0; list-style: none; }
+.appendix li { margin: 0 0 12px; padding-top: 12px; border-top: 1px solid var(--grid); max-width: none; }
+.appendix .id { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink-1); }
+.appendix .muted { color: var(--ink-3); }
+.appendix a { word-break: break-all; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 0 24px; }
+footer { margin-top: 48px; font-size: 12px; color: var(--ink-3); }
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .rail { position: static; }
+}
+@media (max-width: 600px) {
+  .report { padding: 32px 16px 48px; }
+  h1 { font-size: 27px; }
+  .body h2 { font-size: 20px; }
+  .chart-card { padding: 16px 12px 8px; }
+  .scroll-hint { display: block; }
+}
+@media print {
+  @page { size: A4; margin: 16mm; }
+  body { background: #fff; font-size: 11pt; }
+  .report { padding: 0; max-width: none; }
+  .layout { grid-template-columns: 1fr; }
+  .rail { position: static; }
+  .chart-card, .kpi, .gate-box { break-inside: avoid; }
+  .chart { min-width: 0; }
+  .chart-scroll { overflow: visible; }
+  .scroll-hint { display: none; }
+  a { color: inherit; }
+}
+
+footer.brand{max-width:72rem;margin:3rem auto 2rem;padding:1rem 1.25rem 0;border-top:1px solid var(--line, #ddd);font-size:.8rem;color:var(--muted, #666)}
+</style>
+</head>
+<body>
+<main class="report"><header class="report-head"><p class="kicker">Исследование рынка · F5 · Валидация спроса экспериментами · вымышленные данные</p><h1>F5. Валидация спроса экспериментами — SYNTHETIC</h1><p class="meta"><span>Демо: онлайн-запись для частных стоматологий в Нордландии</span><span>1 ноября 2026</span><span class="badge">завершена</span></p></header><div class="layout"><article class="body"><blockquote>
+<p><strong>SYNTHETIC — вымышленные данные для проверки конвейера.</strong> Рынок, компании и цифры придуманы.</p>
+</blockquote>
+<h2>Вывод</h2>
+<p>Спрос подтверждён деньгами: 6 клиник внесли предоплату <sup class="ref"><a href="#c0058">C0058</a></sup>. Это самый сильный уровень доказательств <sup class="ref"><a href="#c0060">C0060</a></sup>.</p>
+<h2>Ответы на вопросы фазы</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Задание</th>
+<th>Статус</th>
+<th>Ссылки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>For every risky hypothesis a test card with the</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0058">C0058</a></sup></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Concept test monadic comparison of concepts on a segment</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0058">C0058</a></sup></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Experiments in increasing evidence strength smoke test (landing with</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0058">C0058</a></sup></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Usability test of the prototype on segment users.</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0058">C0058</a></sup></td>
+</tr>
+<tr>
+<td>5</td>
+<td>In the same tests collect channel data real CPC</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0058">C0058</a></sup></td>
+</tr>
+<tr>
+<td>6</td>
+<td>After every experiment a learning card in the evidence</td>
+<td>answered</td>
+<td><sup class="ref"><a href="#c0058">C0058</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Ключевые числа</h2>
+<ul>
+<li>Заявки: 64 из 2 000 посетителей <sup class="ref"><a href="#c0055">C0055</a>, <a href="#c0056">C0056</a></sup>.</li>
+<li>Цена заявки — 1,5 тыс. ₽ <sup class="ref"><a href="#c0057">C0057</a></sup>.</li>
+</ul>
+<figure class="chart-card"><figcaption><p class="chart-title">До предоплаты доходит каждая десятая заявка</p><p class="chart-sub">smoke test и предоплаты</p></figcaption><div class="chart-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 142" class="chart" role="img" aria-label="До предоплаты доходит каждая десятая заявка" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"><text x="8" y="27" font-size="12" text-anchor="start" style="fill:var(--ink-1)">Посетители</text><path d="M230 14H606Q610 14 610 18V30Q610 34 606 34H230Z" style="fill:var(--accent)"><title>Посетители: 2 тыс.</title></path><text x="618" y="28" font-size="11" text-anchor="start" style="fill:var(--ink-2)">2 тыс.</text><text x="8" y="67" font-size="12" text-anchor="start" style="fill:var(--ink-1)">Заявки</text><path d="M230 54H238.2Q242.2 54 242.2 58V70Q242.2 74 238.2 74H230Z" style="fill:var(--accent)"><title>Заявки: 64</title></path><text x="250.2" y="68" font-size="11" text-anchor="start" style="fill:var(--ink-2)">64 · 3,2 % от шага выше</text><text x="8" y="107" font-size="12" text-anchor="start" style="fill:var(--ink-1)">Предоплаты</text><path d="M230 94H230.6Q231.1 94 231.1 94.6V113.4Q231.1 114 230.6 114H230Z" style="fill:var(--accent)"><title>Предоплаты: 6</title></path><text x="239.1" y="108" font-size="11" text-anchor="start" style="fill:var(--ink-2)">6 · 9,4 % от шага выше</text></svg></div><p class="scroll-hint">график шире экрана — листайте вбок →</p><details class="chart-table"><summary>Таблица данных</summary><div class="table-wrap"><table class="data-table"><thead><tr><th>Шаг</th><th>Значение</th><th>Конверсия от шага выше</th></tr></thead><tbody><tr><td>Посетители</td><td>2 тыс.</td><td></td></tr><tr><td>Заявки</td><td>64</td><td>3,2 %</td></tr><tr><td>Предоплаты</td><td>6</td><td>9,4 %</td></tr></tbody></table></div></details><p class="chart-source">Источник: <a href="#c0055">C0055</a>, <a href="#c0058">C0058</a></p></figure><h2>Доказательства</h2>
+<p>Карточки выводов загружены через ingest; пороги XYZ записаны до запуска <sup class="ref"><a href="#c0056">C0056</a></sup>.</p>
+<h2>Пробелы и допущения</h2>
+<ul>
+<li>Удержание после первого месяца ещё не измерено.</li>
+</ul>
+<h2>Ворота</h2>
+<p>Исход G5 по расчёту — pass <sup class="ref"><a href="#k0021">K0021</a></sup>.</p>
+<section class="gate-box"><h2>Ревью ворот</h2><blockquote>
+<p><strong>SYNTHETIC — вымышленные данные для проверки конвейера.</strong> Рынок, компании и цифры придуманы.</p>
+</blockquote>
+<p>Ворота: F5 (G5)
+Что проверяли: XYZ-гипотезы выполнены; есть доказательства уровня «обязательство» или «деньги» хотя бы от первых 5–10 клиентов плацдарма. Если спрос не подтвердился, а проблема подтверждена — возврат в Ф4 за другим решением.</p>
+<h2>Порог из Ф0 → факт</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Метрика</th>
+<th>Порог</th>
+<th>Факт</th>
+<th>Исход</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>max_evidence_level</td>
+<td>&gt;= 4 level</td>
+<td>5 level <sup class="ref"><a href="#c0060">C0060</a></sup></td>
+<td>pass</td>
+</tr>
+<tr>
+<td>customers_with_commitment_or_money</td>
+<td>&gt;= 5 customers</td>
+<td>6 customers <sup class="ref"><a href="#c0058">C0058</a></sup></td>
+<td>pass</td>
+</tr>
+</tbody>
+</table></div>
+<p>Максимальный уровень доказательств: 5
+Что опровергнуто: ничего
+Исход: pass
+Рекомендация: переходить к F6
+Решение: advance
+Следующие гипотезы в работу: см. «Пробелы и допущения».</p>
+</section><section class="appendix"><h2>Источники и утверждения</h2><h3>Утверждения</h3><ol><li id="c0058"><span class="id">C0058</span> · факт · уровень 5 · уверенность средняя · ключевое<br>H03-preorder: Предоплаты — 6<br><span class="muted">Источники: <a href="#s0034">S0034</a></span></li><li id="c0060"><span class="id">C0060</span> · факт · уровень 5 · уверенность средняя<br>Высший уровень доказательств — 5 (деньги) (SYNTHETIC)<br><span class="muted">Источники: <a href="#s0034">S0034</a></span></li><li id="c0055"><span class="id">C0055</span> · факт · уровень 3 · уверенность средняя<br>H03-smoke: Посетители — 2000<br><span class="muted">Источники: <a href="#s0033">S0033</a></span></li><li id="c0056"><span class="id">C0056</span> · факт · уровень 3 · уверенность средняя<br>H03-smoke: Заявки — 64<br><span class="muted">Источники: <a href="#s0033">S0033</a></span></li><li id="c0057"><span class="id">C0057</span> · факт · уровень 3 · уверенность средняя<br>H03-smoke: CPL — 1500<br><span class="muted">Источники: <a href="#s0033">S0033</a></span></li></ol><h3>Расчёты</h3><ol><li id="k0021"><span class="id">K0021</span> · gate_check · входы: без ссылок на утверждения<br><span class="muted">stages/F5/data/calc-gate_check-0021.json</span></li></ol><h3>Источники</h3><ol><li id="s0034"><span class="id">S0034</span> · Полевой эксперимент, «Эксперимент E002: H03-preorder», 2026-11-01 · первичный · получен 2026-11-01<br>field://experiment-e002.field/demo-synthetic</li><li id="s0033"><span class="id">S0033</span> · Полевой эксперимент, «Эксперимент E001: H03-smoke», 2026-11-01 · первичный · получен 2026-11-01<br>field://experiment-e001.field/demo-synthetic</li></ol></section></article><aside class="rail"><section><h3>Доказательства</h3><p>Источников фазы: <span class="num">2</span>, первичных <span class="num">2</span></p><p>Утверждений в отчёте: <span class="num">5</span></p><p>факт: <span class="num">5</span></p></section><section><h3>Уровни доказательств</h3><p>Уровень 5: <span class="num">2</span></p><p>Уровень 4: <span class="num">0</span></p><p>Уровень 3: <span class="num">3</span></p><p>Уровень 2: <span class="num">0</span></p><p>Уровень 1: <span class="num">0</span></p></section><section><h3>Пробелы</h3><p>Заданий без ответа (GAP): <span class="num">0</span></p></section><section><h3>Аудит</h3><p>Проверено утверждений: <span class="num">3</span></p><p>Ключевых без подтверждения: <span class="num">0</span></p><p>Слабых: <span class="num">0</span></p></section><section><h3>Как читать</h3><p>Ссылки C… ведут к утверждениям, S… — к источникам, K… — к расчётам. Уровень доказательства: 5 — деньги, 4 — обязательство, 3 — наблюдаемое поведение, 2 — прошлое поведение, 1 — мнение.</p></section></aside></div><footer>Собрано market-research-os из ledger и расчётов рабочей папки demo-synthetic. Каждое число ссылается на утверждение или расчёт.</footer></main>
+<footer class="brand">market-research-os · by Mindhalla</footer>
+</body>
+</html>

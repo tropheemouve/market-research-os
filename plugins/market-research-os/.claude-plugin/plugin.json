@@ -1,0 +1,14 @@
+{
+  "name": "market-research-os",
+  "displayName": "Market Research OS",
+  "version": "0.3.0",
+  "description": "Evidence-first market research and product discovery: nine stages from the question to a go / no-go decision. Every fact keeps a verbatim quote and a page snapshot, every number comes from a calculator, every stage ends at a checkpoint with thresholds set in advance. Reports are in Russian.",
+  "author": {
+    "name": "Mindhalla",
+    "url": "https://github.com/tropheemouve"
+  },
+  "homepage": "https://github.com/tropheemouve/market-research-os",
+  "repository": "https://github.com/tropheemouve/market-research-os",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": ["market-research", "product-discovery", "customer-development", "market-sizing", "unit-economics", "evidence"]
+}

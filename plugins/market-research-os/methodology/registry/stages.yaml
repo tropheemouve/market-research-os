@@ -1,0 +1,529 @@
+# Stage registry. IDs are frozen: M-A1…M-D15 (marketing chain), D1…D8 (Discovery, Basic Theory).
+# tasks[] are faithful, compressed English renderings of the numbered tasks in docs/sources.
+# For D-stages the source has no numbered tasks: tasks are derived from methods/artifacts (derived: true).
+version: 1
+stages:
+  # ───────────────────────── Marketing chain — Block A: framing ─────────────────────────
+  - id: M-A1
+    track: marketing
+    block: A
+    title_ru: Бриф и исследовательские вопросы
+    title_en: Brief and research questions
+    why_ru: Переводим бизнес-решение в конкретные вопросы и гипотезы → чтобы исследование отвечало на решение, а не собирало «всё про рынок»
+    methods: [Management decision problem → research problem (Malhotra), question tree, dummy tables]
+    artifacts: [Research brief, list of questions and hypotheses, decision criteria, plan and budget]
+    tasks:
+      - "Write the management decision in one sentence: 'We decide whether to launch [product] for [customers] in [geo] by [date] with budget [N]'."
+      - "Decompose the decision into a tree: decision → 4–7 key questions → sub-questions → data source for each."
+      - "For each question write a hypothesis and what would confirm or refute it."
+      - "Set decision criteria up front: yes/no thresholds (e.g., SAM ≥ X, share of segment with the problem ≥ Y%, acceptable price ≥ Z)."
+      - "Draw dummy tables — empty tables and charts of the final report. Data that lands in no table is not collected."
+      - "Make the plan: methods, sample, timing, budget, owners."
+    self_questions:
+      - "Which decision changes depending on the result? If none, the research is not needed."
+      - "What do we already know, and what is enough to check rather than research from scratch?"
+      - "What does a mistake cost and how much is reasonable to spend to reduce it?"
+    gate:
+      text_ru: Бриф на одной странице, вопросы приоритизированы, критерии решения записаны до сбора данных.
+      measurable: []
+    typical_errors: ["'Study the market' with no decision", "questions whose answer changes nothing", "criteria invented after the results"]
+    autonomy: synthesis
+    inputs_from: []
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "A1. Бриф и исследовательские вопросы"}
+
+  - id: M-A2
+    track: marketing
+    block: A
+    title_ru: Границы рынка
+    title_en: Market boundaries
+    why_ru: Определяем, что именно считаем рынком → чтобы объём и конкуренты считались в одних границах
+    methods: [Abell's three dimensions, Ansoff matrix, value chain map]
+    artifacts: [Market definition statement, value chain map]
+    tasks:
+      - "Describe the market on Abell's three dimensions: which customer groups, which job we solve, by which technologies/ways."
+      - "Fix geography and the evaluation horizon."
+      - "Classify the entry type on the Ansoff matrix: existing product → new market, new product → existing market, or new product → new market (diversification is the riskiest quadrant and needs more checks)."
+      - "Build the value chain: who supplies, who sells, who pays, who uses, where margin settles."
+      - "Identify adjacent categories and substitutes, including 'do nothing', Excel and manual work."
+      - "Write the market definition statement: 'The market is [customers] who solve [job] with [ways] in [geo]'."
+    self_questions: []
+    gate:
+      text_ru: Определение рынка зафиксировано и одинаково используется в sizing, конкурентном анализе и опросе.
+      measurable: []
+    typical_errors: ["too broad ('fitness market' — a pretty number useless for the decision)", "too narrow — substitutes get lost", "different boundaries in different sections"]
+    autonomy: desk
+    inputs_from: [M-A1]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "A2. Границы рынка"}
+
+  # ───────────────────────── Block B: desk research ─────────────────────────
+  - id: M-B3
+    track: marketing
+    block: B
+    title_ru: Макросреда и тренды
+    title_en: Macro environment and trends
+    why_ru: Изучаем внешние силы → чтобы найти блокеры и ответ на «почему сейчас»
+    methods: [PESTEL, trend radar, regulatory scan]
+    artifacts: [PESTEL matrix, trend map, regulatory checklist]
+    tasks:
+      - "PESTEL: 3–5 items per factor, each with direction of impact (+/−), strength (1–5) and horizon."
+      - "Regulation separately: licences, certification, taxes, personal data, advertising and payment restrictions. Output: a 'what is needed for a legal start' checklist with timing and cost."
+      - "Trends: technological, behavioural, demographic. Separate trends (years) from fads (months): Google Trends over 5 years, search volume dynamics, investments, vacancies."
+      - "Why now: what changed in the last 1–3 years that makes the solution possible or needed right now."
+      - "Macroeconomics: FX rate, inflation, purchasing power — especially when costs and revenue are in different currencies."
+    self_questions: []
+    gate:
+      text_ru: Нет блокирующих факторов (запрет, недостижимая лицензия, падение спроса); why now сформулирован одним абзацем.
+      measurable: []
+    typical_errors: ["PESTEL as a checkbox with no conclusions", "confusing hype with a trend"]
+    autonomy: desk
+    inputs_from: [M-A2]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "B3. Макросреда и тренды"}
+
+  - id: M-B4
+    track: marketing
+    block: B
+    title_ru: Анализ отрасли
+    title_en: Industry analysis
+    why_ru: Оцениваем структуру отрасли → чтобы понять, можно ли здесь зарабатывать
+    methods: [Porter's five forces, industry life cycle, profit pools, KSF]
+    artifacts: [Five forces assessment, key success factors, margin map]
+    tasks:
+      - "Porter's five forces: per force a rating (low/medium/high) and facts — buyer concentration, switching cost, entry barriers, supplier power, substitutes, rivalry intensity. Intermediary platforms (app stores, marketplaces, aggregators) are suppliers too, often the strongest."
+      - "Industry life-cycle stage: emergence, growth, maturity, decline. In growth you win by capture, in maturity by taking share."
+      - "Profit pools: in which link of the value chain margin settles."
+      - "Key success factors: 3–5 conditions without which you cannot survive in the industry (licence, distribution, price, speed, trust)."
+      - "Typical player economics: gross margin, cost structure, average ticket, deal cycle — from filings, interviews, vacancies."
+      - "3–5 expert interviews: former employees of players, consultants, suppliers."
+    self_questions: []
+    gate:
+      text_ru: В отрасли можно зарабатывать, KSF понятны, и у нас есть способ их выполнить.
+      measurable: []
+    typical_errors: ["rating forces on gut feeling", "missing the intermediary that takes the margin"]
+    autonomy: hybrid
+    inputs_from: [M-A2]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "B4. Анализ отрасли"}
+
+  - id: M-B5
+    track: marketing
+    block: B
+    title_ru: Объём и динамика рынка
+    title_en: Market size and dynamics
+    why_ru: Считаем потенциал → чтобы понять масштаб и потолок
+    methods: [TAM/SAM/SOM top-down, bottom-up, supply-side, triangulation, CAGR]
+    artifacts: [Sizing model with sources, sensitivity analysis]
+    formula: "SAM = N × p × f × P̄ (N — potential customers within M-A2 boundaries, p — share with the need, f — purchases per year, P̄ — average ticket)"
+    tasks:
+      - "Top-down: from category volume to the segment through share filters. Every coefficient has a source."
+      - "Bottom-up: number of potential customers × share with the need × purchase frequency × average ticket. Share with need and frequency are refined later by the M-C8 survey."
+      - "Supply-side: sum of revenues of known players plus an estimate of the tail."
+      - "Triangulation: compare the three results. A gap larger than 2–3× means look for an error in the assumptions."
+      - "TAM → SAM → SOM. SAM = what we can serve with our model, price and geography. SOM = realistic 3-year share justified by sales and marketing capacity, not '1% of the market'."
+      - "Dynamics: CAGR over 3–5 years, forecast and its drivers."
+      - "Sensitivity analysis: which 2–3 assumptions move the result most — these are checked in the field."
+    self_questions: []
+    gate:
+      text_ru: SAM выше порога из брифа; модель прозрачна, у каждого числа есть источник и пометка «факт / оценка / допущение».
+      measurable: []
+    typical_errors: ["top-down only", "'1% of a huge market'", "mixing currencies and years", "market size in money without the number of customers"]
+    autonomy: desk
+    inputs_from: [M-A2, M-B3]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "B5. Объём и динамика рынка"}
+
+  - id: M-B6
+    track: marketing
+    block: B
+    title_ru: Конкурентный анализ
+    title_en: Competitive analysis
+    why_ru: Картируем альтернативы → чтобы найти свободное место и чем отличаться
+    methods: [Competitor mapping, Strategy Canvas and ERRC, perceptual map, price ladder, review mining, mystery shopping]
+    artifacts: [Competitor database, strategy canvas, perceptual map, price ladder]
+    tasks:
+      - "Competitor database in four layers: direct, indirect (another way to do the same job), substitutes, 'do nothing / do it yourself'."
+      - "For each direct and indirect competitor: product, price and model, segment, channels, key messages, size (revenue, staff, traffic, downloads), funding, strengths and weaknesses."
+      - "Price ladder: all prices on one scale, normalized to one unit of value (per user, per transaction, per month)."
+      - "Review mining: 100–300 reviews of competitors (G2, Capterra, App Store, Google Maps, Trustpilot) → frequent complaints and praise, verbatim wording."
+      - "Mystery shopping at 3–5 players: sign-up, sale, onboarding, support, cancellation."
+      - "Strategy Canvas: competition factors on the horizontal axis, players' offering level on the vertical → where everyone is the same and where it is empty; then ERRC (eliminate, reduce, raise, create)."
+      - "Perceptual map on two axes that matter to the buyer (axes refined with M-C7–M-C8 data)."
+      - "Rough market share estimate."
+      - "Digital footprint: traffic (Similarweb), branded search queries, ad creatives (Meta Ad Library, Google Ads Transparency Center)."
+    self_questions: []
+    gate:
+      text_ru: Понятно, чем будем отличаться, и нет игрока, который закрывает задачу настолько хорошо, что переключаться незачем.
+      measurable: []
+    typical_errors: ["'we have no competitors'", "comparing features instead of customer jobs", "ignoring Excel and manual work as the main competitor"]
+    autonomy: hybrid
+    inputs_from: [M-A2]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "B6. Конкурентный анализ"}
+
+  # ───────────────────────── Block C: field research ─────────────────────────
+  - id: M-C7
+    track: marketing
+    block: C
+    title_ru: Качественное исследование
+    title_en: Qualitative research
+    why_ru: Собираем язык, драйверы и барьеры → чтобы анкета спрашивала правильное
+    methods: [In-depth interviews, expert interviews, focus groups, social listening]
+    artifacts: [List of choice attributes, barriers, segment hypotheses, questionnaire draft]
+    tasks:
+      - "12–20 in-depth interviews with category buyers, including competitors' customers, plus 3–5 with people who refused or churned."
+      - "Focus groups only for reactions to concepts, messages and creatives. Never study behaviour in them: group effects distort answers."
+      - "Social listening: forums, Reddit, topical chats, reviews — verbatim problem wording."
+      - "Synthesis: 20–40 choice attributes, barriers, purchase triggers, segment hypotheses, customer vocabulary."
+      - "Draft the M-C8 questionnaire from the synthesis."
+    self_questions: []
+    gate:
+      text_ru: Каждый закрытый вариант ответа в анкете взят из реальных ответов, а не придуман командой.
+      measurable: []
+    typical_errors: []
+    notes: "If Discovery is already done, this stage is mostly closed — only add choice attributes and customer language."
+    autonomy: field
+    inputs_from: [M-B6]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "C7. Качественное исследование"}
+
+  - id: M-C8
+    track: marketing
+    block: C
+    title_ru: Количественный опрос (U&A)
+    title_en: Quantitative survey (Usage & Attitude)
+    why_ru: Измеряем поведение и распространённость → чтобы получить числа для сегментов и sizing
+    methods: [Usage & Attitude, MaxDiff, Kano, brand funnel, quota sampling]
+    artifacts: [Dataset, cross-tabs, choice criteria, funnel]
+    tasks:
+      - "Define the population and the sample source (panel, own base, ads, communities). Write down how the source biases the result."
+      - "Screener at the start of the questionnaire: category, role, frequency — cuts irrelevant respondents."
+      - "Quotas on key groups (geo, company size, age) so every potential segment has at least 100 responses."
+      - "Questionnaire blocks: behaviour (what they use, how often, how much they spend — for a specific past period); problems and satisfaction with the current solution; choice criteria via MaxDiff (on 'how important' scales everything is important); purchase path (where they search, who decides, how long); brand awareness unaided and aided, brand funnel; demographics/firmographics for segmentation."
+      - "Pilot on 10–20 respondents: duration, clarity, skip logic."
+      - "Field with quality control: attention checks, dropping speeders and straight-liners."
+      - "Analyse by the M-A1 dummy tables: distributions, cross-tabs by segment, confidence intervals."
+    self_questions: []
+    gate:
+      text_ru: Выборка достаточна для каждого целевого сегмента; доля с проблемой, частота и расход получены с интервалом.
+      measurable:
+        - {metric: min_responses_per_segment, op: ">=", value: 100, unit: responses}
+    typical_errors: ["survey without a qualitative stage", "'would you buy?' as the main question", "means without distributions"]
+    autonomy: field
+    inputs_from: [M-C7, M-A1]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "C8. Количественный опрос (Usage & Attitude)"}
+
+  - id: M-C9
+    track: marketing
+    block: C
+    title_ru: Сегментация и выбор целевых сегментов
+    title_en: Segmentation and targeting
+    why_ru: Делим рынок и выбираем, куда заходить → чтобы не распыляться
+    methods: [Needs-based segmentation, cluster analysis, Bonoma–Shapiro nested approach (B2B), GE-McKinsey matrix]
+    artifacts: [Segment profiles and sizes, scoring, target segment]
+    tasks:
+      - "Choose the segmentation basis. Needs and behaviour predict purchase best; demographics are simpler but weaker. For B2B use Bonoma & Shapiro nesting: firmographics → operating characteristics → purchasing approach → situation → personal traits of the decision-maker."
+      - "Choose the method: segments defined up front or derived from data (cluster analysis, latent class)."
+      - "Profile each segment: size in customers and money, needs, current solutions, spend, channels, willingness to pay."
+      - "Attractiveness scoring: size, growth, need acuity, ability to pay, channel accessibility, competition intensity, fit with our competences. Output: GE-McKinsey matrix — segment attractiveness × our strength in it."
+      - "Choose one primary segment and 1–2 next ones."
+    self_questions: []
+    gate:
+      text_ru: Сегменты проходят критерии Котлера — измеримы, достаточно велики, достижимы, различаются реакцией, на них можно действовать.
+      measurable: []
+    typical_errors: ["'women 25–45' with no behavioural meaning", "trying to take all segments at once"]
+    autonomy: synthesis
+    inputs_from: [M-C8]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "C9. Сегментация и выбор целевых сегментов"}
+
+  - id: M-C10
+    track: marketing
+    block: C
+    title_ru: Цена и готовность платить
+    title_en: Price and willingness to pay
+    why_ru: Ищем диапазон цены и чувствительность → чтобы экономика сошлась
+    methods: [Value-based pricing, Van Westendorp, Gabor-Granger, conjoint (CBC)]
+    artifacts: [Range of acceptable prices, demand curve, WTP by feature]
+    tasks:
+      - "Price ladder of competitors and substitutes from M-B6, including the cost of 'do it yourself'."
+      - "Value in money: how much the customer currently loses or spends on the problem (from M-C8) — the upper bound of the price."
+      - "Van Westendorp: four questions (too cheap, a bargain, expensive, too expensive) → range of acceptable prices. Fits a new category but shows perception, not demand."
+      - "Gabor-Granger: willingness to buy at several prices → demand curve and revenue-maximizing price. Fits an understood product."
+      - "Conjoint (CBC): choices between 'features + price' bundles → contribution of each feature to WTP and share simulation. Most accurate, needs budget and 200–300+ responses per segment."
+      - "Monetization model: subscription, one-off, commission, freemium — check how the category is used to paying."
+      - "Behavioural check: landing-page price test or preorder. This bridges to Discovery experiments."
+    self_questions: []
+    gate:
+      text_ru: Цена, при которой сходится юнит-экономика, попадает в диапазон, приемлемый для сегмента.
+      measurable: []
+    typical_errors: ["asking 'how much would you pay?' directly", "competitor price minus 20% without understanding value"]
+    autonomy: field
+    inputs_from: [M-B6, M-C8]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "C10. Цена и готовность платить"}
+
+  - id: M-C11
+    track: marketing
+    block: C
+    title_ru: Концепция и позиционирование
+    title_en: Concept and positioning
+    why_ru: Сравниваем предложения и сообщения → чтобы выбрать сильнейшее
+    methods: [Concept test (monadic), positioning statement (Moore, Dunford), message testing]
+    artifacts: [Winning concept, positioning statement, messaging house]
+    tasks:
+      - "Formulate 2–4 concepts: problem → solution → key benefit → reason to believe → price."
+      - "Concept test: monadic (each respondent sees one concept — more honest) or sequential monadic (cheaper). Metrics: purchase intent (top-2-box), uniqueness, believability, need fit."
+      - "Never read intent as share of buyers: stated intent is always inflated. Compare concepts with each other, with the customer's current alternative and with the category benchmark."
+      - "Moore positioning statement: 'For [segment] who need [need], [product] is a [category] that [key benefit]. Unlike [alternative], we [difference]'."
+      - "Check against Dunford's five components: competitive alternatives → unique attributes → value → target customers → category."
+      - "Message testing: 3–5 promise variants on landing pages or ads; behavioural metrics decide — CTR and conversion to lead."
+      - "Messaging house: main promise, three supporting messages, proof under each."
+    self_questions: []
+    gate:
+      text_ru: Одна концепция значимо выигрывает у остальных и у текущей альтернативы клиента.
+      measurable: []
+    typical_errors: ["testing one concept without comparison", "positioning through features instead of the alternative"]
+    autonomy: field
+    inputs_from: [M-C7, M-C8, M-C9]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "C11. Концепция и позиционирование"}
+
+  - id: M-C12
+    track: marketing
+    block: C
+    title_ru: Каналы и путь покупки
+    title_en: Channels and purchase journey
+    why_ru: Изучаем, как и где покупают → чтобы знать, через что и за сколько привлекать
+    methods: [Customer Decision Journey, DMU / buying center, channel scorecard, channel tests]
+    artifacts: [Purchase journey map, channel scorecard, CAC by channel]
+    tasks:
+      - "Customer Decision Journey: trigger → search → comparison → purchase → use → repeat or referral. At each step: where the customer is and what influences them."
+      - "In B2B, map the buying center (Webster & Wind): initiator, user, influencer, decider, buyer, gatekeeper. Who signs the budget."
+      - "Channel list: where the category is bought now (M-C8), how competitors acquire (creatives, SEO, partners), partner and distribution channels."
+      - "Channel scorecard: reach of the target segment, cost, scalability, test speed, control."
+      - "Channel tests: 2–3 channels with a small budget → real CPC, CPL and a CAC estimate."
+      - "Deal cycle and funnel conversions."
+    self_questions: []
+    gate:
+      text_ru: Есть хотя бы один канал, CAC которого вписывается в экономику.
+      measurable: []
+    typical_errors: ["'we will run targeted ads' instead of a channel strategy", "ignoring the buying center in B2B"]
+    autonomy: field
+    inputs_from: [M-C8, M-B6]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "C12. Каналы и путь покупки"}
+
+  # ───────────────────────── Block D: synthesis and decision ─────────────────────────
+  - id: M-D13
+    track: marketing
+    block: D
+    title_ru: Прогноз спроса и маркетинговая экономика
+    title_en: Demand forecast and marketing economics
+    why_ru: Собираем данные в модель → чтобы понять реальные продажи и деньги
+    methods: [ATAR, Bass diffusion, cohort forecast, unit economics, scenarios]
+    artifacts: [1–3 year forecast in 3 scenarios, CAC/LTV, marketing budget]
+    tasks:
+      - "Choose the forecast model: ATAR (awareness → availability → trial → repeat; sales = target market × aware × available × tried × repeated × frequency × price — standard for a new product in an existing category); Bass diffusion (for a fundamentally new category; innovation and imitation coefficients from analogous categories); cohort forecast (for subscriptions — acquisition by channel × retention by month)."
+      - "Plug in parameters from M-C8–M-C12. Every assumption has a source and a 'measured / estimated / assumed' mark."
+      - "Three scenarios (pessimistic, base, optimistic) that differ in 3–4 key assumptions, not by a percentage on top."
+      - "Marketing economics: CAC by channel, LTV, LTV/CAC, CAC payback period, first-year marketing budget."
+      - "Sensitivity and breakeven: at which values of the key assumptions the business stops working."
+    self_questions: []
+    gate:
+      text_ru: Базовый сценарий выполняет критерии брифа, пессимистичный не убивает компанию.
+      measurable: []
+    typical_errors: ["hockey stick with no growth mechanics", "the same conversion in every channel", "LTV with unmeasured retention"]
+    autonomy: synthesis
+    inputs_from: [M-C8, M-C9, M-C10, M-C11, M-C12]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "D13. Прогноз спроса и маркетинговая экономика"}
+
+  - id: M-D14
+    track: marketing
+    block: D
+    title_ru: Стратегия выхода на рынок
+    title_en: Go-to-market strategy
+    why_ru: Превращаем выводы в план → чтобы знать, как именно заходить
+    methods: [STP, 4P/7P, GTM plan, first-90-days plan]
+    artifacts: [Marketing strategy, GTM plan, launch KPIs]
+    tasks:
+      - "STP summary: segment → targeting → positioning (from M-C9–M-C11)."
+      - "Marketing mix 4P (product, price, place, promotion); for services 7P (plus people, process, physical evidence)."
+      - "GTM plan: segment sequence, channels, messages, team, budget, KPIs by month."
+      - "First-90-days plan: what we launch, what we measure, which thresholds earn the right to scale."
+      - "Risks and responses: competitor reaction, regulation, rising channel cost."
+    self_questions: []
+    gate:
+      text_ru: Каждое решение стратегии ссылается на конкретный этап исследования.
+      measurable: []
+    typical_errors: []
+    autonomy: synthesis
+    inputs_from: [M-C9, M-C10, M-C11, M-C12, M-D13]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "D14. Стратегия выхода на рынок"}
+
+  - id: M-D15
+    track: marketing
+    block: D
+    title_ru: Отчёт и решение
+    title_en: Report and decision
+    why_ru: Сводим всё в решение → чтобы принять go / pivot / no-go
+    methods: [Minto pyramid principle, decision scorecard, pre-mortem]
+    artifacts: [Final report, decision, backlog of open questions]
+    tasks:
+      - "One-page executive summary by the Minto pyramid: conclusion → three arguments → data."
+      - "Answer every brief question with a confidence level (high/medium/low) and its basis."
+      - "Compare against the M-A1 decision criteria."
+      - "Pre-mortem: 'a year has passed and the launch failed — why?' → risks to close before the start."
+      - "Decision: go, go with conditions, pivot or no-go. For go — metrics that will confirm or cancel the decision in 90 days."
+      - "Backlog of open questions: what could not be measured and how to check it after launch."
+    self_questions: []
+    gate:
+      text_ru: Решение принято и записано; понятно, какие данные развернули бы его.
+      measurable: []
+    typical_errors: ["an 80-page report with no conclusion", "'everything is interesting' instead of a decision"]
+    autonomy: synthesis
+    inputs_from: [M-A1, M-D13, M-D14]
+    source_ref: {file: docs/sources/marketing-research-chain.md, heading: "D15. Отчёт и решение"}
+
+  # ───────────────────────── Discovery (Basic Theory) ─────────────────────────
+  - id: D1
+    track: discovery
+    block: discovery
+    title_ru: Формулировка контекста и цели
+    title_en: Context and goal framing
+    why_ru: Определяем бизнес-цели, стратегический контекст и зону возможностей → чтобы направить Discovery и не действовать хаотично
+    methods: [Product Vision Board, North Star Framework, OKRs alignment]
+    artifacts: [Vision statement, Hypothesis statement, Alignment map]
+    tasks:
+      - {text: "Fill a Product Vision Board: target group, needs, product, business goals.", derived: true}
+      - {text: "Define the North Star Metric candidate and its input metrics.", derived: true}
+      - {text: "Align with company OKRs and write the vision and hypothesis statements plus an alignment map.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Vision statement, hypothesis statement и alignment map записаны.", measurable: []}
+    typical_errors: []
+    autonomy: synthesis
+    inputs_from: []
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 1. Формулировка контекста и цели"}
+
+  - id: D2
+    track: discovery
+    block: discovery
+    title_ru: Анализ рынка и конкурентов
+    title_en: Market and competitor analysis
+    why_ru: Изучаем среду, тренды, аналоги, конкурентов → чтобы понять «куда попадаем» и чем можем отличиться
+    methods: [Porter's Five Forces, SWOT/TOWS, Blue Ocean Strategy (Value Curve, ERRC grid), Benchmarking]
+    artifacts: [Competitive landscape, Market map, TAM/SAM/SOM]
+    tasks:
+      - {text: "Assess the environment with Porter's five forces and SWOT/TOWS.", derived: true}
+      - {text: "Benchmark analogues and competitors; draw the value curve and ERRC grid.", derived: true}
+      - {text: "Produce the competitive landscape, market map and a TAM/SAM/SOM estimate.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Competitive landscape, market map и TAM/SAM/SOM готовы.", measurable: []}
+    typical_errors: []
+    autonomy: desk
+    inputs_from: [D1]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 2. Анализ рынка и конкурентов"}
+
+  - id: D3
+    track: discovery
+    block: discovery
+    title_ru: Исследование пользователя (User Research)
+    title_en: User research
+    why_ru: Выявляем pain points, потребности и контекст → чтобы строить продукт от реальных задач пользователя
+    methods: [Customer Interviews, Jobs-to-be-Done (JTBD), Empathy Map, Customer Journey Mapping (CJM), Shadowing, Diary Studies]
+    artifacts: [Personas, JTBD statements, CJM (As-Is)]
+    tasks:
+      - {text: "Qualify and recruit respondents per segment; run ≥12 customer interviews per segment in pairs, following the interview good/bad practices.", derived: true}
+      - {text: "Extract JTBD statements and fill empathy maps; use shadowing or diary studies where behaviour is hard to recall.", derived: true}
+      - {text: "Build personas and the As-Is customer journey map.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Personas, JTBD statements и CJM (As-Is) построены на интервью.", measurable: [{metric: interviews_per_segment, op: ">=", value: 12, unit: interviews}]}
+    typical_errors: ["leading questions (anchoring)", "hypothetical instead of real past situations", "processing interviews later instead of right after"]
+    autonomy: field
+    inputs_from: [D1, D2]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 3. Исследование пользователя"}
+
+  - id: D4
+    track: discovery
+    block: discovery
+    title_ru: Формулировка проблем и гипотез
+    title_en: Problem and hypothesis framing
+    why_ru: Формулируем четкие Problem Statements и гипотезы → чтобы отделить реальные проблемы от предположений
+    methods: [Problem framing, HMW (How Might We), Hypothesis Canvas]
+    artifacts: [Problem backlog, Hypothesis backlog]
+    tasks:
+      - {text: "Write problem statements from research evidence.", derived: true}
+      - {text: "Reframe each problem as How-Might-We questions.", derived: true}
+      - {text: "Fill hypothesis canvases and maintain problem and hypothesis backlogs.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Problem backlog и hypothesis backlog сформированы.", measurable: []}
+    typical_errors: []
+    autonomy: synthesis
+    inputs_from: [D3]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 4. Формулировка проблем и гипотез"}
+
+  - id: D5
+    track: discovery
+    block: discovery
+    title_ru: Приоритизация проблем и возможностей
+    title_en: Problem and opportunity prioritization
+    why_ru: Определяем, какие проблемы важнее → чтобы сфокусироваться и не распыляться
+    methods: [Impact vs. Effort, RICE, Value vs. Feasibility, Opportunity Solution Tree (Teresa Torres)]
+    artifacts: [Prioritized opportunity map, Focus problem statement]
+    tasks:
+      - {text: "Score problems with Impact vs. Effort, RICE or Value vs. Feasibility.", derived: true}
+      - {text: "Build the Opportunity Solution Tree: outcome → opportunities → solutions → experiments.", derived: true}
+      - {text: "Pick the focus problem statement and publish the prioritized opportunity map.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Есть prioritized opportunity map и focus problem statement.", measurable: []}
+    typical_errors: []
+    autonomy: synthesis
+    inputs_from: [D4]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 5. Приоритизация проблем и возможностей"}
+
+  - id: D6
+    track: discovery
+    block: discovery
+    title_ru: Генерация решений
+    title_en: Solution generation
+    why_ru: Придумываем варианты решения проблем → чтобы не зациклиться на первом попавшемся решении
+    methods: [Design Thinking (Diverge & Converge), Brainstorming, Crazy 8s, Lightning Decision Jam, Solution Sketching]
+    artifacts: [Solution backlog, Sketches, Storyboards]
+    tasks:
+      - {text: "Diverge: generate several solution options with brainstorming and Crazy 8s.", derived: true}
+      - {text: "Converge: select with Lightning Decision Jam.", derived: true}
+      - {text: "Sketch and storyboard the chosen options into a solution backlog.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Solution backlog, sketches и storyboards готовы.", measurable: []}
+    typical_errors: []
+    autonomy: synthesis
+    inputs_from: [D5]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 6. Генерация решений"}
+
+  - id: D7
+    track: discovery
+    block: discovery
+    title_ru: Валидация гипотез (Problem/Solution Fit)
+    title_en: Hypothesis validation (problem/solution fit)
+    why_ru: Проверяем, что решение реально нужно пользователю → чтобы снизить риск сделать ненужный продукт
+    methods: [CustDev + Prototypes, Smoke tests (Landing page, Ads), Usability testing, Concierge/Magic Wand MVP]
+    artifacts: [Evidence log, Test results, Metrics (CTR, signups, intent), Validated/Invalidated hypotheses]
+    tasks:
+      - {text: "Run CustDev sessions with prototypes.", derived: true}
+      - {text: "Run smoke tests (landing page, ads) and usability tests; run a concierge or magic-wand MVP where useful.", derived: true}
+      - {text: "Log evidence and metrics (CTR, signups, intent) and mark hypotheses validated or invalidated.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Гипотезы отмечены как validated/invalidated по evidence log.", measurable: []}
+    typical_errors: []
+    autonomy: field
+    inputs_from: [D6]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 7. Валидация гипотез"}
+
+  - id: D8
+    track: discovery
+    block: discovery
+    title_ru: Формирование product backlog и roadmap
+    title_en: Product backlog and roadmap
+    why_ru: Переводим проверенные инсайты в план действий → чтобы подготовить переход к Delivery
+    methods: [PRD (Product Requirements Document), Story Mapping (Jeff Patton), Now/Next/Later roadmap, Outcome-driven roadmap]
+    artifacts: [Validated backlog (epics & stories), Draft PRD, High-level product roadmap]
+    tasks:
+      - {text: "Write the draft PRD from validated insights.", derived: true}
+      - {text: "Build a story map into a validated backlog of epics and stories.", derived: true}
+      - {text: "Lay out a Now/Next/Later or outcome-driven high-level roadmap.", derived: true}
+    self_questions: []
+    gate: {text_ru: "Draft PRD, validated backlog и high-level roadmap готовы к Delivery.", measurable: []}
+    typical_errors: []
+    autonomy: synthesis
+    inputs_from: [D7]
+    source_ref: {file: docs/sources/basic-theory.md, heading: "Discovery / 8. Формирование product backlog и roadmap"}

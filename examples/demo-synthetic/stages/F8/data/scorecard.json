@@ -1,0 +1,67 @@
+{
+  "synthetic": true,
+  "type": "scorecard",
+  "title": "Направление набирает 78 баллов из 100: запускать",
+  "subtitle": "вес × балл / 5",
+  "calc_id": "K0029",
+  "data": {
+    "criteria": [
+      {
+        "name": "Доказательства спроса",
+        "weight": 20,
+        "score": 5
+      },
+      {
+        "name": "Острота проблемы",
+        "weight": 15,
+        "score": 4
+      },
+      {
+        "name": "Размер плацдарма (SAM)",
+        "weight": 10,
+        "score": 3
+      },
+      {
+        "name": "Конкурентная интенсивность",
+        "weight": 10,
+        "score": 3
+      },
+      {
+        "name": "Канал и CAC",
+        "weight": 10,
+        "score": 4
+      },
+      {
+        "name": "Юнит-экономика",
+        "weight": 10,
+        "score": 4
+      },
+      {
+        "name": "Соответствие команде и активам",
+        "weight": 10,
+        "score": 3
+      },
+      {
+        "name": "Частота проблемы",
+        "weight": 5,
+        "score": 5
+      },
+      {
+        "name": "Рост рынка",
+        "weight": 5,
+        "score": 3
+      },
+      {
+        "name": "Регуляторные и внешние риски",
+        "weight": 5,
+        "score": 4
+      }
+    ],
+    "total": 78.0,
+    "verdict": "go",
+    "thresholds": {
+      "go": 70,
+      "pivot": 50
+    }
+  }
+}

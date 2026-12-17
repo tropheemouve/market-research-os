@@ -1,0 +1,842 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/registry.schema.json",
+  "title": "market-research-os registry",
+  "$defs": {
+    "nonEmpty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stageId": {
+      "type": "string",
+      "pattern": "^(M-[A-D][0-9]{1,2}|D[1-8])$"
+    },
+    "phaseId": {
+      "type": "string",
+      "pattern": "^F[0-8]$"
+    },
+    "threshold": {
+      "type": "object",
+      "required": [
+        "metric",
+        "op",
+        "value"
+      ],
+      "properties": {
+        "metric": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "op": {
+          "enum": [
+            ">=",
+            "<=",
+            ">",
+            "<",
+            "=="
+          ]
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "task": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        {
+          "type": "object",
+          "required": [
+            "text",
+            "derived"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "derived": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "stage": {
+      "type": "object",
+      "required": [
+        "id",
+        "track",
+        "block",
+        "title_ru",
+        "title_en",
+        "why_ru",
+        "methods",
+        "artifacts",
+        "tasks",
+        "self_questions",
+        "gate",
+        "typical_errors",
+        "autonomy",
+        "inputs_from",
+        "source_ref"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/stageId"
+        },
+        "track": {
+          "enum": [
+            "marketing",
+            "discovery"
+          ]
+        },
+        "block": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "discovery"
+          ]
+        },
+        "title_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "title_en": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "why_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "methods": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmpty"
+          }
+        },
+        "artifacts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmpty"
+          }
+        },
+        "formula": {
+          "type": "string"
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/task"
+          }
+        },
+        "self_questions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gate": {
+          "type": "object",
+          "required": [
+            "text_ru",
+            "measurable"
+          ],
+          "properties": {
+            "text_ru": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "measurable": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/threshold"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "typical_errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        },
+        "autonomy": {
+          "enum": [
+            "desk",
+            "field",
+            "hybrid",
+            "synthesis"
+          ]
+        },
+        "inputs_from": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stageId"
+          }
+        },
+        "source_ref": {
+          "type": "object",
+          "required": [
+            "file",
+            "heading"
+          ],
+          "properties": {
+            "file": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "heading": {
+              "$ref": "#/$defs/nonEmpty"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "stagesFile": {
+      "type": "object",
+      "required": [
+        "version",
+        "stages"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stage"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "phase": {
+      "type": "object",
+      "required": [
+        "id",
+        "title_ru",
+        "main_question_ru",
+        "stages",
+        "duration_ru",
+        "autonomy",
+        "goal_ru",
+        "tasks",
+        "artifacts",
+        "gate",
+        "public_name_ru",
+        "tagline_ru",
+        "icon",
+        "about_ru",
+        "benefit_ru",
+        "deliverables_ru",
+        "practices",
+        "human_ru"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/phaseId"
+        },
+        "title_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "main_question_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/stageId"
+          }
+        },
+        "duration_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "autonomy": {
+          "enum": [
+            "desk",
+            "field",
+            "hybrid",
+            "synthesis"
+          ]
+        },
+        "parallel_with": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/phaseId"
+          }
+        },
+        "goal_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmpty"
+          }
+        },
+        "notes_ru": {
+          "type": "string"
+        },
+        "artifacts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmpty"
+          }
+        },
+        "gate": {
+          "type": "object",
+          "required": [
+            "id",
+            "text_ru",
+            "thresholds",
+            "outcomes",
+            "public_name_ru",
+            "question_ru"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^G[0-8]$"
+            },
+            "text_ru": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "thresholds": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/threshold"
+              }
+            },
+            "outcomes": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "advance",
+                  "repeat",
+                  "pivot",
+                  "stop"
+                ]
+              }
+            },
+            "public_name_ru": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "question_ru": {
+              "$ref": "#/$defs/nonEmpty"
+            }
+          },
+          "additionalProperties": false
+        },
+        "returns": {
+          "type": "object",
+          "required": [
+            "to",
+            "when_ru"
+          ],
+          "properties": {
+            "to": {
+              "$ref": "#/$defs/phaseId"
+            },
+            "when_ru": {
+              "$ref": "#/$defs/nonEmpty"
+            }
+          },
+          "additionalProperties": false
+        },
+        "public_name_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "tagline_ru": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "icon": {
+          "enum": [
+            "question",
+            "desk",
+            "talk",
+            "count",
+            "idea",
+            "test",
+            "price",
+            "money",
+            "decision"
+          ]
+        },
+        "about_ru": {
+          "type": "string",
+          "minLength": 120
+        },
+        "benefit_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "deliverables_ru": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/$defs/nonEmpty"
+          }
+        },
+        "practices": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "what_ru"
+            ],
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/nonEmpty"
+              },
+              "what_ru": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "human_ru": {
+          "$ref": "#/$defs/nonEmpty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tracksFile": {
+      "type": "object",
+      "required": [
+        "version",
+        "tracks"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "traps_ru": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tracks": {
+          "type": "object",
+          "required": [
+            "e2e",
+            "marketing",
+            "discovery",
+            "quick4w"
+          ],
+          "properties": {
+            "e2e": {
+              "type": "object",
+              "required": [
+                "title_ru",
+                "duration_ru",
+                "phases"
+              ],
+              "properties": {
+                "title_ru": {
+                  "type": "string"
+                },
+                "duration_ru": {
+                  "type": "string"
+                },
+                "phases": {
+                  "type": "array",
+                  "minItems": 9,
+                  "maxItems": 9,
+                  "items": {
+                    "$ref": "#/$defs/phase"
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "marketing": {
+              "type": "object",
+              "required": [
+                "title_ru",
+                "blocks"
+              ],
+              "properties": {
+                "title_ru": {
+                  "type": "string"
+                },
+                "when_ru": {
+                  "type": "string"
+                },
+                "blocks": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "title_ru",
+                      "stages"
+                    ],
+                    "properties": {
+                      "id": {
+                        "enum": [
+                          "A",
+                          "B",
+                          "C",
+                          "D"
+                        ]
+                      },
+                      "title_ru": {
+                        "type": "string"
+                      },
+                      "stages": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/stageId"
+                        }
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "discovery": {
+              "type": "object",
+              "required": [
+                "title_ru",
+                "stages"
+              ],
+              "properties": {
+                "title_ru": {
+                  "type": "string"
+                },
+                "stages": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/stageId"
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "quick4w": {
+              "type": "object",
+              "required": [
+                "title_ru",
+                "weeks"
+              ],
+              "properties": {
+                "title_ru": {
+                  "type": "string"
+                },
+                "purpose_ru": {
+                  "type": "string"
+                },
+                "weeks": {
+                  "type": "array",
+                  "minItems": 4,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "week",
+                      "phases",
+                      "work_ru",
+                      "result_ru"
+                    ],
+                    "properties": {
+                      "week": {
+                        "type": "integer"
+                      },
+                      "phases": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/phaseId"
+                        }
+                      },
+                      "work_ru": {
+                        "type": "string"
+                      },
+                      "result_ru": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "scorecardFile": {
+      "type": "object",
+      "required": [
+        "version",
+        "formula",
+        "criteria",
+        "thresholds",
+        "stop_rules"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "formula": {
+          "type": "string"
+        },
+        "note_ru": {
+          "type": "string"
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name_ru",
+              "weight",
+              "anchors",
+              "phases"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z_]+$"
+              },
+              "name_ru": {
+                "type": "string"
+              },
+              "weight": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "anchors": {
+                "type": "object",
+                "required": [
+                  "1",
+                  "3",
+                  "5"
+                ],
+                "properties": {
+                  "1": {
+                    "type": "string"
+                  },
+                  "3": {
+                    "type": "string"
+                  },
+                  "5": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "phases": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/phaseId"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "thresholds": {
+          "type": "object"
+        },
+        "stop_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "criterion",
+              "score",
+              "condition",
+              "text_ru"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string"
+              },
+              "score": {
+                "type": "integer"
+              },
+              "condition": {
+                "type": "string"
+              },
+              "text_ru": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidenceFile": {
+      "type": "object",
+      "required": [
+        "version",
+        "rule_ru",
+        "levels"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "rule_ru": {
+          "type": "string"
+        },
+        "rule_en": {
+          "type": "string"
+        },
+        "basis_ru": {
+          "type": "string"
+        },
+        "desk_research_note_en": {
+          "type": "string"
+        },
+        "levels": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": [
+              "level",
+              "name_ru",
+              "what_ru",
+              "examples_ru",
+              "weight_ru"
+            ],
+            "properties": {
+              "level": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name_ru": {
+                "type": "string"
+              },
+              "what_ru": {
+                "type": "string"
+              },
+              "examples_ru": {
+                "type": "string"
+              },
+              "weight_ru": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceTypesFile": {
+      "type": "object",
+      "required": [
+        "version",
+        "main_rule_ru",
+        "types",
+        "good_practices_ru",
+        "bad_practices_ru",
+        "survey"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "main_rule_ru": {
+          "type": "string"
+        },
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name_ru",
+              "examples",
+              "stages",
+              "default_tier"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9_]+$"
+              },
+              "name_ru": {
+                "type": "string"
+              },
+              "examples": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "stages": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/stageId"
+                }
+              },
+              "default_tier": {
+                "enum": [
+                  "primary",
+                  "secondary"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "good_practices_ru": {
+          "type": "array"
+        },
+        "bad_practices_ru": {
+          "type": "array"
+        },
+        "survey": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

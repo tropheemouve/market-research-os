@@ -1,0 +1,23 @@
+{
+  "mindhalla": {
+    "label": "Mindhalla — бумага, графит, терракота",
+    "BG": "#F7F5F0", "TXT": "#15171A", "HERO": "#8F2F17", "DATA": "#C8553D", "DATA2": "#E39A80",
+    "FAINTDATA": "#F1D3C7", "MUT": "#5F6166", "LAB": "#2E3136", "FAINT": "#8C8F94", "GRID": "#E6E2DA",
+    "CARD": "#FFFFFF", "SURFACE": "#EFEBE3", "ACCENT": "#B4482F", "PALE": "#F3E3DC", "INK": "#15171A",
+    "FONT": "Onest"
+  },
+  "forest": {
+    "label": "Forest — белый, графит и зелёный",
+    "BG": "#FFFFFF", "TXT": "#0F1412", "HERO": "#1D4A3E", "DATA": "#3B7A67", "DATA2": "#86C4AD",
+    "FAINTDATA": "#BCDCCF", "MUT": "#56605C", "LAB": "#2B3330", "FAINT": "#88918D", "GRID": "#E2E7E4",
+    "CARD": "#FFFFFF", "SURFACE": "#F4F7F5", "ACCENT": "#3B7A67", "PALE": "#E6F1EC", "INK": "#0F1412",
+    "FONT": "Onest"
+  },
+  "steel": {
+    "label": "Steel — холодная бумага, чёрный и синий свет",
+    "BG": "#F3F5F7", "TXT": "#0A0D12", "HERO": "#004A6B", "DATA": "#00638E", "DATA2": "#8CB9CC",
+    "FAINTDATA": "#C3D8E2", "MUT": "#55616A", "LAB": "#2A2F35", "FAINT": "#7B8790", "GRID": "#DDE3E8",
+    "CARD": "#FFFFFF", "SURFACE": "#E7ECF0", "ACCENT": "#00638E", "PALE": "#DDE3E8", "INK": "#0A0D12",
+    "FONT": "Onest"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/state.schema.json",
+  "title": "Workspace state (state.json)",
+  "type": "object",
+  "required": [
+    "slug",
+    "title",
+    "track",
+    "units",
+    "current",
+    "lock",
+    "last_check",
+    "events",
+    "events_folded"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "track": {
+      "enum": [
+        "e2e",
+        "marketing",
+        "discovery",
+        "quick4w"
+      ]
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "started",
+          "completed",
+          "note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "PENDING",
+              "IN_PROGRESS",
+              "AWAITING_FIELD_DATA",
+              "GATE_PENDING",
+              "DONE",
+              "BLOCKED",
+              "SKIPPED"
+            ]
+          },
+          "started": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "completed": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 300
+            }
+          },
+          "field_ready": {
+            "type": "boolean"
+          },
+          "basis": {
+            "enum": [
+              "evidence",
+              "assumptions",
+              "skipped"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "current": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "lock": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "phase",
+        "session_driven",
+        "since"
+      ],
+      "properties": {
+        "phase": {
+          "type": "string"
+        },
+        "session_driven": {
+          "type": "boolean"
+        },
+        "since": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "last_check": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "phase",
+        "errors",
+        "warnings",
+        "at"
+      ],
+      "properties": {
+        "phase": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "errors": {
+          "type": "integer"
+        },
+        "warnings": {
+          "type": "integer"
+        },
+        "at": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "at",
+          "text"
+        ],
+        "properties": {
+          "at": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "events_folded": {
+      "type": "object",
+      "required": [
+        "count",
+        "first_at",
+        "last_at"
+      ],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "first_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "last_update": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stopped": {
+      "type": "object",
+      "required": [
+        "unit",
+        "at"
+      ],
+      "properties": {
+        "unit": {
+          "type": "string"
+        },
+        "at": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

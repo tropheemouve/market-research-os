@@ -1,0 +1,22 @@
+{
+  "target": "bottom_up",
+  "base": {
+    "N": 100000,
+    "p": 0.3,
+    "f": 1,
+    "price": 1500000
+  },
+  "scenarios": {
+    "pessimistic": {
+      "N": 80000,
+      "p": 0.2,
+      "price": 1200000
+    },
+    "base": {},
+    "optimistic": {
+      "N": 120000,
+      "p": 0.35,
+      "price": 1800000
+    }
+  }
+}

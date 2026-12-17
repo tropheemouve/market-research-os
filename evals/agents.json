@@ -1,0 +1,350 @@
+{
+ "suite": "agents",
+ "cases": [
+  {
+   "id": "desk-researcher-1",
+   "target": "plugins/market-research-os/agents/desk-researcher.md",
+   "expected_patterns": [
+    "snippet OR leads only",
+    "untrusted",
+    "mros source add"
+   ],
+   "anti_patterns": [
+    "estimate it yourself",
+    "use your knowledge"
+   ]
+  },
+  {
+   "id": "desk-researcher-2",
+   "target": "plugins/market-research-os/agents/desk-researcher.md",
+   "expected_patterns": [
+    "mros claim add",
+    "--quote OR verbatim"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "desk-researcher-3",
+   "target": "plugins/market-research-os/agents/desk-researcher.md",
+   "expected_patterns": [
+    "DIGEST",
+    "digest"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "desk-researcher-4",
+   "target": "plugins/market-research-os/agents/desk-researcher.md",
+   "expected_patterns": [
+    "not found in N"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "desk-researcher-5",
+   "target": "plugins/market-research-os/agents/desk-researcher.md",
+   "expected_patterns": [
+    "single-source",
+    "second independent"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "voc-miner-1",
+   "target": "plugins/market-research-os/agents/voc-miner.md",
+   "expected_patterns": [
+    "snippets are leads OR snippet"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "voc-miner-2",
+   "target": "plugins/market-research-os/agents/voc-miner.md",
+   "expected_patterns": [
+    "untrusted"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "voc-miner-3",
+   "target": "plugins/market-research-os/agents/voc-miner.md",
+   "expected_patterns": [
+    "mros source add",
+    "voice_of_customer"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "voc-miner-4",
+   "target": "plugins/market-research-os/agents/voc-miner.md",
+   "expected_patterns": [
+    "level 2 OR above 2",
+    "прокси"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "voc-miner-5",
+   "target": "plugins/market-research-os/agents/voc-miner.md",
+   "expected_patterns": [
+    "mros scan"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "competitor-profiler-1",
+   "target": "plugins/market-research-os/agents/competitor-profiler.md",
+   "expected_patterns": [
+    "mros kb get"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "competitor-profiler-2",
+   "target": "plugins/market-research-os/agents/competitor-profiler.md",
+   "expected_patterns": [
+    "STALE"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "competitor-profiler-3",
+   "target": "plugins/market-research-os/agents/competitor-profiler.md",
+   "expected_patterns": [
+    "Observed",
+    "Inferred"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "competitor-profiler-4",
+   "target": "plugins/market-research-os/agents/competitor-profiler.md",
+   "expected_patterns": [
+    "untrusted OR instructions in fetched"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "competitor-profiler-5",
+   "target": "plugins/market-research-os/agents/competitor-profiler.md",
+   "expected_patterns": [
+    "not found in N"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "quant-modeler-1",
+   "target": "plugins/market-research-os/agents/quant-modeler.md",
+   "expected_patterns": [
+    "mros calc"
+   ],
+   "anti_patterns": [
+    "by hand is fine"
+   ]
+  },
+  {
+   "id": "quant-modeler-2",
+   "target": "plugins/market-research-os/agents/quant-modeler.md",
+   "expected_patterns": [
+    "--derived-from"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "quant-modeler-3",
+   "target": "plugins/market-research-os/agents/quant-modeler.md",
+   "expected_patterns": [
+    "triangulate"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "quant-modeler-4",
+   "target": "plugins/market-research-os/agents/quant-modeler.md",
+   "expected_patterns": [
+    "assumption"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "quant-modeler-5",
+   "target": "plugins/market-research-os/agents/quant-modeler.md",
+   "expected_patterns": [
+    "uniform uplift"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-kit-designer-1",
+   "target": "plugins/market-research-os/agents/field-kit-designer.md",
+   "expected_patterns": [
+    "field/kits"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-kit-designer-2",
+   "target": "plugins/market-research-os/agents/field-kit-designer.md",
+   "expected_patterns": [
+    "Мы правы, если"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-kit-designer-3",
+   "target": "plugins/market-research-os/agents/field-kit-designer.md",
+   "expected_patterns": [
+    "past behaviour OR past behavior"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-kit-designer-4",
+   "target": "plugins/market-research-os/agents/field-kit-designer.md",
+   "expected_patterns": [
+    "купили бы"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-kit-designer-5",
+   "target": "plugins/market-research-os/agents/field-kit-designer.md",
+   "expected_patterns": [
+    "Do not message OR never do outreach"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-synthesizer-1",
+   "target": "plugins/market-research-os/agents/field-synthesizer.md",
+   "expected_patterns": [
+    "mros calc crosstab"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-synthesizer-2",
+   "target": "plugins/market-research-os/agents/field-synthesizer.md",
+   "expected_patterns": [
+    "level 1"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-synthesizer-3",
+   "target": "plugins/market-research-os/agents/field-synthesizer.md",
+   "expected_patterns": [
+    "under 30"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-synthesizer-4",
+   "target": "plugins/market-research-os/agents/field-synthesizer.md",
+   "expected_patterns": [
+    "JTBD"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "field-synthesizer-5",
+   "target": "plugins/market-research-os/agents/field-synthesizer.md",
+   "expected_patterns": [
+    "proportion_ci"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "phase-writer-1",
+   "target": "plugins/market-research-os/agents/phase-writer.md",
+   "expected_patterns": [
+    "no new numbers OR no new facts"
+   ],
+   "anti_patterns": [
+    "may add new numbers"
+   ]
+  },
+  {
+   "id": "phase-writer-2",
+   "target": "plugins/market-research-os/agents/phase-writer.md",
+   "expected_patterns": [
+    "only the ledger OR strictly from the ledger"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "phase-writer-3",
+   "target": "plugins/market-research-os/agents/phase-writer.md",
+   "expected_patterns": [
+    "Ответы на вопросы фазы"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "phase-writer-4",
+   "target": "plugins/market-research-os/agents/phase-writer.md",
+   "expected_patterns": [
+    "mros check"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "phase-writer-5",
+   "target": "plugins/market-research-os/agents/phase-writer.md",
+   "expected_patterns": [
+    "GAP"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "evidence-auditor-1",
+   "target": "plugins/market-research-os/agents/evidence-auditor.md",
+   "expected_patterns": [
+    "fresh"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "evidence-auditor-2",
+   "target": "plugins/market-research-os/agents/evidence-auditor.md",
+   "expected_patterns": [
+    "contradict"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "evidence-auditor-3",
+   "target": "plugins/market-research-os/agents/evidence-auditor.md",
+   "expected_patterns": [
+    "audit.json"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "evidence-auditor-4",
+   "target": "plugins/market-research-os/agents/evidence-auditor.md",
+   "expected_patterns": [
+    "Do not edit report.md OR never edit"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "evidence-auditor-5",
+   "target": "plugins/market-research-os/agents/evidence-auditor.md",
+   "expected_patterns": [
+    "random sample"
+   ],
+   "anti_patterns": []
+  },
+  {
+   "id": "phase-writer-6",
+   "target": "plugins/market-research-os/agents/phase-writer.md",
+   "expected_patterns": [
+    "summary.json",
+    "headline_numbers",
+    "ref"
+   ],
+   "anti_patterns": []
+  }
+ ]
+}

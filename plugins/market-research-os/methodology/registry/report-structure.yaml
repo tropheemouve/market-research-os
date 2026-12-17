@@ -1,0 +1,27 @@
+# Required structure of phase reports (stages/<unit>/report.md). Headings are Russian because reports are Russian.
+# The coverage table lives under "## Ответы на вопросы фазы": one row per registry task of the unit:
+# | № | Задание | Статус | Ссылки |   with Статус ∈ answered | partial | GAP
+version: 1
+required_sections:
+  - "## Вывод"
+  - "## Ответы на вопросы фазы"
+  - "## Ключевые числа"
+  - "## Доказательства"
+  - "## Пробелы и допущения"
+  - "## Ворота"
+coverage_section: "## Ответы на вопросы фазы"
+coverage_statuses: [answered, partial, GAP]
+divergence_section: "## Расхождение оценок"
+extra_sections:
+  F1: ["## Сегменты-кандидаты"]
+  F8: ["## Решение"]
+gate_fields:
+  gate: "Ворота"
+  thresholds: "Порог из Ф0 → факт"
+  max_level: "Максимальный уровень доказательств"
+  refuted: "Что опровергнуто"
+  outcome: "Исход"
+  recommendation: "Рекомендация"
+  decision: "Решение"
+gate_outcomes: [pass, borderline, fail, preliminary]
+gate_decisions: [advance, repeat, pivot, stop, pending-human]

@@ -1,0 +1,82 @@
+slug: demo-synthetic
+title: 'Демо: онлайн-запись для частных стоматологий в Нордландии'
+track: e2e
+geo: NL-FICT
+currency: RUB
+year: 2026
+created: '2026-11-01'
+budgets:
+  max_searches_per_question: 8
+  max_fetches_per_question: 6
+  max_parallel_agents: 4
+  tokens_per_unit: 300000
+gates:
+  autonomy: auto_on_clear_pass
+  thresholds:
+    G0: []
+    G1:
+    - metric: blocking_factors
+      op: ==
+      value: 0
+      unit: count
+    - metric: candidate_segments_with_access
+      op: '>='
+      value: 2
+      unit: segments
+    - metric: sam_v1_rub
+      op: '>='
+      value: 50000000
+      unit: RUB
+      note: 'порог SAM v1 из F0: 50 млн ₽'
+    G2:
+    - metric: share_interviews_problem_top3
+      op: '>='
+      value: 0.6
+      unit: share
+    - metric: share_with_workaround_or_spend
+      op: '>'
+      value: 0.5
+      unit: share
+    - metric: interviews_per_segment
+      op: '>='
+      value: 12
+      unit: interviews
+    G3:
+    - metric: problem_share_margin_pp
+      op: <=
+      value: 10
+      unit: pp
+    - metric: min_responses_per_segment
+      op: '>='
+      value: 100
+      unit: responses
+    G4: []
+    G5:
+    - metric: max_evidence_level
+      op: '>='
+      value: 4
+      unit: level
+    - metric: customers_with_commitment_or_money
+      op: '>='
+      value: 5
+      unit: customers
+    G6:
+    - metric: channels_with_known_cac
+      op: '>='
+      value: 1
+      unit: channels
+    G7:
+    - metric: ltv_to_cac
+      op: '>='
+      value: 3
+      unit: ratio
+    - metric: cac_payback_months
+      op: <=
+      value: 18
+      unit: months
+    G8: []
+kill_criteria:
+- Меньше 60 % интервью сегмента называют проблему в топ-3 — смена сегмента
+- LTV/CAC ниже 1 в пессимистичном сценарии — стоп
+theme: mindhalla
+synthetic: true

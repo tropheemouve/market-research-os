@@ -1,0 +1,15 @@
+{
+  "tam": 1000000000,
+  "sam_filters": [
+    {
+      "name": "география",
+      "share": 0.4
+    }
+  ],
+  "capacity": {
+    "reps": 3,
+    "deals_per_rep_per_year": 20,
+    "years": 3,
+    "avg_deal": 1500000
+  }
+}

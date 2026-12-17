@@ -1,0 +1,81 @@
+{
+  "calc_id": "K0013",
+  "name": "gate_check",
+  "inputs": {
+    "gate": "G2",
+    "thresholds": [
+      {
+        "metric": "share_interviews_problem_top3",
+        "op": ">=",
+        "value": 0.6,
+        "unit": "share"
+      },
+      {
+        "metric": "share_with_workaround_or_spend",
+        "op": ">",
+        "value": 0.5,
+        "unit": "share"
+      },
+      {
+        "metric": "interviews_per_segment",
+        "op": ">=",
+        "value": 12,
+        "unit": "interviews"
+      }
+    ],
+    "measured": {
+      "share_interviews_problem_top3": {
+        "value": 0.785714,
+        "ref": "C0043",
+        "evidence_level": 2
+      },
+      "share_with_workaround_or_spend": {
+        "value": 0.857143,
+        "ref": "C0044"
+      },
+      "interviews_per_segment": {
+        "value": 14,
+        "ref": "C0045"
+      }
+    }
+  },
+  "input_claims": [],
+  "formula": "per threshold: pass if met and outside ±10% band; borderline inside band or weak evidence; else fail; any tripped kill criterion (metric op value is true) forces fail",
+  "result": {
+    "gate": "G2",
+    "criteria": [
+      {
+        "metric": "share_interviews_problem_top3",
+        "op": ">=",
+        "threshold": 0.6,
+        "value": 0.785714,
+        "evidence_level": 2,
+        "ref": "C0043",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      },
+      {
+        "metric": "share_with_workaround_or_spend",
+        "op": ">",
+        "threshold": 0.5,
+        "value": 0.857143,
+        "evidence_level": null,
+        "ref": "C0044",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      },
+      {
+        "metric": "interviews_per_segment",
+        "op": ">=",
+        "threshold": 12.0,
+        "value": 14.0,
+        "evidence_level": null,
+        "ref": "C0045",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      }
+    ],
+    "outcome": "pass"
+  },
+  "warnings": []
+}

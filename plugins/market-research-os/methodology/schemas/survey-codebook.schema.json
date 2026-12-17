@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/survey-codebook.schema.json",
+  "title": "Survey codebook (field/surveys/<name>.codebook.yaml)",
+  "type": "object",
+  "required": ["name", "population", "sample_source", "bias_note", "columns"],
+  "properties": {
+    "name": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"},
+    "population": {"type": "string", "minLength": 3},
+    "sample_source": {"type": "string", "minLength": 3},
+    "bias_note": {"type": "string", "minLength": 3},
+    "fielded": {"type": "string"},
+    "columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "properties": {
+          "name": {"type": "string"},
+          "type": {"enum": ["categorical", "numeric", "text"]},
+          "required": {"type": "boolean"},
+          "values": {"type": "array"},
+          "question_ru": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

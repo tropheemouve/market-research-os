@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/config.schema.json",
+  "title": "Workspace config (config.yaml)",
+  "type": "object",
+  "required": [
+    "slug",
+    "title",
+    "track",
+    "geo",
+    "currency",
+    "year",
+    "created",
+    "budgets",
+    "gates"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9_][a-z0-9_-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "track": {
+      "enum": [
+        "e2e",
+        "marketing",
+        "discovery",
+        "quick4w"
+      ]
+    },
+    "geo": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "created": {
+      "type": "string"
+    },
+    "budgets": {
+      "type": "object",
+      "required": [
+        "max_searches_per_question",
+        "max_fetches_per_question",
+        "max_parallel_agents"
+      ],
+      "properties": {
+        "max_searches_per_question": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_fetches_per_question": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_parallel_agents": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tokens_per_unit": {
+          "type": "integer",
+          "minimum": 1000
+        }
+      },
+      "additionalProperties": true
+    },
+    "gates": {
+      "type": "object",
+      "required": [
+        "autonomy",
+        "thresholds"
+      ],
+      "properties": {
+        "autonomy": {
+          "enum": [
+            "auto_on_clear_pass",
+            "always_ask",
+            "autonomous"
+          ]
+        },
+        "thresholds": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "metric",
+                "op",
+                "value"
+              ],
+              "properties": {
+                "metric": {
+                  "type": "string"
+                },
+                "op": {
+                  "enum": [
+                    ">=",
+                    "<=",
+                    ">",
+                    "<",
+                    "=="
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                },
+                "label_ru": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "threshold_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "gate",
+              "date",
+              "reason"
+            ],
+            "properties": {
+              "gate": {
+                "type": "string",
+                "pattern": "^(G[0-8]|[A-Z]-?[A-Z0-9-]+)$"
+              },
+              "date": {
+                "type": "string",
+                "minLength": 8
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 5
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "kill_criteria": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string",
+            "minLength": 3
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "metric",
+              "op",
+              "value",
+              "action",
+              "text_ru"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^KC[0-9]+$"
+              },
+              "metric": {
+                "type": "string"
+              },
+              "op": {
+                "enum": [
+                  ">=",
+                  "<=",
+                  ">",
+                  "<",
+                  "=="
+                ]
+              },
+              "value": {
+                "type": "number"
+              },
+              "action": {
+                "enum": [
+                  "stop",
+                  "pivot",
+                  "repeat"
+                ]
+              },
+              "text_ru": {
+                "type": "string",
+                "minLength": 3
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "theme": {
+      "enum": [
+        "mindhalla",
+        "forest",
+        "steel"
+      ]
+    },
+    "field_mode": {
+      "enum": [
+        "ask",
+        "assume",
+        "skip"
+      ],
+      "description": "What /research-auto does at a field stage (interviews, survey, tests): ask the human, model it on labelled assumptions, or skip it"
+    }
+  },
+  "additionalProperties": false
+}

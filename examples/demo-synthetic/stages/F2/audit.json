@@ -1,0 +1,40 @@
+{
+  "phase": "F2",
+  "auditor": "synthetic-auditor",
+  "mode": "standard",
+  "audited_at": "2026-11-01T00:00:00",
+  "synthetic": true,
+  "claims": [
+    {
+      "claim_id": "C0040",
+      "verdict": "supported",
+      "reason": "SYNTHETIC: цитата на месте в снимке",
+      "checked": "snapshot"
+    },
+    {
+      "claim_id": "C0043",
+      "verdict": "supported",
+      "reason": "SYNTHETIC: цитата на месте в снимке",
+      "checked": "snapshot"
+    },
+    {
+      "claim_id": "C0026",
+      "verdict": "supported",
+      "reason": "SYNTHETIC: цитата на месте в снимке",
+      "checked": "snapshot"
+    },
+    {
+      "claim_id": "C0014",
+      "verdict": "supported",
+      "reason": "SYNTHETIC: цитата на месте в снимке",
+      "checked": "snapshot"
+    }
+  ],
+  "summary": {
+    "audited": 4,
+    "critical_total": 2,
+    "critical_audited": 2,
+    "unsupported_critical": 0,
+    "weak": 0
+  }
+}

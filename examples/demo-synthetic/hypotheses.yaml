@@ -1,0 +1,54 @@
+customer_problem:
+- id: H01
+  statement_ru: Клиники теряют пациентов из-за пропущенных звонков
+  importance: 5
+  evidence: 1
+- id: H02
+  statement_ru: Администратор тратит больше часа в день на запись
+  importance: 4
+  evidence: 2
+- id: H03
+  statement_ru: Клиники платят за сервис записи ежемесячно
+  importance: 5
+  evidence: 1
+- id: H10
+  statement_ru: Клиники с 3–5 креслами страдают сильнее одиночных
+  importance: 4
+  evidence: 1
+solution_value:
+- id: H08
+  statement_ru: Напоминания снижают неявки
+  importance: 4
+  evidence: 2
+- id: H12
+  statement_ru: Есть интерес к интеграции с МИС
+  importance: 2
+  evidence: 1
+willingness_to_pay:
+- id: H04
+  statement_ru: Партнёры-поставщики оборудования приводят клиники
+  importance: 3
+  evidence: 1
+- id: H11
+  statement_ru: Цена до 5 тыс. ₽ в месяц приемлема
+  importance: 4
+  evidence: 1
+channel:
+- id: H05
+  statement_ru: CAC окупается за год
+  importance: 4
+  evidence: 1
+economics:
+- id: H06
+  statement_ru: Команда может внедрять за неделю
+  importance: 3
+  evidence: 3
+feasibility_team:
+- id: H07
+  statement_ru: Сети клиник уже закрыты конкурентами
+  importance: 2
+  evidence: 2
+- id: H09
+  statement_ru: Регулирование персональных данных не блокирует
+  importance: 5
+  evidence: 3

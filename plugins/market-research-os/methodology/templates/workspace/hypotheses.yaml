@@ -1,0 +1,8 @@
+# Hypothesis backlog (F0). Six groups from the end-to-end methodology; usually 10–20 statements in total.
+# Each item: {id: H01, statement_ru: "...", importance: 1-5, evidence: 1-5, test: "how we will check", phase: F2}
+customer_problem: []
+solution_value: []
+willingness_to_pay: []
+channel: []
+economics: []
+feasibility_team: []

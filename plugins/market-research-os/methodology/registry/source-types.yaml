@@ -1,0 +1,72 @@
+# Where to search and how to treat sources (source: marketing-research-chain.md, «Рекомендации по кабинетному исследованию», «Рекомендации по проведению опросов»).
+version: 1
+main_rule_ru: "Каждое ключевое число подтверждено минимум двумя независимыми источниками и записано с источником, датой и определением рынка."
+types:
+  - id: official_stat
+    name_ru: Официальная статистика
+    examples: [National statistics offices (TÜİK, Statistics Canada, Росстат/ЕМИСС), Eurostat, World Bank, OECD]
+    stages: [M-B3, M-B5]
+    default_tier: primary
+  - id: industry_report
+    name_ru: Отраслевые отчёты
+    examples: [Industry associations, Statista, Euromonitor, IBISWorld, Gartner]
+    stages: [M-B4, M-B5]
+    default_tier: secondary
+  - id: company_data
+    name_ru: Данные компаний
+    examples: [Annual reports, investor presentations, press releases, vacancies, Crunchbase]
+    stages: [M-B4, M-B6]
+    default_tier: primary
+  - id: digital_demand
+    name_ru: Цифровой спрос
+    examples: [Google Trends, Google Keyword Planner, Similarweb, Semrush / Ahrefs, Sensor Tower]
+    stages: [M-B3, M-B5, M-B6]
+    default_tier: secondary
+  - id: voice_of_customer
+    name_ru: Голос клиента
+    examples: [Reviews (G2, Capterra, App Store, Google Maps, Trustpilot), Reddit, topical chats]
+    stages: [M-B6, M-C7]
+    default_tier: secondary
+  - id: competitor_ads
+    name_ru: Реклама конкурентов
+    examples: [Meta Ad Library, Google Ads Transparency Center]
+    stages: [M-B6, M-C11]
+    default_tier: primary
+  - id: b2b_database
+    name_ru: B2B-базы
+    examples: [LinkedIn Sales Navigator, industry registries and catalogues]
+    stages: [M-B5, M-C9]
+    default_tier: secondary
+  - id: regulation
+    name_ru: Нормативные документы
+    examples: [Laws, codes of practice, standards, official regulator explanations]
+    stages: [M-B3]
+    default_tier: primary
+  - id: media
+    name_ru: Деловые СМИ и аналитические статьи
+    examples: [Business press, trade media, blogs]
+    stages: [M-B3, M-B4, M-B6]
+    default_tier: secondary
+good_practices_ru:
+  - {name: Триангуляция, text: "Ключевое число собирается двумя-тремя способами из независимых источников; расхождение — сигнал искать ошибку, а не брать среднее."}
+  - {name: Лог источников, text: "Для каждого числа: источник, дата публикации, метод, определение рынка, ссылка."}
+  - {name: "Факт, оценка, допущение", text: "Отдельная колонка или цвет в модели. Допущения с наибольшим влиянием уходят на проверку в поле."}
+  - {name: Первоисточники, text: "Статистика и отчётность компаний важнее пересказов в статьях и блогах."}
+  - {name: Проверка определений, text: "«Рынок фитнеса» у двух агентств может включать разное: залы, оборудование, приложения, питание."}
+  - {name: Таймбокс, text: "Кабинетная часть — фильтр на 1–2 недели, а не цель."}
+bad_practices_ru:
+  - {name: "CAGR из бесплатных превью платных отчётов", text: "Часто без методологии и с завышенным ростом."}
+  - {name: Смешивание данных, text: "Разные годы, валюты, номинальные и реальные цены в одной модели."}
+  - {name: "Глобальное число, делённое на долю страны", text: "Структура спроса по странам разная; пропорция почти всегда врёт."}
+  - {name: Подмена поля кабинетом, text: "Ни один отчёт не скажет, заплатят ли вам."}
+survey:
+  rule_ru: "Опрос измеряет то, что вы уже понимаете; он не находит неизвестное. Поэтому анкета пишется только после качественного этапа."
+  sample_size_formula: "n = z² · p(1 − p) / e², z = 1.96, worst case p = 0.5"
+  sample_size_table:
+    - {margin_pp: 10, responses_per_group: 100}
+    - {margin_pp: 7, responses_per_group: 200}
+    - {margin_pp: 5, responses_per_group: 385}
+    - {margin_pp: 3, responses_per_group: 1070}
+  decision_note_ru: "Для решения «запускать или нет» обычно хватает ±7–10 п.п. на целевой сегмент. Формула работает только для случайной выборки; у панелей и сообществ смещение источника важнее статистической погрешности."
+  good_practices_ru: ["Сначала интервью, потом анкета", "Dummy tables до поля", "Скринер в начале", "Один вопрос — одна мысль", "Прошлое поведение за конкретный период", "Сбалансированные шкалы", "Рандомизация", "MaxDiff вместо матриц важности", "«Другое» и «затрудняюсь ответить»", "Пилот на 10–20 респондентах", "Контроль качества", "Короткая анкета (до 10–12 минут)", "Квоты (не меньше 100 ответов в каждой группе)"]
+  bad_practices_ru: ["Наводящие вопросы", "Гипотетические вопросы как основа выводов", "Выборка из друзей, подписчиков и клиентов", "Длинные матрицы", "Цена без контекста", "Выводы по подгруппам из 20–30 человек (погрешность ±18–22 п.п.)", "Значимость вместо смысла", "Правки анкеты посреди поля"]

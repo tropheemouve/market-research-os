@@ -1,0 +1,9 @@
+{
+  "target_market": 100000,
+  "awareness": 0.3,
+  "availability": 0.5,
+  "trial": 0.1,
+  "repeat": 0.4,
+  "frequency": 2,
+  "price": 1000
+}

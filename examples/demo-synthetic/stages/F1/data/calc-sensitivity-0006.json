@@ -1,0 +1,69 @@
+{
+  "calc_id": "K0006",
+  "name": "sensitivity",
+  "inputs": {
+    "target": "bottom_up",
+    "base": {
+      "N": 4200,
+      "p": 0.3,
+      "f": 1,
+      "price": 48000
+    },
+    "vary": {
+      "p": [
+        0.2,
+        0.4
+      ],
+      "price": [
+        36000,
+        60000
+      ],
+      "N": [
+        4000,
+        4400
+      ]
+    }
+  },
+  "input_claims": [],
+  "formula": "for each input: bottom_up(low) and bottom_up(high), others at base; sort by |Δ|",
+  "result": {
+    "target": "bottom_up",
+    "output": "value",
+    "base_output": 60480000.0,
+    "rows": [
+      {
+        "input": "p",
+        "low": 0.2,
+        "high": 0.4,
+        "base_input": 0.3,
+        "out_low": 40320000.0,
+        "out_high": 80640000.0,
+        "spread": 40320000.0
+      },
+      {
+        "input": "price",
+        "low": 36000,
+        "high": 60000,
+        "base_input": 48000,
+        "out_low": 45360000.0,
+        "out_high": 75600000.0,
+        "spread": 30240000.0
+      },
+      {
+        "input": "N",
+        "low": 4000,
+        "high": 4400,
+        "base_input": 4200,
+        "out_low": 57600000.0,
+        "out_high": 63360000.0,
+        "spread": 5760000.0
+      }
+    ],
+    "top_drivers": [
+      "p",
+      "price",
+      "N"
+    ]
+  },
+  "warnings": []
+}

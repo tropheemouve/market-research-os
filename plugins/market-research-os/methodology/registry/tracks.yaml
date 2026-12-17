@@ -1,0 +1,453 @@
+# Track registry. Phase IDs F0…F8 and gate IDs G0…G8 are frozen.
+# Source: docs/sources/end-to-end-research.md (e2e, quick4w), marketing-research-chain.md (marketing), basic-theory.md (discovery).
+version: 1
+notes:
+  - "The phase-map caption in the source says '9 фаз, 8 ворот', but the text lists Ворота 0…8 (nine gates). The registry models G0…G8, one gate per phase."
+  - "Order rule: desk → interviews → surveys → experiments → economics."
+  - "Gate outcomes: advance, repeat (повторить фазу), pivot (change segment, problem or solution), stop."
+tracks:
+  e2e:
+    title_ru: "Сквозное исследование: Discovery + Marketing"
+    duration_ru: "10–16 недель на одно направление с учётом параллельных фаз"
+    phases:
+      - id: F0
+        title_ru: Рамка и правила игры
+        public_name_ru: Ставим вопрос
+        tagline_ru: Договариваемся, что проверяем и что будем считать успехом
+        icon: question
+        about_ru: Формулируем одним предложением, какое решение нужно принять, и записываем, что должно оказаться правдой, чтобы направление имело смысл. До сбора данных фиксируем числовые пороги для каждой контрольной
+          точки, чтобы потом не подгонять выводы под желание.
+        benefit_ru: Вы заранее знаете, при каких результатах идти дальше, а при каких остановиться, и не тратите деньги на исследование ради исследования.
+        deliverables_ru:
+        - Рамка исследования на одну страницу
+        - 10–20 гипотез, разложенных по важности и доказанности
+        - Пороги для всех контрольных точек и условия остановки
+        practices:
+        - name: Рамка исследования
+          what_ru: 'Одна страница: какое решение принимаем, бюджет, сроки, роли и ограничения.'
+        - name: Карта допущений (Bland & Osterwalder)
+          what_ru: 'Гипотезы по осям «важность × доказанность»: важное и недоказанное проверяется первым.'
+        - name: Матрица Ансоффа
+          what_ru: 'Понимаем, насколько шаг далёк от текущего бизнеса: чем дальше, тем строже пороги.'
+        - name: Пороги до данных (stage-gate)
+          what_ru: Критерии «идём дальше / стоп» записываются до сбора данных и потом не меняются.
+        human_ru: Ответить на вопросы агента о цели, бюджете и ограничениях и утвердить пороги.
+        main_question_ru: Какое решение принимаем и по каким критериям?
+        stages: [D1, M-A1, M-A2]
+        duration_ru: 2–3 дня
+        autonomy: synthesis
+        goal_ru: Записать, какое решение принимаем и что должно быть правдой, до того как появятся данные, которые захочется подогнать.
+        tasks:
+          - "State the decision and context: business goal, money and time constraints, why this direction, link to strategy (D1: Product Vision Board, North Star; M-A1: question tree)."
+          - "Classify the entry type by Ansoff (M-A2): new market, new product, or both. The further from the current business, the stricter the gates."
+          - "Map 'what must be true' hypotheses in six groups: customer & problem, solution value, willingness to pay, channel, economics, feasibility & team. Usually 10–20 statements."
+          - "Prioritize hypotheses on an assumption map (Bland): importance × existing evidence. Important and unevidenced ones are tested first — they set the phase order."
+          - "Write thresholds for all gates and kill criteria with numbers. Example: 'fewer than 8 of 15 interviews confirm the problem as top-3 → stop or change segment'."
+          - "Define the research budget, roles (interviewer, note-taker, devil's advocate) and rhythm: weekly synthesis, shared evidence log, review at every gate."
+        artifacts: [research charter (one page), hypothesis backlog, assumption map, gate thresholds table, evidence log]
+        gate:
+          id: G0
+          public_name_ru: "Контрольная точка 0"
+          question_ru: "Готовы ли вопрос, гипотезы и пороги, чтобы начинать?"
+          text_ru: Решение сформулировано одним предложением, гипотезы приоритизированы, пороги всех ворот записаны с числами.
+          thresholds: []
+          outcomes: [advance, repeat, pivot, stop]
+      - id: F1
+        title_ru: "Outside-in: кабинетная оценка"
+        public_name_ru: Изучаем рынок по открытым источникам
+        tagline_ru: Понимаем, жив ли рынок и где искать клиентов, не выходя из кабинета
+        icon: desk
+        about_ru: Агенты изучают статистику, нормы, сайты конкурентов, цены и отзывы. Каждый факт сохраняется с дословной цитатой из копии страницы. Размер рынка считается двумя способами, сверху вниз и снизу вверх,
+          и оценки сравниваются между собой.
+        benefit_ru: За одну-две недели становится ясно, не закрыт ли рынок нормами или конкурентами и с какими двумя-тремя группами клиентов стоит говорить.
+        deliverables_ru:
+        - Границы рынка и цепочка ценности
+        - Нормы и макросреда с ответом «почему сейчас»
+        - Первая оценка размера рынка с допущениями
+        - Карта конкурентов и боли клиентов из отзывов
+        - 2–3 группы клиентов-кандидатов и где их найти
+        practices:
+        - name: PESTEL
+          what_ru: Политика, экономика, общество, технологии, экология и право — что мешает или помогает рынку.
+        - name: Пять сил Портера
+          what_ru: 'Кто давит на прибыль: конкуренты, поставщики, покупатели, заменители, новички.'
+        - name: TAM / SAM / SOM с триангуляцией
+          what_ru: Размер рынка двумя независимыми способами; если оценки расходятся больше чем втрое, это видно сразу.
+        - name: Канва стратегии
+          what_ru: Сравнение с альтернативами по факторам, важным клиенту.
+        - name: Голос клиента из отзывов
+          what_ru: Цитаты владельцев и покупателей подсказывают боли и язык, но не доказывают спрос.
+        human_ru: Ничего — агенты работают сами. В конце нужно решить, идти ли к людям.
+        main_question_ru: Не убит ли рынок структурно и где искать?
+        stages: [D2, M-A2, M-B3, M-B4, M-B5, M-B6]
+        duration_ru: 1–2 недели
+        autonomy: desk
+        goal_ru: За 1–2 недели понять, не убит ли рынок структурно, и сузить поиск до 2–3 сегментов-кандидатов, у которых вероятнее всего есть острая проблема.
+        tasks:
+          - "Market boundaries and value chain (M-A2)."
+          - "Macro environment, regulation, the answer to 'why now' (M-B3)."
+          - "Five forces and player economics (M-B4)."
+          - "Sizing v1: top-down and bottom-up with assumptions marked (M-B5). At this stage it is an order of magnitude, not an exact number."
+          - "Competitors in four layers, review mining, strategy canvas (M-B6, D2). Competitor reviews are the first source of pain hypotheses for F2."
+          - "List candidate segments: for each — pain hypothesis, approximate size, where to find people for interviews."
+          - "Start recruiting respondents for F2 in parallel — the slowest part of the whole process."
+        artifacts: [market definition, PESTEL and regulatory checklist, five forces assessment, sizing v1, competitor map, pain hypotheses from reviews, 2–3 candidate segments]
+        gate:
+          id: G1
+          public_name_ru: "Контрольная точка 1"
+          question_ru: "Не закрыт ли рынок и есть ли с кем говорить?"
+          text_ru: Нет блокирующих факторов; SAM v1 хотя бы по порядку величины выше порога; есть сегменты-кандидаты с гипотезой боли и доступом к людям.
+          thresholds:
+            - {metric: blocking_factors, op: "==", value: 0, unit: count}
+            - {metric: candidate_segments_with_access, op: ">=", value: 2, unit: segments}
+          outcomes: [advance, repeat, pivot, stop]
+      - id: F2
+        title_ru: Discovery проблемы
+        public_name_ru: Говорим с людьми
+        tagline_ru: Проверяем в интервью, есть ли у клиентов настоящая проблема
+        icon: talk
+        about_ru: 'Агент готовит анкеты для отбора, гайды интервью и план поиска людей. Интервью проводит человек: 12–20 разговоров в каждой группе, только о прошлом опыте, без продажи идеи. Агент разбирает записи,
+          считает частоту болей и проверяет пороги.'
+        benefit_ru: Вы узнаёте, у кого проблема острая, сколько на неё уже тратят и кто на самом деле принимает решение, до того как вкладываться в продукт.
+        deliverables_ru:
+        - Анкеты отбора и гайды интервью
+        - Список болей с частотой упоминаний
+        - Портреты клиентов и путь клиента «как сейчас»
+        - Дерево возможностей с приоритетами
+        practices:
+        - name: Mom Test (Fitzpatrick)
+          what_ru: 'Спрашиваем о прошлых случаях и тратах, а не «купили бы вы»: так люди не врут из вежливости.'
+        - name: Jobs to Be Done
+          what_ru: Какую работу клиент «нанимает» сделать и что заставит его сменить решение.
+        - name: Путь клиента (CJM)
+          what_ru: Шаги клиента по задаче и места, где он теряет время и деньги.
+        - name: Аффинити-синтез
+          what_ru: Группировка цитат по смыслу и подсчёт, как часто встречается каждая боль.
+        - name: Opportunity Solution Tree (Torres)
+          what_ru: Дерево «цель → возможности → решения», чтобы выбрать, какую боль решать первой.
+        human_ru: Найти людей и провести интервью по гайду, положить записи в field/inbox/ и сказать агенту.
+        main_question_ru: Есть ли острая проблема и у кого?
+        stages: [D3, D4, D5, M-C7]
+        duration_ru: 2–4 недели
+        autonomy: field
+        goal_ru: Подтвердить или опровергнуть, что у конкретного сегмента есть острая и частая проблема, на которую уже тратят деньги или время.
+        tasks:
+          - "Recruiting screener for each candidate segment: role, context, recent experience with the problem (D3, respondent qualification)."
+          - "Interview guide per the Mom Test and Basic Theory recommendations: past experience, last case, what they tried, how much they spend; never pitch the solution."
+          - "12–20 interviews per segment in pairs (lead and note-taker), synthesis right after each."
+          - "JTBD breakdown: situation → motivation → expected outcome; what the customer 'hired' now and what would make them switch (D3)."
+          - "CJM As-Is by job steps: where the pain is, where time and money are lost."
+          - "Synthesis by segment: affinity mapping, frequency of each pain, current workarounds and spend."
+          - "Problem statements and HMW (D4), prioritization via the Opportunity Solution Tree (D5)."
+          - "In the same interviews, a block for marketing (M-C7): choice attributes, customer language, purchase barriers. No separate interviews needed."
+        artifacts: [JTBD statements, personas, CJM As-Is, problem backlog with mention frequency, Opportunity Solution Tree, customer vocabulary, choice attributes for the questionnaire]
+        gate:
+          id: G2
+          public_name_ru: "Контрольная точка 2"
+          question_ru: "Есть ли хотя бы у одной группы острая проблема?"
+          text_ru: "Пример порогов (калибруется в Ф0): в одном сегменте минимум в 60% интервью проблема входит в топ-3; у большинства есть костыль или текущие траты; понятно, кто решает и кто платит. Если ни один сегмент не проходит — pivot сегмента или проблемы с возвратом в Ф1, а не переход к опросу."
+          thresholds:
+            - {metric: share_interviews_problem_top3, op: ">=", value: 0.60, unit: share}
+            - {metric: share_with_workaround_or_spend, op: ">", value: 0.50, unit: share}
+            - {metric: interviews_per_segment, op: ">=", value: 12, unit: interviews}
+          outcomes: [advance, repeat, pivot, stop]
+        returns: {to: F1, when_ru: "Ни у одного сегмента нет острой боли — возвращаемся к кандидатам из Ф1."}
+      - id: F3
+        title_ru: Квантификация и выбор плацдарма
+        public_name_ru: Считаем, сколько таких
+        tagline_ru: Опросом меряем, у какой доли рынка есть проблема и с кого начинать
+        icon: count
+        about_ru: 'Из слов респондентов собирается анкета: насколько часто возникает проблема, чем её решают сейчас, сколько платят, по каким признакам выбирают. Нужно не меньше 100 ответов на группу. По ответам
+          пересчитывается размер рынка и выбирается одна стартовая группа клиентов.'
+        benefit_ru: Догадки из интервью превращаются в измеренные доли с погрешностью, а размер рынка — в оценку на настоящих данных.
+        deliverables_ru:
+        - Анкета и данные опроса с таблицами
+        - Размер рынка, пересчитанный по измеренным долям
+        - Профили и скоринг групп клиентов
+        - Выбранная стартовая группа и следующая за ней
+        practices:
+        - name: Опрос U&A
+          what_ru: 'Использование и отношение: частота проблемы, текущие решения, траты, удовлетворённость.'
+        - name: MaxDiff
+          what_ru: Респондент выбирает самое и наименее важное — так видно реальную иерархию критериев.
+        - name: Доверительный интервал Уилсона
+          what_ru: Показывает, насколько можно доверять доле при данном числе ответов.
+        - name: Скоринг сегментов
+          what_ru: Размер, острота, платёжеспособность, доступность, конкуренция — взвешенная оценка каждой группы.
+        - name: Плацдарм (Moore)
+          what_ru: Одна группа, где можно стать заметным игроком, и порядок захвата следующих.
+        human_ru: Запустить опрос через панель или сообщества и положить выгрузку в field/inbox/.
+        main_question_ru: Сколько таких клиентов и с кого начинать?
+        stages: [M-B5, M-C8, M-C9]
+        duration_ru: 2–3 недели
+        autonomy: field
+        goal_ru: Перевести найденную проблему в числа (у какой доли рынка она есть и сколько стоит) и выбрать один сегмент для входа.
+        tasks:
+          - "Usage & Attitude questionnaire built from the F2 synthesis (M-C8): every answer option comes from respondents' words."
+          - "Mandatory blocks: problem incidence, frequency, current solutions and spend, satisfaction with them, choice criteria via MaxDiff, purchase path, who decides, segmentation attributes."
+          - "Sample: at least 100 responses per candidate segment, quotas, questionnaire pilot on 10–20 respondents."
+          - "Sizing v2 bottom-up on measured shares (M-B5): customers × share with the problem × frequency × ticket."
+          - "Segmentation and segment scoring (M-C9): size, acuity, ability to pay, accessibility, competition, team fit."
+          - "Choose the beachhead: one segment where you can become a noticeable player, and 1–2 next ones."
+        notes_ru: "Если рынок B2B и маленький (сотни компаний): опрос заменяется расширенной серией из 30–50 интервью и подсчётом по реестрам — статистика на малой генеральной совокупности не работает."
+        artifacts: [dataset and cross-tabs, sizing v2, segment profiles, scoring, chosen beachhead]
+        gate:
+          id: G3
+          public_name_ru: "Контрольная точка 3"
+          question_ru: "Достаточно ли таких клиентов и выбрана ли стартовая группа?"
+          text_ru: Доля сегмента с проблемой измерена с погрешностью не хуже ±10 п.п.; SAM v2 выше порога; плацдарм выбран, и к нему есть канал доступа.
+          thresholds:
+            - {metric: problem_share_margin_pp, op: "<=", value: 10, unit: pp}
+            - {metric: min_responses_per_segment, op: ">=", value: 100, unit: responses}
+          outcomes: [advance, repeat, pivot, stop]
+      - id: F4
+        title_ru: Решение и ценностное предложение
+        public_name_ru: Придумываем решение
+        tagline_ru: Предлагаем несколько вариантов и выбираем один-два для проверки
+        icon: idea
+        about_ru: Для главной боли стартовой группы придумываются минимум три разных решения, в том числе сервисное и без разработки. Каждое раскладывается по ценностному предложению и сравнивается с альтернативами.
+          Из них собираются 2–4 концепции для проверки спроса.
+        benefit_ru: Вы выбираете решение, которое закрывает подтверждённую боль и отличается от того, что у клиента уже есть, а не первую пришедшую идею.
+        deliverables_ru:
+        - Список вариантов решения
+        - Ценностное предложение для стартовой группы
+        - 2–4 концепции для проверки
+        - Оценка, что можно сделать быстро и дёшево
+        practices:
+        - name: Value Proposition Canvas
+          what_ru: Задачи, боли и выгоды клиента напротив того, что даёт продукт.
+        - name: Модель Кано
+          what_ru: Какие свойства обязательны, какие повышают удовлетворённость, а какие приятно удивляют.
+        - name: Концепт-карты
+          what_ru: Проблема → решение → польза → почему верить → ориентир цены на одной карточке.
+        - name: Crazy 8s
+          what_ru: Быстрая генерация восьми набросков за восемь минут, чтобы уйти от первой идеи.
+        human_ru: Обсудить варианты с командой и оценить, что реально сделать.
+        main_question_ru: Что предлагаем и чем это лучше альтернатив?
+        stages: [D6, M-C11]
+        duration_ru: 1–2 недели
+        autonomy: synthesis
+        goal_ru: Придумать несколько вариантов решения для главной боли плацдарма и выбрать 1–2 для проверки.
+        tasks:
+          - "Solution generation (D6): diverge & converge, Crazy 8s, Lightning Decision Jam — at least three fundamentally different options, including a service one and a 'no-code' one."
+          - "Value Proposition Canvas: segment jobs, pains and gains ↔ product, pain relievers, gain creators. Every claimed gain rests on a pain from F2–F3."
+          - "Kano model for key features (inside the F3 survey or a short separate survey): must-be, one-dimensional, attractive."
+          - "2–4 concepts for testing (M-C11): problem → solution → benefit → reason to believe → price anchor."
+          - "Compare with alternatives on the F1 strategy canvas: where the new offer is higher and where deliberately lower."
+          - "Feasibility estimate with the CTO: what takes weeks, what takes months, which MVP tests value cheapest."
+        artifacts: [solution backlog, Value Proposition Canvas, 2–4 concepts, sketches and storyboards, feasibility estimate]
+        gate:
+          id: G4
+          public_name_ru: "Контрольная точка 4"
+          question_ru: "Закрывает ли решение главные боли и можно ли его сделать?"
+          text_ru: Концепция закрывает топ-боли плацдарма, отличается от альтернатив по важным для клиента критериям, MVP реализуем в рамках бюджета.
+          thresholds: []
+          outcomes: [advance, repeat, pivot, stop]
+      - id: F5
+        title_ru: Валидация спроса экспериментами
+        public_name_ru: Проверяем спрос делом
+        tagline_ru: Смотрим, оставляют ли люди заявки и платят ли, а не что говорят
+        icon: test
+        about_ru: 'Для каждой рискованной гипотезы заранее пишется порог «как минимум X% из Y сделают Z». Затем запускаются эксперименты по нарастающей силе доказательств: лендинг с ценой и рекламой, кнопка несуществующей
+          функции, ручная услуга для первых клиентов, предзаказы и платные пилоты.'
+        benefit_ru: Вместо мнений вы получаете поведение — заявки, предоплаты, договорённости — и реальные цены привлечения клиента по каналам.
+        deliverables_ru:
+        - Карточки тестов с порогами до запуска
+        - Карточки выводов после каждого эксперимента
+        - Конверсии, стоимость заявки, число предзаказов
+        practices:
+        - name: Карточки тестов и выводов (Strategyzer)
+          what_ru: До теста — что проверяем и какой результат считаем успехом; после — что узнали и что решили.
+        - name: XYZ-гипотеза (Savoia)
+          what_ru: «Как минимум X% из Y сделают Z» — проверяемое утверждение вместо «людям понравится».
+        - name: 'Smoke test, fake door, консьерж'
+          what_ru: 'Эксперименты от дешёвых к сильным: лендинг, кнопка-заглушка, ручная доставка ценности.'
+        - name: Юзабилити-тест
+          what_ru: 5–8 пользователей проходят прототип; видно, где они застревают.
+        human_ru: Запустить лендинг и рекламу, провести пилоты и переговоры, положить результаты в field/inbox/.
+        main_question_ru: Делают ли люди то, что говорили?
+        stages: [D7, M-C11, M-C12]
+        duration_ru: 2–6 недель
+        autonomy: field
+        goal_ru: "Проверить поведением, что люди делают то, что говорили: оставляют заявки, тратят время, платят."
+        tasks:
+          - "For every risky hypothesis a test card with the Savoia formula: 'at least X% of Y will do Z', threshold written before launch."
+          - "Concept test (M-C11): monadic comparison of 2–4 concepts on a segment sample → which concept goes to behavioural tests."
+          - "Experiments in increasing evidence strength (D7): smoke test (landing with price and ads in 2–3 channels → CTR, conversion to lead, CPL); fake door (a button for a feature or plan that does not exist yet); concierge or Wizard-of-Oz MVP (value delivered manually to 5–10 customers); preorders, LOIs with amount and date, paid pilots."
+          - "Usability test of the prototype on 5–8 segment users."
+          - "In the same tests collect channel data (M-C12): real CPC and CPL per channel — input for F7 economics."
+          - "After every experiment a learning card in the evidence log."
+        artifacts: [test and learning cards, evidence log, metrics (CTR, conversion to lead, CPL, preorders), validated/invalidated hypotheses]
+        gate:
+          id: G5
+          public_name_ru: "Контрольная точка 5"
+          question_ru: "Подтвердился ли спрос поступками и деньгами?"
+          text_ru: XYZ-гипотезы выполнены; есть доказательства уровня «обязательство» или «деньги» хотя бы от первых 5–10 клиентов плацдарма. Если спрос не подтвердился, а проблема подтверждена — возврат в Ф4 за другим решением.
+          thresholds:
+            - {metric: max_evidence_level, op: ">=", value: 4, unit: level}
+            - {metric: customers_with_commitment_or_money, op: ">=", value: 5, unit: customers}
+          outcomes: [advance, repeat, pivot, stop]
+        returns: {to: F4, when_ru: "Спрос не подтвердился при подтверждённой проблеме — возвращаемся в Ф4 за другим решением."}
+      - id: F6
+        title_ru: Цена, позиционирование и каналы
+        public_name_ru: Цена и каналы
+        tagline_ru: Определяем, за сколько, с каким обещанием и через что продавать
+        icon: price
+        about_ru: Коридор цены строится по лестнице цен альтернатив, ценности в деньгах и опросу о цене, а затем проверяется поведением. Формулируется позиционирование и проверяются формулировки обещания в рекламе.
+          Каналы сравниваются по стоимости привлечения клиента.
+        benefit_ru: Вы получаете цену, при которой сходится экономика и которую клиенты принимают, и хотя бы один канал с понятной стоимостью клиента.
+        deliverables_ru:
+        - Коридор цены и модель монетизации
+        - Формулировка позиционирования
+        - Скоринг каналов со стоимостью клиента
+        practices:
+        - name: Van Westendorp
+          what_ru: Четыре вопроса о цене дают диапазон, который клиенты считают приемлемым.
+        - name: Gabor-Granger
+          what_ru: Кривая спроса по ценовым точкам и цена, при которой выручка максимальна.
+        - name: 'Позиционирование (Moore, Dunford)'
+          what_ru: Для кого, против чего и почему мы лучше — в одной формуле.
+        - name: Скоринг каналов и CAC
+          what_ru: Каналы сравниваются по стоимости привлечения клиента из реальных тестов.
+        human_ru: Запустить ценовые тесты и тесты обещаний в рекламе.
+        main_question_ru: За сколько, с каким обещанием и через что продавать?
+        stages: [D7, M-C10, M-C11, M-C12]
+        duration_ru: 2–3 недели, частично параллельно Ф5
+        autonomy: field
+        parallel_with: [F5]
+        goal_ru: Определить, за сколько, с каким обещанием и через какие каналы продавать, чтобы экономика сходилась.
+        tasks:
+          - "Price corridor (M-C10): ladder of alternatives' prices, value in money from F3, Van Westendorp or Gabor-Granger; conjoint for complex bundles."
+          - "Behavioural price check: price A/B on the landing page, preorder at the target price, pilot negotiations with a real price list."
+          - "Monetization model: subscription, one-off, commission or freemium — by category habits and by economics."
+          - "Positioning (M-C11): Moore positioning statement, check against Dunford's five components, messaging house."
+          - "Message testing on behaviour: 3–5 promise variants in ads and on the landing page."
+          - "Channels (M-C12): purchase path, buying center in B2B, channel scorecard, CAC from the F5 tests."
+        artifacts: [price corridor and monetization model, positioning statement, messaging house, channel scorecard with CAC]
+        gate:
+          id: G6
+          public_name_ru: "Контрольная точка 6"
+          question_ru: "Принимают ли клиенты цену и есть ли канал с понятной стоимостью клиента?"
+          text_ru: Цена, при которой сходится экономика, попадает в приемлемый диапазон сегмента; есть хотя бы один канал с понятным CAC.
+          thresholds:
+            - {metric: channels_with_known_cac, op: ">=", value: 1, unit: channels}
+          outcomes: [advance, repeat, pivot, stop]
+      - id: F7
+        title_ru: Экономика и прогноз
+        public_name_ru: Считаем экономику
+        tagline_ru: Проверяем, сходятся ли деньги в реалистичных сценариях
+        icon: money
+        about_ru: Измеренные на прошлых этапах цифры — цена, конверсии, стоимость клиента, маржа — собираются в модель юнит-экономики и прогноз на один-три года в трёх сценариях. Анализ чувствительности показывает,
+          какие два-три параметра ломают модель.
+        benefit_ru: Вы видите, сколько денег и времени нужно до окупаемости и что должно пойти не так, чтобы направление стало убыточным.
+        deliverables_ru:
+        - Модель юнит-экономики
+        - Прогноз в трёх сценариях
+        - Анализ чувствительности
+        practices:
+        - name: Юнит-экономика
+          what_ru: Стоимость клиента, пожизненная ценность, их соотношение и срок окупаемости.
+        - name: Прогноз ATAR и когорты
+          what_ru: 'Спрос как цепочка: знают → доступно → попробовали → повторили.'
+        - name: Сценарии
+          what_ru: Пессимистичный, базовый и оптимистичный варианты на разных ключевых допущениях.
+        - name: Анализ чувствительности
+          what_ru: Какой параметр сильнее всего двигает результат — видно на графике-торнадо.
+        human_ru: Проверить допущения модели и подтвердить бюджет на следующий шаг.
+        main_question_ru: Сходятся ли деньги в реалистичных сценариях?
+        stages: [M-D13]
+        duration_ru: 1 неделя
+        autonomy: synthesis
+        goal_ru: Собрать измеренные параметры в модель и увидеть, сходятся ли деньги в реалистичных сценариях.
+        tasks:
+          - "Unit economics on measured data: CAC by channel, conversions, price, gross margin. Retention is not measured yet — its assumption is marked explicitly."
+          - "Demand forecast (M-D13): ATAR or cohort model, three scenarios."
+          - "Sensitivity analysis: which 2–3 parameters break the model and how far they can realistically deviate."
+          - "Investment to the next milestone: how much money and time to breakeven or to the point where retention data appears."
+        artifacts: [unit economics model, 1–3 year forecast in three scenarios, sensitivity analysis]
+        gate:
+          id: G7
+          public_name_ru: "Контрольная точка 7"
+          question_ru: "Сходится ли экономика в базовом и пессимистичном сценарии?"
+          text_ru: "Базовый сценарий выполняет критерии Ф0; пессимистичный не требует денег, которых нет. Ориентиры для подписочных моделей: LTV/CAC от 3, окупаемость CAC до 12–18 месяцев."
+          thresholds:
+            - {metric: ltv_to_cac, op: ">=", value: 3, unit: ratio}
+            - {metric: cac_payback_months, op: "<=", value: 18, unit: months}
+          outcomes: [advance, repeat, pivot, stop]
+      - id: F8
+        title_ru: Решение и переход в Delivery
+        public_name_ru: Принимаем решение
+        tagline_ru: Запускать, менять курс или остановиться — и что делать дальше
+        icon: decision
+        about_ru: 'Все результаты сводятся в scorecard и сравниваются с критериями, записанными на первом этапе. Команда проводит pre-mortem: «через год направление провалилось — почему?». Решение записывается
+          вместе с условиями, при которых его пересматривают.'
+        benefit_ru: Решение принято на доказательствах и задокументировано, а при «да» уже есть план запуска на первые 90 дней.
+        deliverables_ru:
+        - Заполненный scorecard
+        - Решение с обоснованием и условиями пересмотра
+        - Отчёт на одну страницу
+        - План запуска при положительном решении
+        practices:
+        - name: Scorecard
+          what_ru: Десять взвешенных критериев с правилами остановки.
+        - name: Pre-mortem
+          what_ru: Представляем, что проект провалился, и ищем причины заранее.
+        - name: Пирамида Минто
+          what_ru: Сначала ответ, потом аргументы, потом данные — отчёт читается за минуту.
+        - name: PRD и roadmap
+          what_ru: Что строим сейчас, дальше и позже.
+        - name: GTM-план
+          what_ru: Как выходим на рынок в первые 90 дней и какие метрики подтвердят решение.
+        human_ru: Принять финальное решение. Движок сам его не принимает.
+        main_question_ru: Go, pivot или стоп — и что дальше?
+        stages: [D8, M-D14, M-D15]
+        duration_ru: 3–5 дней
+        autonomy: synthesis
+        goal_ru: Принять и записать решение, а при go — подготовить переход к разработке и выходу на рынок.
+        tasks:
+          - "Fill the scorecard and compare with the F0 criteria."
+          - "Team pre-mortem: 'a year later the direction failed — why?'."
+          - "Decision: go, go with conditions, pivot (what exactly changes and which phase we return to) or kill."
+          - "On go: PRD, story map and Now/Next/Later roadmap (D8), GTM plan and first-90-days plan (M-D14)."
+          - "One-page report by the pyramid principle (M-D15) and a backlog of open questions with a plan to check them after launch."
+          - "Metrics that in 90 days will confirm the decision or bring us back to it."
+        artifacts: [filled scorecard, decision with rationale, PRD and roadmap, GTM plan, executive summary]
+        gate:
+          id: G8
+          public_name_ru: "Контрольная точка 8"
+          question_ru: "Записано ли решение вместе с условиями его пересмотра?"
+          text_ru: Решение записано вместе с условиями, которые его отменяют.
+          thresholds: []
+          outcomes: [advance, repeat, pivot, stop]
+  marketing:
+    title_ru: "Маркетинговое исследование рынка — цепочка заданий"
+    blocks:
+      - {id: A, title_ru: Постановка, stages: [M-A1, M-A2]}
+      - {id: B, title_ru: Кабинетное исследование, stages: [M-B3, M-B4, M-B5, M-B6]}
+      - {id: C, title_ru: Полевое исследование, stages: [M-C7, M-C8, M-C9, M-C10, M-C11, M-C12]}
+      - {id: D, title_ru: Синтез и решение, stages: [M-D13, M-D14, M-D15]}
+    when_ru: "Если категория уже существует — цепочку можно проходить сразу. Если категория новая — сначала Discovery. Кабинетный блок B полезен всегда как первый фильтр."
+  discovery:
+    title_ru: "Discovery (Basic Theory)"
+    stages: [D1, D2, D3, D4, D5, D6, D7, D8]
+  quick4w:
+    title_ru: Быстрая версия за 4 недели
+    purpose_ru: "Первичный отбор, когда нужно за минимум денег отсеять слабые направления. Жертвует точностью sizing, статистикой сегментации и ценовыми исследованиями — их доделывают только для прошедших."
+    weeks:
+      - {week: 1, phases: [F0, F1], work_ru: "Рамка и пороги за день; кабинет за 3 дня: границы, конкуренты, 100+ отзывов, sizing v1; старт рекрутинга", result_ru: "Сегменты-кандидаты и гипотезы болей"}
+      - {week: 2, phases: [F2], work_ru: "10–12 интервью в 1–2 сегментах, синтез после каждого", result_ru: "Проблема подтверждена или опровергнута"}
+      - {week: 3, phases: [F3, F5, F6], work_ru: "Лендинг с ценой и реклама в 2 каналах; короткий опрос на 100+ человек через панель или сообщества", result_ru: "CTR, CPL, заявки, доля с проблемой"}
+      - {week: 4, phases: [F7, F8], work_ru: "Экономика на реальных CPL, scorecard, решение", result_ru: "Go на полный цикл или kill"}
+traps_ru:
+  - "Опрос до интервью."
+  - "Решение раньше проблемы."
+  - "Исследование как прокрастинация."
+  - "Пороги после данных."
+  - "Предвзятость подтверждения."
+  - "Невозвратные затраты."
+  - "Ложный позитив."
+  - "Друзья и вежливые респонденты."
+  - "Top-down sizing как аргумент."
+  - "Забытый конкурент «ничего не делать»."
+  - "LOI без суммы и срока."
+  - "Несколько переменных в одном эксперименте."

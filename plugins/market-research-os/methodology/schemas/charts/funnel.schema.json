@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mros/charts/funnel.schema.json",
+  "title": "Chart data: funnel",
+  "type": "object",
+  "required": [
+    "type",
+    "title",
+    "subtitle",
+    "data"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "source_ids"
+      ]
+    },
+    {
+      "required": [
+        "calc_id"
+      ]
+    },
+    {
+      "required": [
+        "source_note"
+      ]
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "funnel"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "^\\s*\\S+(\\s+\\S+){2,}",
+      "description": "the conclusion in words (≥3 words), not the chart name"
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "units · period · legend"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "unit_line": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[SC][0-9]{4,}$"
+      }
+    },
+    "calc_id": {
+      "type": "string",
+      "pattern": "^K[0-9]{4,}$"
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 3
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "value": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        }
+      },
+      "required": [
+        "steps"
+      ],
+      "additionalProperties": false
+    },
+    "headline": {
+      "type": "boolean",
+      "description": "show this chart in the stage header of index.html"
+    }
+  },
+  "additionalProperties": false
+}

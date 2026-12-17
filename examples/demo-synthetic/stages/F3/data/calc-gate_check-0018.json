@@ -1,0 +1,48 @@
+{
+  "calc_id": "K0018",
+  "name": "gate_check",
+  "inputs": {
+    "gate": "G3",
+    "thresholds": [
+      {
+        "metric": "problem_share_margin_pp",
+        "op": "<=",
+        "value": 10,
+        "unit": "pp"
+      },
+      {
+        "metric": "min_responses_per_segment",
+        "op": ">=",
+        "value": 100,
+        "unit": "responses"
+      }
+    ],
+    "measured": {},
+    "basis": "assumptions"
+  },
+  "input_claims": [],
+  "formula": "per threshold: pass if met and outside ±10% band; borderline inside band or weak evidence; else fail; any tripped kill criterion (metric op value is true) forces fail",
+  "result": {
+    "gate": "G3",
+    "criteria": [
+      {
+        "metric": "problem_share_margin_pp",
+        "op": "<=",
+        "threshold": 10.0,
+        "value": null,
+        "outcome": "not_measured",
+        "reason": "not measured: stage modelled on assumptions"
+      },
+      {
+        "metric": "min_responses_per_segment",
+        "op": ">=",
+        "threshold": 100.0,
+        "value": null,
+        "outcome": "not_measured",
+        "reason": "not measured: stage modelled on assumptions"
+      }
+    ],
+    "outcome": "preliminary"
+  },
+  "warnings": []
+}

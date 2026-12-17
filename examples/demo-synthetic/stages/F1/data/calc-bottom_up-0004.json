@@ -1,0 +1,32 @@
+{
+  "calc_id": "K0004",
+  "name": "bottom_up",
+  "inputs": {
+    "N": {
+      "value": 4200,
+      "claim": "C0002"
+    },
+    "p": {
+      "value": 0.3,
+      "claim": "C0007"
+    },
+    "f": 1,
+    "price": {
+      "value": 48000,
+      "claim": "C0008"
+    }
+  },
+  "input_claims": [
+    "C0002",
+    "C0007",
+    "C0008"
+  ],
+  "formula": "value = N × p × f × P̄; customers = N × p; purchases = N × p × f",
+  "result": {
+    "customers": 1260.0,
+    "purchases": 1260.0,
+    "value": 60480000.0,
+    "unit": null
+  },
+  "warnings": []
+}

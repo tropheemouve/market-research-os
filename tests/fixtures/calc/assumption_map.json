@@ -1,0 +1,22 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "statement_ru": "Горожане платят за годовой абонемент на обслуживание",
+      "importance": 5,
+      "evidence": 1
+    },
+    {
+      "id": "H02",
+      "statement_ru": "Архитекторы рекомендуют поставщика",
+      "importance": 4,
+      "evidence": 3
+    },
+    {
+      "id": "H03",
+      "statement_ru": "Обслуживание заказывают весной",
+      "importance": 2,
+      "evidence": 1
+    }
+  ]
+}

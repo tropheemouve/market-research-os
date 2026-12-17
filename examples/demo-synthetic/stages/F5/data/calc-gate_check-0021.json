@@ -1,0 +1,62 @@
+{
+  "calc_id": "K0021",
+  "name": "gate_check",
+  "inputs": {
+    "gate": "G5",
+    "thresholds": [
+      {
+        "metric": "max_evidence_level",
+        "op": ">=",
+        "value": 4,
+        "unit": "level"
+      },
+      {
+        "metric": "customers_with_commitment_or_money",
+        "op": ">=",
+        "value": 5,
+        "unit": "customers"
+      }
+    ],
+    "measured": {
+      "max_evidence_level": {
+        "value": 5,
+        "ref": "C0060",
+        "evidence_level": 5
+      },
+      "customers_with_commitment_or_money": {
+        "value": 6,
+        "ref": "C0058",
+        "evidence_level": 5
+      }
+    }
+  },
+  "input_claims": [],
+  "formula": "per threshold: pass if met and outside ±10% band; borderline inside band or weak evidence; else fail; any tripped kill criterion (metric op value is true) forces fail",
+  "result": {
+    "gate": "G5",
+    "criteria": [
+      {
+        "metric": "max_evidence_level",
+        "op": ">=",
+        "threshold": 4.0,
+        "value": 5.0,
+        "evidence_level": 5,
+        "ref": "C0060",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      },
+      {
+        "metric": "customers_with_commitment_or_money",
+        "op": ">=",
+        "threshold": 5.0,
+        "value": 6.0,
+        "evidence_level": 5,
+        "ref": "C0058",
+        "outcome": "pass",
+        "reason": "meets threshold"
+      }
+    ],
+    "outcome": "pass"
+  },
+  "warnings": []
+}
